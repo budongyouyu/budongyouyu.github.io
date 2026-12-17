@@ -1,18 +1,31 @@
 {
   "lastRun": {
-    "date": "2026-12-17 23:33",
+    "date": "2026-12-17 23:51",
     "status": "ok",
-    "duration": "18.1s",
+    "duration": "17.9s",
     "symbols": 14,
     "dataDate": "2026-12-17",
-    "post": "outbox/20261217_233300/post.md",
-    "bundle": "outbox/20261217_233300",
-    "runId": "20261217_233300",
+    "post": "outbox/20261217_235131/post.md",
+    "bundle": "outbox/20261217_235131",
+    "runId": "20261217_235131",
     "sources": 3,
     "regime": "中性偏强",
     "score": 57.2
   },
   "history": [
+    {
+      "date": "2026-12-17 23:51",
+      "status": "ok",
+      "duration": "",
+      "symbols": 14,
+      "dataDate": "2026-12-17",
+      "post": "outbox/20261217_235131/post.md",
+      "bundle": "outbox/20261217_235131",
+      "runId": "20261217_235131",
+      "sources": 3,
+      "regime": "中性偏强",
+      "score": 57.2
+    },
     {
       "date": "2026-12-17 23:33",
       "status": "ok",
@@ -128,5 +141,5 @@
       "score": 51.7
     }
   ],
-  "updatedAt": "2026-12-17T23:33:00"
+  "updatedAt": "2026-12-17T23:51:31"
 }
