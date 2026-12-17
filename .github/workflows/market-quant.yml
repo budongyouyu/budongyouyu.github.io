@@ -40,6 +40,12 @@ jobs:
           cd plugins/workflows/market-quant
           node run.mjs
 
+      - name: 安装 rsvg-convert 与中文字体（企业微信图表推送用）
+        if: steps.run.outcome == 'success'
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq librsvg2-bin fonts-noto-cjk
+
       - name: 推送到企业微信
         if: always()
         env:

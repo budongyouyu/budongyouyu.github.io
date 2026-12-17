@@ -106,7 +106,7 @@ echo "  ENV_FILE      = $ENV_FILE"
 if [ "$DRY_RUN" -eq 0 ] && command -v apt-get >/dev/null 2>&1; then
   export DEBIAN_FRONTEND=noninteractive
   apt-get update -y
-  packages="python3 rsync curl ca-certificates git"
+  packages="python3 rsync curl ca-certificates git librsvg2-bin fonts-noto-cjk"
   [ "$WITH_NGINX" -eq 1 ] && packages="$packages nginx"
   apt-get install -y $packages
   if ! command -v node >/dev/null 2>&1 || [ "$(node -p 'process.versions.node.split(".")[0]' 2>/dev/null || echo 0)" -lt 18 ]; then
