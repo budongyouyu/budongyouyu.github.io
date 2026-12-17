@@ -1,0 +1,88 @@
+name: 市场量化日报
+
+on:
+  schedule:
+    # GitHub Actions 的 cron 是 UTC；08:10 UTC = 北京时间 16:10（周一到周五）
+    - cron: "10 8 * * 1-5"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: market-quant-daily
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: 运行市场量化工作流（抓数 → 分析 → 发布 → 构建）
+        id: run
+        env:
+          JIXIA_SITE: ${{ github.workspace }}
+          JIXIA_PLUGINS: ${{ github.workspace }}/plugins/workflows
+          TZ: Asia/Shanghai
+        run: |
+          cd plugins/workflows/market-quant
+          node run.mjs
+
+      - name: 推送到企业微信
+        if: always()
+        env:
+          JIXIA_SITE: ${{ github.workspace }}
+          JIXIA_PLUGINS: ${{ github.workspace }}/plugins/workflows
+          JIXIA_PUBLIC_URL: https://budongyouyu.github.io
+          NOTIFY_KIND: ${{ secrets.WECOM_WEBHOOK != '' && 'wecom' || 'none' }}
+          NOTIFY_WEBHOOK: ${{ secrets.WECOM_WEBHOOK }}
+          NOTIFY_TARGET: ""
+          RUN_OUTCOME: ${{ steps.run.outcome }}
+        run: |
+          cd plugins/workflows/market-quant
+          if [ "$RUN_OUTCOME" = "success" ]; then
+            python3 notify.py || echo "notify failed (non-fatal)"
+          else
+            python3 notify.py --failed "run.mjs failed in GitHub Actions" || echo "notify failed (non-fatal)"
+          fi
+
+      - name: 提交状态（行情库 / 内容 / 静态资源 / 发布审计）
+        if: success()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "no state change"
+          else
+            git commit -m "chore: market-quant daily $(TZ=Asia/Shanghai date +%F)"
+            git push
+          fi
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

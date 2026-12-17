@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" width="640" height="440" role="img">
+  <defs>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4da3ff" stop-opacity=".26"/>
+      <stop offset="1" stop-color="#4da3ff" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#1c2836" stroke-width=".7" opacity=".55"/>
+    </pattern>
+  </defs>
+  <rect width="640" height="440" fill="#080d15"/>
+  <rect width="640" height="440" fill="url(#grid)"/>
+  <text x="34" y="44" font-family="Consolas, monospace" font-size="9" letter-spacing="3.4" fill="#e7eef8" opacity=".52">LOG / FIELD NOTES</text>
+  <g>
+    <circle cx="452" cy="176" r="86" fill="none" stroke="#4da3ff" stroke-width="1.4"/>
+    <circle cx="452" cy="176" r="52" fill="#4da3ff" opacity=".16"/>
+    <circle cx="452" cy="176" r="5" fill="#4da3ff"/>
+    <line x1="0" y1="286" x2="640" y2="286" stroke="#1c2836" stroke-width="1.4" opacity="1"/><line x1="0" y1="308" x2="640" y2="308" stroke="#1c2836" stroke-width="0.8" opacity="0.87"/><line x1="0" y1="330" x2="640" y2="330" stroke="#1c2836" stroke-width="0.8" opacity="0.74"/><line x1="0" y1="352" x2="640" y2="352" stroke="#1c2836" stroke-width="0.8" opacity="0.61"/><line x1="0" y1="374" x2="640" y2="374" stroke="#1c2836" stroke-width="0.8" opacity="0.48"/>
+    <path d="M0 330 Q120 296 250 322 T520 310 T640 326" fill="none" stroke="#e7eef8" stroke-width="1.2" opacity=".55"/>
+    <text x="46" y="382" font-family="Georgia, serif" font-size="30" fill="#e7eef8">Field Log</text>
+    <text x="594" y="382" text-anchor="end" font-family="Consolas, monospace" font-size="9" letter-spacing="2.4" fill="#e7eef8" opacity=".45">NOTES / LIFE</text>
+  </g>
+  <text x="606" y="410" text-anchor="end" font-family="Consolas, monospace" font-size="8" letter-spacing="2.6" fill="#e7eef8" opacity=".38">JIXIA / 2026</text>
+</svg>

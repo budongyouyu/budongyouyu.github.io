@@ -1,0 +1,11 @@
+[Unit]
+Description=Run JIXIA market-quant every weekday at 16:10 Asia/Shanghai (08:10 UTC)
+
+[Timer]
+# 上海无夏令时，16:10 CST = 08:10 UTC；OnCalendar 用 UTC 写，不依赖服务器时区设置。
+OnCalendar=Mon..Fri *-*-* 08:10:00 UTC
+Persistent=true
+Unit=market-quant.service
+
+[Install]
+WantedBy=timers.target

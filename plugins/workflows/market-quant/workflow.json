@@ -1,0 +1,61 @@
+{
+  "id": "market-quant-research",
+  "name": "市场量化调研工作流",
+  "version": "1.1.0",
+  "description": "采集 A 股 / 美股 / 宏观数据，写入 SQLite，计算市场状态指标，生成可发布的量化日报，校验后产出发布包。不依赖大模型生成数字。",
+  "entry": "node G:\\DeepSeekWorkSpace\\plugins\\workflows\\market-quant\\run.mjs",
+  "schedule": {
+    "cron": "10 16 * * 1-5",
+    "timezone": "Asia/Shanghai",
+    "human": "每个工作日 16:10（A 股收盘后）",
+    "enabled": false,
+    "note": "等待用户确认后再创建 DSH 定时任务；当前只保留手动运行入口。"
+  },
+  "steps": [
+    {
+      "id": "collect",
+      "name": "采集",
+      "detail": "Sina：A 股 3 个指数 + 5 只自选股；Yahoo Finance：美股 3 个指数 + 3 只自选股；FRED：美国利率 / 通胀 / 就业与中国 CPI（可选）。每个源独立超时与容错。"
+    },
+    {
+      "id": "store",
+      "name": "入库",
+      "detail": "原始响应按 run_id 落盘到 data/raw/，结构化数据写入 SQLite 的 instruments、bars、macro_observations、ingest_runs 四张表，同时导出 CSV。"
+    },
+    {
+      "id": "analyze",
+      "name": "计算",
+      "detail": "从最近 60 个交易日计算 1/5/20 日涨跌幅、20 日年化波动率、60 日最大回撤、市场广度、40 日收益率相关性，并合成 0–100 的市场温度。"
+    },
+    {
+      "id": "render",
+      "name": "渲染",
+      "detail": "用模板生成 Markdown 日报与 5 张 SVG（封面、指数走势、回撤、相关性、市场温度），写入 outbox/<runId>/ 发布包。"
+    },
+    {
+      "id": "validate",
+      "name": "校验",
+      "detail": "检查数据日期是否在 7 天内、至少 3 个数据源、至少 10 个标的、指数覆盖是否完整、是否包含免责声明。失败写入 outbox/_drafts/ 并以非零码退出。"
+    },
+    {
+      "id": "publish",
+      "name": "发布",
+      "detail": "把发布包交给网站的 scripts/publish.mjs：校验 manifest、复制到 content/ 与 static/assets/published/，再重建 public/。"
+    }
+  ],
+  "outputs": [
+    "outbox/<runId>/manifest.json",
+    "outbox/<runId>/post.md",
+    "outbox/<runId>/assets/*.svg",
+    "data/market.db",
+    "status.json",
+    "personal-site/content/market/YYYY-MM-DD.md（发布后）",
+    "personal-site/static/assets/published/market-quant/YYYY-MM-DD/*.svg（发布后）",
+    "personal-site/public/（构建后）"
+  ],
+  "sources": [
+    { "name": "Sina", "scope": "A 股指数与个股日线" },
+    { "name": "Yahoo Finance", "scope": "美股指数与个股日线" },
+    { "name": "FRED", "scope": "美国与中国宏观序列" }
+  ]
+}

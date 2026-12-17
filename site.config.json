@@ -1,0 +1,63 @@
+﻿{
+    "title":  "季夏",
+    "latin":  "JIXIA",
+    "tagline":  "市场量化 · arXiv 导读 · 个人日志 · 学习成果",
+    "description":  "季夏的个人研究站：每日市场量化、arXiv 论文导读，以及日志与学习笔记。两套独立工作流，每天自动更新。",
+    "author":  "季夏",
+    "authorNote":  "研究市场，也读论文。关注可复现的方法，以及把复杂问题讲清楚的能力。",
+    "email":  "hello@example.com",
+    "url":  "https://budongyouyu.github.io",
+    "startYear":  2026,
+    "nav":  [
+                {
+                    "label":  "首页",
+                    "href":  "/"
+                },
+                {
+                    "label":  "市场量化",
+                    "href":  "/category/market/"
+                },
+                {
+                    "label":  "arXiv 导读",
+                    "href":  "/category/arxiv/"
+                },
+                {
+                    "label":  "个人日志",
+                    "href":  "/category/log/"
+                },
+                {
+                    "label":  "学习成果",
+                    "href":  "/category/learning/"
+                },
+                {
+                    "label":  "关于",
+                    "href":  "/about/"
+                }
+            ],
+    "categories":  {
+                       "market":  {
+                                      "name":  "市场量化",
+                                      "en":  "MARKET NOTES",
+                                      "description":  "用数据、指标和可复现的流水线，记录每一天的市场状态。不预测，只描述与验证。",
+                                      "cover":  "/assets/covers/category-market.svg"
+                                  },
+                       "arxiv":  {
+                                     "name":  "arXiv 导读",
+                                     "en":  "ARXIV DIGEST",
+                                     "description":  "以当日为节点分析研究热度，并从数学、理论物理的新投稿中选 10 篇做中文精读；其余论文只进入数据报表。",
+                                     "cover":  "/assets/covers/category-arxiv.svg"
+                                 },
+                       "log":  {
+                                   "name":  "个人日志",
+                                   "en":  "FIELD LOG",
+                                   "description":  "建站、阅读、生活，以及那些不适合放进研究报告里的想法。",
+                                   "cover":  "/assets/covers/category-log.svg"
+                               },
+                       "learning":  {
+                                        "name":  "学习成果",
+                                        "en":  "LEARNING",
+                                        "description":  "读完、做完、想明白之后留下的东西。方法是副产品，理解才是。",
+                                        "cover":  "/assets/covers/category-learning.svg"
+                                    }
+                   }
+}

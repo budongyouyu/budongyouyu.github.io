@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "publications": [
+    {
+      "workflow": "market-quant",
+      "runId": "20261212_155100",
+      "slug": "market-2026-12-12",
+      "category": "market",
+      "date": "2026-12-12",
+      "file": "market/2026-12-12.md",
+      "title": "2026-12-12 市场量化日报｜指数收跌但广度尚可，市场仍在寻找方向",
+      "cover": "/assets/published/market-quant/2026-12-12/cover.svg",
+      "publishedAt": "2026-12-12T07:51:00.471Z",
+      "bundle": "../plugins/market-quant/outbox/20261212_155100",
+      "checks": {
+        "dataDate": "2026-12-11",
+        "sources": 3,
+        "symbols": 14,
+        "regime": "中性",
+        "score": 51.7
+      }
+    },
+    {
+      "workflow": "arxiv-daily",
+      "runId": "20261212_142850",
+      "slug": "arxiv-2026-12-12",
+      "category": "arxiv",
+      "date": "2026-12-12",
+      "file": "arxiv/2026-12-12.md",
+      "title": "2026-12-12 arXiv 研究热度与论文导读｜当 AI 份额趋稳，数学与理论物理在降温",
+      "cover": "/assets/published/arxiv-daily/2026-12-12/cover.svg",
+      "publishedAt": "2026-12-12T06:28:50.987Z",
+      "bundle": "../plugins/arxiv-daily/outbox/20261212_142850",
+      "checks": {
+        "papers": 10,
+        "groups": {
+          "Math": 5,
+          "Physics": 5
+        },
+        "heatNode": "2026-12-10",
+        "heatFields": 6
+      }
+    }
+  ],
+  "updatedAt": "2026-12-12T07:51:00.472Z"
+}

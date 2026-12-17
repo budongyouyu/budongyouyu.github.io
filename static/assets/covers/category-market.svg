@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" width="640" height="440" role="img">
+  <defs>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4da3ff" stop-opacity=".26"/>
+      <stop offset="1" stop-color="#4da3ff" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#1c2836" stroke-width=".7" opacity=".55"/>
+    </pattern>
+  </defs>
+  <rect width="640" height="440" fill="#080d15"/>
+  <rect width="640" height="440" fill="url(#grid)"/>
+  <text x="34" y="44" font-family="Consolas, monospace" font-size="9" letter-spacing="3.4" fill="#e7eef8" opacity=".52">MARKET / QUANTITATIVE</text>
+  <g>
+    <line x1="46" y1="150" x2="594" y2="150" stroke="#1c2836" stroke-width=".8"/><line x1="46" y1="214" x2="594" y2="214" stroke="#1c2836" stroke-width=".8"/><line x1="46" y1="278" x2="594" y2="278" stroke="#1c2836" stroke-width=".8"/><line x1="46" y1="342" x2="594" y2="342" stroke="#1c2836" stroke-width=".8"/>
+    <path d="M46.0 250.0 L55.6 238.0 L65.2 226.9 L74.8 217.4 L84.4 210.0 L94.0 205.5 L103.6 203.9 L113.2 205.6 L122.8 210.2 L132.4 217.7 L142.0 227.3 L151.6 238.5 L161.2 250.5 L170.8 262.4 L180.4 273.5 L190.0 282.9 L199.6 289.9 L209.2 294.1 L218.8 295.1 L228.4 292.7 L238.0 287.0 L247.6 278.3 L257.2 267.2 L266.8 254.2 L276.4 240.2 L286.0 225.9 L295.6 212.2 L305.2 199.8 L314.8 189.6 L324.4 182.0 L334.0 177.4 L343.6 176.0 L353.2 177.7 L362.8 182.2 L372.4 189.1 L382.0 197.8 L391.6 207.5 L401.2 217.5 L410.8 226.8 L420.4 234.8 L430.0 240.7 L439.6 243.9 L449.2 244.2 L458.8 241.4 L468.4 235.5 L478.0 226.7 L487.6 215.6 L497.2 202.8 L506.8 189.0 L516.4 175.0 L526.0 161.7 L535.6 149.9 L545.2 140.3 L554.8 133.4 L564.4 129.7 L574.0 129.3 L583.6 132.3 L593.2 138.3 L593.1999999999999 340 L46 340 Z" fill="url(#fade)"/>
+    <path d="M46.0 250.0 L55.6 238.0 L65.2 226.9 L74.8 217.4 L84.4 210.0 L94.0 205.5 L103.6 203.9 L113.2 205.6 L122.8 210.2 L132.4 217.7 L142.0 227.3 L151.6 238.5 L161.2 250.5 L170.8 262.4 L180.4 273.5 L190.0 282.9 L199.6 289.9 L209.2 294.1 L218.8 295.1 L228.4 292.7 L238.0 287.0 L247.6 278.3 L257.2 267.2 L266.8 254.2 L276.4 240.2 L286.0 225.9 L295.6 212.2 L305.2 199.8 L314.8 189.6 L324.4 182.0 L334.0 177.4 L343.6 176.0 L353.2 177.7 L362.8 182.2 L372.4 189.1 L382.0 197.8 L391.6 207.5 L401.2 217.5 L410.8 226.8 L420.4 234.8 L430.0 240.7 L439.6 243.9 L449.2 244.2 L458.8 241.4 L468.4 235.5 L478.0 226.7 L487.6 215.6 L497.2 202.8 L506.8 189.0 L516.4 175.0 L526.0 161.7 L535.6 149.9 L545.2 140.3 L554.8 133.4 L564.4 129.7 L574.0 129.3 L583.6 132.3 L593.2 138.3" fill="none" stroke="#4da3ff" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+    <circle cx="593.1999999999999" cy="138.28719928733307" r="4.5" fill="#4da3ff"/>
+    <text x="46" y="382" font-family="Georgia, serif" font-size="30" fill="#e7eef8">Market Notes</text>
+    <text x="594" y="382" text-anchor="end" font-family="Consolas, monospace" font-size="9" letter-spacing="2.4" fill="#4da3ff">DAILY / 06:00 UTC</text>
+  </g>
+  <text x="606" y="410" text-anchor="end" font-family="Consolas, monospace" font-size="8" letter-spacing="2.6" fill="#e7eef8" opacity=".38">JIXIA / 2026</text>
+</svg>

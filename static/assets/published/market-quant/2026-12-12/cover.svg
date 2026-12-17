@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" width="640" height="440" role="img">
+<rect width="640" height="440" fill="#080d15"/>
+<defs><pattern id="cgrid" width="40" height="40" patternUnits="userSpaceOnUse">
+<path d="M40 0H0V40" fill="none" stroke="#1c2836" stroke-width=".7" opacity=".55"/></pattern>
+<linearGradient id="carea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4da3ff" stop-opacity=".25"/><stop offset="1" stop-color="#4da3ff" stop-opacity="0"/></linearGradient></defs>
+<rect width="640" height="440" fill="url(#cgrid)"/>
+<text x="34" y="44" font-family="Consolas, monospace" font-size="9" letter-spacing="3.4" fill="#e7eef8" opacity=".55">MARKET / QUANTITATIVE</text>
+<text x="34" y="84" font-family="Georgia, serif" font-size="26" fill="#e7eef8">每日市场量化</text>
+<text x="606" y="84" text-anchor="end" font-family="Consolas, monospace" font-size="10" fill="#7f8d9f">2026-12-12</text>
+<path d="M52.0 131.2 L61.1 141.0 L70.2 150.7 L79.3 140.9 L88.3 147.4 L97.4 132.1 L106.5 121.6 L115.6 120.0 L124.7 128.9 L133.8 154.3 L142.8 186.2 L151.9 184.8 L161.0 180.7 L170.1 196.1 L179.2 193.9 L188.3 203.4 L197.4 207.4 L206.4 226.2 L215.5 243.0 L224.6 241.5 L233.7 240.2 L242.8 247.5 L251.9 260.6 L260.9 285.1 L270.0 262.7 L279.1 263.3 L288.2 280.8 L297.3 269.7 L306.4 283.3 L315.5 301.6 L324.5 291.4 L333.6 294.1 L342.7 264.0 L351.8 260.1 L360.9 279.3 L370.0 278.7 L379.1 277.7 L388.1 272.3 L397.2 282.7 L406.3 291.6 L415.4 303.5 L424.5 304.6 L433.6 302.2 L442.6 301.9 L451.7 311.7 L460.8 310.5 L469.9 308.7 L479.0 330.0 L488.1 329.2 L497.2 276.4 L506.2 259.8 L515.3 270.2 L524.4 272.2 L533.5 277.5 L542.6 295.1 L551.7 298.9 L560.7 292.4 L569.8 298.3 L578.9 291.4 L588.0 300.3 L588 330 L52 330 Z" fill="url(#carea)"/>
+<path d="M52.0 131.2 L61.1 141.0 L70.2 150.7 L79.3 140.9 L88.3 147.4 L97.4 132.1 L106.5 121.6 L115.6 120.0 L124.7 128.9 L133.8 154.3 L142.8 186.2 L151.9 184.8 L161.0 180.7 L170.1 196.1 L179.2 193.9 L188.3 203.4 L197.4 207.4 L206.4 226.2 L215.5 243.0 L224.6 241.5 L233.7 240.2 L242.8 247.5 L251.9 260.6 L260.9 285.1 L270.0 262.7 L279.1 263.3 L288.2 280.8 L297.3 269.7 L306.4 283.3 L315.5 301.6 L324.5 291.4 L333.6 294.1 L342.7 264.0 L351.8 260.1 L360.9 279.3 L370.0 278.7 L379.1 277.7 L388.1 272.3 L397.2 282.7 L406.3 291.6 L415.4 303.5 L424.5 304.6 L433.6 302.2 L442.6 301.9 L451.7 311.7 L460.8 310.5 L469.9 308.7 L479.0 330.0 L488.1 329.2 L497.2 276.4 L506.2 259.8 L515.3 270.2 L524.4 272.2 L533.5 277.5 L542.6 295.1 L551.7 298.9 L560.7 292.4 L569.8 298.3 L578.9 291.4 L588.0 300.3" fill="none" stroke="#4da3ff" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="588.0" cy="300.3" r="4.5" fill="#4da3ff"/>
+<text x="52" y="394" font-family="Consolas, monospace" font-size="9" letter-spacing="2" fill="#7f8d9f">CSI 300 · LAST 60 SESSIONS</text>
+<text x="588" y="394" text-anchor="end" font-family="Georgia, serif" font-size="22" fill="#4da3ff">-0.68%</text>
+</svg>

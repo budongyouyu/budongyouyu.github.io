@@ -1,0 +1,30 @@
+# build output
+public/
+
+# workflow staging
+outbox/
+inbox/*
+!inbox/README.md
+
+# local previews / scratch
+.screens/
+.build-scratch/
+node_modules/
+
+# python
+__pycache__/
+*.pyc
+
+# secrets
+.env
+.credentials*
+
+# large or regenerable data (workflows live outside the site)
+__pycache__/
+*.pyc
+
+# repo-local additions
+plugins/workflows/market-quant/data/raw/
+plugins/workflows/market-quant/data/normalized/
+plugins/workflows/market-quant/outbox/
+plugins/workflows/market-quant/__pycache__/

@@ -1,0 +1,20 @@
+[Unit]
+Description=JIXIA market-quant daily report
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=jixia
+Group=jixia
+WorkingDirectory=/opt/jixia/plugins/workflows/market-quant
+Environment=TZ=Asia/Shanghai
+Environment=JIXIA_SITE=/opt/jixia/site
+Environment=JIXIA_PLUGINS=/opt/jixia/plugins/workflows
+EnvironmentFile=-/etc/jixia/market-quant.env
+ExecStart=/opt/jixia/bin/market-quant-job.sh
+TimeoutStartSec=20min
+StandardOutput=journal
+StandardError=journal
+NoNewPrivileges=true
+ProtectSystem=full

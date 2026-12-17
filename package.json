@@ -1,0 +1,14 @@
+{
+  "name": "jixia-personal-site",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "季夏 · 个人研究站：市场量化、arXiv 每日导读、个人日志与学习成果。零依赖静态站；外部工作流通过 inbox + manifest 发布数据。",
+  "scripts": {
+    "build": "node src/build.mjs",
+    "serve": "node src/server.mjs",
+    "dev": "node src/build.mjs && node src/server.mjs",
+    "publish": "node scripts/publish.mjs",
+    "check": "node src/check.mjs"
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "lastRun": {
+    "date": "2026-12-12 15:51",
+    "status": "ok",
+    "duration": "0.1s",
+    "symbols": 14,
+    "dataDate": "2026-12-11",
+    "post": "outbox/20261212_155100/post.md",
+    "bundle": "outbox/20261212_155100",
+    "runId": "20261212_155100",
+    "sources": 3,
+    "regime": "中性",
+    "score": 51.7
+  },
+  "history": [
+    {
+      "date": "2026-12-12 15:51",
+      "status": "ok",
+      "duration": "",
+      "symbols": 14,
+      "dataDate": "2026-12-11",
+      "post": "outbox/20261212_155100/post.md",
+      "bundle": "outbox/20261212_155100",
+      "runId": "20261212_155100",
+      "sources": 3,
+      "regime": "中性",
+      "score": 51.7
+    },
+    {
+      "date": "2026-12-12 14:28",
+      "status": "ok",
+      "duration": "",
+      "symbols": 14,
+      "dataDate": "2026-12-11",
+      "post": "outbox/20261212_142847/post.md",
+      "bundle": "outbox/20261212_142847",
+      "runId": "20261212_142847",
+      "sources": 3,
+      "regime": "中性",
+      "score": 51.7
+    },
+    {
+      "date": "2026-12-12 14:28",
+      "status": "ok",
+      "duration": "",
+      "symbols": 14,
+      "dataDate": "2026-12-11",
+      "post": "outbox/market-quant/20261212_142830/post.md",
+      "bundle": "outbox/market-quant/20261212_142830",
+      "runId": "20261212_142830",
+      "sources": 3,
+      "regime": "中性",
+      "score": 51.7
+    },
+    {
+      "date": "2026-12-12 14:24",
+      "status": "ok",
+      "duration": "",
+      "symbols": 14,
+      "dataDate": "2026-12-11",
+      "post": "outbox/market-quant/20261212_142408/post.md",
+      "bundle": "outbox/market-quant/20261212_142408",
+      "runId": "20261212_142408",
+      "sources": 3,
+      "regime": "中性",
+      "score": 51.7
+    },
+    {
+      "date": "2026-12-12 14:23",
+      "status": "ok",
+      "duration": "",
+      "symbols": 14,
+      "dataDate": "2026-12-11",
+      "post": "outbox/market-quant/test-bundle/post.md",
+      "bundle": "outbox/market-quant/test-bundle",
+      "runId": "test-bundle",
+      "sources": 3,
+      "regime": "中性",
+      "score": 51.7
+    },
+    {
+      "date": "2026-12-12 13:33",
+      "status": "ok",
+      "duration": "",
+      "symbols": 14,
+      "dataDate": "2026-12-11",
+      "post": "content/market/2026-12-12.md",
+      "runId": "20261212_133309",
+      "sources": 3,
+      "regime": "中性",
+      "score": 51.7
+    },
+    {
+      "date": "2026-12-12 13:32",
+      "status": "ok",
+      "duration": "",
+      "symbols": 14,
+      "dataDate": "2026-12-11",
+      "post": "content/market/2026-12-12.md",
+      "runId": "20261212_133228",
+      "sources": 3,
+      "regime": "中性",
+      "score": 51.7
+    },
+    {
+      "date": "2026-12-12 11:39",
+      "status": "ok",
+      "duration": "",
+      "symbols": 14,
+      "dataDate": "2026-12-11",
+      "post": "content/market/2026-12-12.md",
+      "runId": "20261212_110630",
+      "sources": 3,
+      "regime": "中性",
+      "score": 51.7
+    }
+  ],
+  "updatedAt": "2026-12-12T15:51:00"
+}

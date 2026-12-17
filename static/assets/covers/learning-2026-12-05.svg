@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" width="640" height="440" role="img">
+  <defs>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4da3ff" stop-opacity=".26"/>
+      <stop offset="1" stop-color="#4da3ff" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#1c2836" stroke-width=".7" opacity=".55"/>
+    </pattern>
+  </defs>
+  <rect width="640" height="440" fill="#080d15"/>
+  <rect width="640" height="440" fill="url(#grid)"/>
+  <text x="34" y="44" font-family="Consolas, monospace" font-size="9" letter-spacing="3.4" fill="#e7eef8" opacity=".52">LEARNING / READING</text>
+  <g>
+    <circle cx="430" cy="206" r="54" fill="none" stroke="#4da3ff" stroke-width=".9" opacity="0.42"/><circle cx="430" cy="206" r="92" fill="none" stroke="#e7eef8" stroke-width=".9" opacity="0.36"/><circle cx="430" cy="206" r="130" fill="none" stroke="#4da3ff" stroke-width=".9" opacity="0.3"/><circle cx="430" cy="206" r="168" fill="none" stroke="#e7eef8" stroke-width=".9" opacity="0.24"/><circle cx="430" cy="206" r="206" fill="none" stroke="#4da3ff" stroke-width=".9" opacity="0.18"/>
+    <circle cx="430" cy="206" r="10" fill="#4da3ff"/>
+    <line x1="120" y1="150" x2="300" y2="150" stroke="#e7eef8" stroke-width="1.2"/>
+    <line x1="120" y1="172" x2="260" y2="172" stroke="#1c2836" stroke-width="1"/>
+    <line x1="120" y1="194" x2="278" y2="194" stroke="#1c2836" stroke-width="1"/>
+    <line x1="120" y1="216" x2="240" y2="216" stroke="#1c2836" stroke-width="1"/>
+    <text x="46" y="382" font-family="Georgia, serif" font-size="30" fill="#e7eef8">Scale</text>
+    <text x="594" y="382" text-anchor="end" font-family="Consolas, monospace" font-size="9" letter-spacing="2.4" fill="#e7eef8" opacity=".45">READING NOTES</text>
+  </g>
+  <text x="606" y="410" text-anchor="end" font-family="Consolas, monospace" font-size="8" letter-spacing="2.6" fill="#e7eef8" opacity=".38">JIXIA / 2026</text>
+</svg>

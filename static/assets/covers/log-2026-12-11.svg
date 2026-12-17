@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" width="640" height="440" role="img">
+  <defs>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4da3ff" stop-opacity=".26"/>
+      <stop offset="1" stop-color="#4da3ff" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#1c2836" stroke-width=".7" opacity=".55"/>
+    </pattern>
+  </defs>
+  <rect width="640" height="440" fill="#080d15"/>
+  <rect width="640" height="440" fill="url(#grid)"/>
+  <text x="34" y="44" font-family="Consolas, monospace" font-size="9" letter-spacing="3.4" fill="#e7eef8" opacity=".52">LOG / BUILDING</text>
+  <g>
+    <rect x="176" y="94" width="288" height="238" fill="#faf6ec" stroke="#e7eef8" stroke-width="1.2"/>
+    <line x1="320" y1="94" x2="320" y2="332" stroke="#e7eef8" stroke-width="1.2"/>
+    <line x1="176" y1="213" x2="464" y2="213" stroke="#e7eef8" stroke-width="1.2"/>
+    <path d="M176 332 L320 213 L464 332 Z" fill="#4da3ff" opacity=".08"/>
+    <path d="M320 213 L464 94 L464 332 Z" fill="#ffb86b" opacity=".1"/>
+    <circle cx="392" cy="168" r="28" fill="#4da3ff" opacity=".2"/>
+    <line x1="176" y1="362" x2="464" y2="362" stroke="#e7eef8" stroke-width="1"/>
+    <text x="46" y="382" font-family="Georgia, serif" font-size="27" fill="#e7eef8">A room of one's own</text>
+    <text x="594" y="382" text-anchor="end" font-family="Consolas, monospace" font-size="9" letter-spacing="2.4" fill="#e7eef8" opacity=".45">DEC / 2026</text>
+  </g>
+  <text x="606" y="410" text-anchor="end" font-family="Consolas, monospace" font-size="8" letter-spacing="2.6" fill="#e7eef8" opacity=".38">JIXIA / 2026</text>
+</svg>
