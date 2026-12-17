@@ -6,9 +6,9 @@
 <stop offset="0" stop-color="#2a6f97"/><stop offset=".5" stop-color="#7cf5e0"/><stop offset="1" stop-color="#ffb86b"/>
 </linearGradient></defs>
 <rect x="62" y="52" width="638" height="14" fill="url(#gauge)" opacity=".88"/>
-<polygon points="420.72691682809426,44 432.72691682809426,44 426.72691682809426,54" fill="#e7eef8"/>
-<text x="426.72691682809426" y="90" text-anchor="middle" font-family="Georgia, serif" font-size="18" fill="#e7eef8">57</text>
-<text x="426.72691682809426" y="105" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#7f8d9f">中性偏强</text>
+<polygon points="402.8949481431504,44 414.8949481431504,44 408.8949481431504,54" fill="#e7eef8"/>
+<text x="408.8949481431504" y="90" text-anchor="middle" font-family="Georgia, serif" font-size="18" fill="#e7eef8">54</text>
+<text x="408.8949481431504" y="105" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#7f8d9f">中性</text>
 <text x="62.0" y="128" text-anchor="middle" font-family="Consolas, monospace" font-size="8" fill="#4e5b6c">0</text>
 <text x="221.5" y="128" text-anchor="middle" font-family="Consolas, monospace" font-size="8" fill="#4e5b6c">25</text>
 <text x="381.0" y="128" text-anchor="middle" font-family="Consolas, monospace" font-size="8" fill="#4e5b6c">50</text>
