@@ -14,6 +14,8 @@ import argparse
 import json
 import re
 import sys
+import time
+import urllib.error
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -46,7 +48,7 @@ def normalize(text: str | None) -> str:
     return re.sub(r"\s+", " ", (text or "")).strip()
 
 
-def fetch_group(opener: urllib.request.OpenerDirector, query: str, limit: int) -> list[dict]:
+def fetch_group(opener: urllib.request.OpenerDirector, query: str, limit: int, retries: int = 4) -> list[dict]:
     params = urllib.parse.urlencode({
         "search_query": query,
         "start": 0,
@@ -55,9 +57,24 @@ def fetch_group(opener: urllib.request.OpenerDirector, query: str, limit: int) -
         "sortOrder": "descending",
     })
     url = "https://export.arxiv.org/api/query?" + params
-    request = urllib.request.Request(url, headers={"User-Agent": "JIXIA-arxiv-digest/1.0"})
-    with opener.open(request, timeout=30) as response:
-        payload = response.read()
+    payload = b""
+    last_error: Exception | None = None
+    for attempt in range(1, retries + 1):
+        try:
+            request = urllib.request.Request(url, headers={"User-Agent": "JIXIA-arxiv-digest/1.0"})
+            with opener.open(request, timeout=40) as response:
+                payload = response.read()
+            break
+        except Exception as error:  # noqa: BLE001
+            last_error = error
+            if attempt < retries:
+                wait = 8.0 * attempt
+                if isinstance(error, urllib.error.HTTPError) and error.code in (429, 503):
+                    wait = 15.0 * attempt
+                print(f"  fetch retry {attempt} in {wait:.0f}s: {error}", file=sys.stderr)
+                time.sleep(min(wait, 120.0))
+    else:
+        raise RuntimeError(f"fetch failed: {last_error}")
     root = ET.fromstring(payload)
     items = []
     for entry in root.findall("a:entry", NS):
@@ -145,6 +162,7 @@ def main() -> int:
         groups[group] = chosen
         selected.extend(chosen)
         print(f"  {group}: {len(pool)} fetched, {len(chosen)} selected", file=sys.stderr)
+        time.sleep(3.0)
 
     selected.sort(key=lambda item: (item["group"], item["published"]), reverse=True)
     DATA.mkdir(parents=True, exist_ok=True)

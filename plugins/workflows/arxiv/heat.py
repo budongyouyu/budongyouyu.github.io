@@ -18,6 +18,7 @@ import json
 import math
 import sys
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -46,7 +47,7 @@ def date_key(value: date) -> str:
     return value.strftime("%Y%m%d")
 
 
-def arxiv_count(opener: urllib.request.OpenerDirector, query: str, start: date, end: date, retries: int = 2) -> int | None:
+def arxiv_count(opener: urllib.request.OpenerDirector, query: str, start: date, end: date, retries: int = 4) -> int | None:
     window = f"[{date_key(start)}0000 TO {date_key(end)}2359]"
     search = f"({query}) AND submittedDate:{window}" if query else f"submittedDate:{window}"
     params = urllib.parse.urlencode({
@@ -69,7 +70,16 @@ def arxiv_count(opener: urllib.request.OpenerDirector, query: str, start: date, 
         except Exception as error:  # noqa: BLE001
             last_error = error
             if attempt < retries:
-                time.sleep(2.0 * attempt)
+                # 429 / 503: 礼貌退避（优先尊重 Retry-After），其余错误短退避
+                wait = 5.0 * attempt
+                if isinstance(error, urllib.error.HTTPError):
+                    retry_after = error.headers.get("Retry-After") if error.headers else None
+                    if error.code in (429, 503):
+                        wait = max(wait * 2, 10.0 * attempt)
+                    if retry_after and retry_after.isdigit():
+                        wait = max(wait, float(retry_after))
+                print(f"  retry {attempt} in {wait:.0f}s: {error}", file=sys.stderr)
+                time.sleep(min(wait, 120.0))
     print(f"  count failed: {query[:60]}... ({last_error})", file=sys.stderr)
     return None
 
