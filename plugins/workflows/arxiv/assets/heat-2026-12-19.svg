@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 468" width="760" height="468" role="img">
+<defs>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+<path d="M40 0H0V40" fill="none" stroke="#1c2836" stroke-width=".7" opacity=".55"/>
+</pattern>
+</defs>
+<rect width="760" height="468" fill="#080d15"/>
+<rect width="760" height="468" fill="url(#grid)"/>
+<text x="34" y="42" font-family="Consolas, monospace" font-size="9" letter-spacing="3" fill="#e7eef8" opacity=".6">RESEARCH HEAT / 7-DAY SHARE</text>
+<text x="726" y="42" text-anchor="end" font-family="Consolas, monospace" font-size="9" letter-spacing="2" fill="#7f8d9f">2026-12-17</text>
+<text x="34" y="68" font-family="Georgia, serif" font-size="17" fill="#e7eef8">各领域近 7 日投稿占比与动量</text>
+<text x="156" y="113" text-anchor="end" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" fill="#e7eef8">AI / 机器学习</text>
+<rect x="170" y="100" width="530" height="18" fill="#1c2836" opacity=".35"/>
+<rect x="170" y="100" width="530.0" height="18" fill="#ff8fab" opacity=".82"/>
+<text x="708.0" y="113" font-family="Consolas, monospace" font-size="9" fill="#7f8d9f">21.3%</text>
+<text x="700" y="113" text-anchor="end" font-family="Consolas, monospace" font-size="9" fill="#ff8fab">-11.3% / 降温</text>
+<text x="170" y="131" font-family="Consolas, monospace" font-size="8" fill="#4e5b6c">today 393 · 7d 2363 · prev7 2535</text>
+<text x="156" y="167" text-anchor="end" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" fill="#e7eef8">数学</text>
+<rect x="170" y="154" width="530" height="18" fill="#1c2836" opacity=".35"/>
+<rect x="170" y="154" width="370.8" height="18" fill="#7cf5e0" opacity=".82"/>
+<text x="548.7532797291578" y="167" font-family="Consolas, monospace" font-size="9" fill="#7f8d9f">14.9%</text>
+<text x="700" y="167" text-anchor="end" font-family="Consolas, monospace" font-size="9" fill="#7cf5e0">+18.3% / 升温</text>
+<text x="170" y="185" font-family="Consolas, monospace" font-size="8" fill="#4e5b6c">today 271 · 7d 1653 · prev7 1330</text>
+<text x="156" y="221" text-anchor="end" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" fill="#e7eef8">量子信息</text>
+<rect x="170" y="208" width="530" height="18" fill="#1c2836" opacity=".35"/>
+<rect x="170" y="208" width="149.4" height="18" fill="#7cf5e0" opacity=".82"/>
+<text x="327.3779094371562" y="221" font-family="Consolas, monospace" font-size="9" fill="#7f8d9f">6.0%</text>
+<text x="700" y="221" text-anchor="end" font-family="Consolas, monospace" font-size="9" fill="#7cf5e0">+10.8% / 升温</text>
+<text x="170" y="239" font-family="Consolas, monospace" font-size="8" fill="#4e5b6c">today 112 · 7d 666 · prev7 572</text>
+<text x="156" y="275" text-anchor="end" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" fill="#e7eef8">理论物理</text>
+<rect x="170" y="262" width="530" height="18" fill="#1c2836" opacity=".35"/>
+<rect x="170" y="262" width="88.1" height="18" fill="#7cf5e0" opacity=".82"/>
+<text x="266.14642403724076" y="275" font-family="Consolas, monospace" font-size="9" fill="#7f8d9f">3.5%</text>
+<text x="700" y="275" text-anchor="end" font-family="Consolas, monospace" font-size="9" fill="#7cf5e0">+17.3% / 升温</text>
+<text x="170" y="293" font-family="Consolas, monospace" font-size="8" fill="#4e5b6c">today 61 · 7d 393 · prev7 319</text>
+<text x="156" y="329" text-anchor="end" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" fill="#e7eef8">引力与宇宙</text>
+<rect x="170" y="316" width="530" height="18" fill="#1c2836" opacity=".35"/>
+<rect x="170" y="316" width="87.5" height="18" fill="#4da3ff" opacity=".82"/>
+<text x="265.47355057130767" y="329" font-family="Consolas, monospace" font-size="9" fill="#7f8d9f">3.5%</text>
+<text x="700" y="329" text-anchor="end" font-family="Consolas, monospace" font-size="9" fill="#4da3ff">+4.0% / 平稳</text>
+<text x="170" y="347" font-family="Consolas, monospace" font-size="8" fill="#4e5b6c">today 65 · 7d 390 · prev7 357</text>
+<text x="156" y="383" text-anchor="end" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" fill="#e7eef8">凝聚态</text>
+<rect x="170" y="370" width="530" height="18" fill="#1c2836" opacity=".35"/>
+<rect x="170" y="370" width="64.1" height="18" fill="#4da3ff" opacity=".82"/>
+<text x="242.14727041895895" y="383" font-family="Consolas, monospace" font-size="9" fill="#7f8d9f">2.6%</text>
+<text x="700" y="383" text-anchor="end" font-family="Consolas, monospace" font-size="9" fill="#4da3ff">+4.7% / 平稳</text>
+<text x="170" y="401" font-family="Consolas, monospace" font-size="8" fill="#4e5b6c">today — · 7d 286 · prev7 260</text>
+</svg>

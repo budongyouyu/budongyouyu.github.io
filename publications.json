@@ -2,6 +2,27 @@
   "schemaVersion": 1,
   "publications": [
     {
+      "workflow": "arxiv-daily",
+      "runId": "20261219_123857",
+      "slug": "arxiv-2026-12-19",
+      "category": "arxiv",
+      "date": "2026-12-19",
+      "file": "arxiv/2026-12-19.md",
+      "title": "2026-12-19 arXiv 研究热度与论文导读｜arXiv 今日精选：自动摘要模式",
+      "cover": "/assets/published/arxiv-daily/2026-12-19/cover.svg",
+      "publishedAt": "2026-12-19T04:38:57.507Z",
+      "bundle": "plugins/workflows/arxiv/outbox/20261219_123857",
+      "checks": {
+        "papers": 10,
+        "groups": {
+          "Math": 5,
+          "Physics": 5
+        },
+        "heatNode": "2026-12-17",
+        "heatFields": 6
+      }
+    },
+    {
       "workflow": "market-quant",
       "runId": "20261218_225911",
       "slug": "market-2026-12-18",
@@ -80,5 +101,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-18T14:59:11.299Z"
+  "updatedAt": "2026-12-19T04:38:57.507Z"
 }
