@@ -185,13 +185,16 @@ def main() -> int:
     if not papers or not papers.get("selected"):
         print(f"[summarize] 缺少论文数据: {papers_path}", file=sys.stderr)
         return 2
-    if out_path.exists() and not args.force:
-        print(f"[summarize] 已存在 {out_path.name}，跳过（加 --force 可重新生成）")
-        return 0
-
     selected = papers["selected"]
     api_key = env("ARXIV_LLM_API_KEY")
     base_url = env("ARXIV_LLM_BASE_URL", "https://api.deepseek.com")
+    if out_path.exists() and not args.force:
+        existing = read_json(out_path, {}) or {}
+        upgradeable = existing.get("auto") is True and bool(api_key) and "models.github.ai" not in base_url
+        if not upgradeable:
+            print(f"[summarize] 已存在 {out_path.name}，跳过（加 --force 可重新生成）")
+            return 0
+        print("[summarize] 现有的是兜底摘要，检测到已配置模型凭据，重新生成")
     if "models.github.ai" in base_url:
         result = fallback(papers, "GitHub Models 已于 2026-07-30 退役")
         result["date"] = args.date
