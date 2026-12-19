@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""arXiv 每日导读 · 中文精读自动生成（10 篇 + headline/overview/observations）。
+"""arXiv 每日导读 · 中文精读自动生成（20 篇 + headline/overview/observations）。
 
 默认调用 OpenAI 兼容接口（如 DeepSeek）：
     ARXIV_LLM_API_KEY       API key（必须；没有则直接写兜底版本）
@@ -46,7 +46,7 @@ def read_json(path: Path, default=None):
         return default
 
 
-def build_prompt(selected: list[dict]) -> str:
+def build_prompt(selected: list[dict], include_meta: bool = True) -> str:
     lines = []
     for index, item in enumerate(selected, 1):
         abstract = re.sub(r"\s+", " ", str(item.get("summary", ""))).strip()
@@ -56,23 +56,57 @@ def build_prompt(selected: list[dict]) -> str:
             f"[{index}] id={item.get('id')} group={item.get('group')} primary={item.get('primary')}\n"
             f"title: {item.get('title')}\nabstract: {abstract}\n"
         )
+    topic = "数学、理论物理与量化经济"
+    if include_meta:
+        intro = (
+            f"下面是今天从 arXiv {topic}新投稿中选出的 {len(selected)} 篇论文（标题 + 摘要）。\n"
+            "请为每篇写中文精读，并写今日头条、今日总览和 3 条观察。\n\n"
+            "严格输出一个 JSON 对象（不要 Markdown 代码块、不要任何额外文字），结构如下：\n"
+            '{\n'
+            '  "headline": "一句不超过 30 字的中文标题",\n'
+            '  "overview": "2-3 句中文总览",\n'
+            '  "observations": ["观察 1", "观察 2", "观察 3"],\n'
+            '  "papers": {\n'
+            '    "<arxiv id>": {\n'
+            '      "titleZh": "中文标题",\n'
+            '      "why": "2-3 句通俗解释为什么值得读",\n'
+            '      "points": ["核心贡献 1", "核心贡献 2", "核心贡献 3"],\n'
+            '      "keywords": ["关键词 1", "关键词 2", "关键词 3"]\n'
+            "    }\n"
+            "  }\n"
+            "}\n\n论文列表：\n"
+        )
+    else:
+        intro = (
+            f"下面是今天从 arXiv {topic}新投稿中选出的 {len(selected)} 篇论文（标题 + 摘要）。\n"
+            "请为每篇写中文精读（titleZh / why / points / keywords）。\n\n"
+            "严格输出一个 JSON 对象（不要 Markdown 代码块、不要任何额外文字），结构如下：\n"
+            '{\n'
+            '  "papers": {\n'
+            '    "<arxiv id>": {\n'
+            '      "titleZh": "中文标题",\n'
+            '      "why": "2-3 句通俗解释为什么值得读",\n'
+            '      "points": ["核心贡献 1", "核心贡献 2", "核心贡献 3"],\n'
+            '      "keywords": ["关键词 1", "关键词 2", "关键词 3"]\n'
+            "    }\n"
+            "  }\n"
+            "}\n\n论文列表：\n"
+        )
+    return intro + "\n".join(lines)
+
+
+def build_meta_prompt(selected: list[dict], papers: dict) -> str:
+    lines = []
+    for index, item in enumerate(selected, 1):
+        pid = str(item.get("id"))
+        zh = papers.get(pid) or {}
+        lines.append(f"[{index}] {item.get('group')}｜{zh.get('titleZh') or item.get('title')}")
     return (
-        "下面是今天从 arXiv 数学与理论物理新投稿中选出的 10 篇论文（标题 + 摘要）。\n"
-        "请为每篇写中文精读，并写今日头条、今日总览和 3 条观察。\n\n"
-        "严格输出一个 JSON 对象（不要 Markdown 代码块、不要任何额外文字），结构如下：\n"
-        '{\n'
-        '  "headline": "一句不超过 30 字的中文标题",\n'
-        '  "overview": "2-3 句中文总览",\n'
-        '  "observations": ["观察 1", "观察 2", "观察 3"],\n'
-        '  "papers": {\n'
-        '    "<arxiv id>": {\n'
-        '      "titleZh": "中文标题",\n'
-        '      "why": "2-3 句通俗解释为什么值得读",\n'
-        '      "points": ["核心贡献 1", "核心贡献 2", "核心贡献 3"],\n'
-        '      "keywords": ["关键词 1", "关键词 2", "关键词 3"]\n'
-        "    }\n"
-        "  }\n"
-        "}\n\n论文列表：\n" + "\n".join(lines)
+        f"下面是今天从 arXiv 数学、理论物理与量化经济新投稿中选出的 {len(selected)} 篇论文的中文标题。\n"
+        "请写今日头条（headline，不超过 30 字）、今日总览（overview，2-3 句）和 3 条观察（observations）。\n"
+        "严格输出一个 JSON 对象（不要 Markdown 代码块、不要任何额外文字）：\n"
+        '{"headline": "...", "overview": "...", "observations": ["...", "...", "..."]}\n\n'
+        "论文列表：\n" + "\n".join(lines)
     )
 
 
@@ -83,7 +117,7 @@ def fallback(papers: dict, reason: str) -> dict:
         "autoReason": reason,
         "headline": "arXiv 今日精选：自动摘要模式",
         "overview": (
-            f"今天选出 {len(selected)} 篇数学与理论物理新投稿。中文精读模型本次未成功调用（{reason}），"
+            f"今天选出 {len(selected)} 篇数学、理论物理与量化经济新投稿。中文精读模型本次未成功调用（{reason}），"
             "这里仅保留原文标题与摘要要点，供快速浏览。"
         ),
         "observations": ["本篇为自动兜底版本，未经过模型润色；可稍后重新运行生成完整中文精读。"],
@@ -136,7 +170,7 @@ def normalize(payload: dict, papers: dict) -> dict:
     return result
 
 
-def call_llm(prompt: str, api_key: str, base_url: str, model: str) -> str:
+def call_llm(prompt: str, api_key: str, base_url: str, model: str, max_tokens: int = 4096) -> str:
     url = base_url.rstrip("/") + "/chat/completions"
     body = {
         "model": model,
@@ -145,7 +179,7 @@ def call_llm(prompt: str, api_key: str, base_url: str, model: str) -> str:
             {"role": "user", "content": prompt},
         ],
         "temperature": 0.4,
-        "max_tokens": 4096,
+        "max_tokens": max_tokens,
     }
     headers = {
         "Authorization": "Bearer " + api_key,
@@ -190,11 +224,14 @@ def main() -> int:
     base_url = env("ARXIV_LLM_BASE_URL", "https://api.deepseek.com")
     if out_path.exists() and not args.force:
         existing = read_json(out_path, {}) or {}
+        wanted = {str(item.get("id")) for item in selected}
+        have = set((existing.get("papers") or {}).keys())
+        stale = not wanted.issubset(have)
         upgradeable = existing.get("auto") is True and bool(api_key) and "models.github.ai" not in base_url
-        if not upgradeable:
+        if not (upgradeable or stale):
             print(f"[summarize] 已存在 {out_path.name}，跳过（加 --force 可重新生成）")
             return 0
-        print("[summarize] 现有的是兜底摘要，检测到已配置模型凭据，重新生成")
+        print("[summarize] 现有摘要与当前论文集合不一致或仍是兜底版本，重新生成")
     if "models.github.ai" in base_url:
         result = fallback(papers, "GitHub Models 已于 2026-07-30 退役")
         result["date"] = args.date
@@ -211,9 +248,28 @@ def main() -> int:
         return 0
 
     try:
-        raw = call_llm(build_prompt(selected), api_key, base_url, args.model)
-        payload = extract_json(raw)
-        result = normalize(payload, papers)
+        order = {"Math": 0, "Physics": 1, "Econ": 2}
+        ordered = sorted(selected, key=lambda item: (order.get(item.get("group"), 9), item.get("published", "")))
+        merged_papers: dict = {}
+        chunks = [ordered[i : i + 10] for i in range(0, len(ordered), 10)] or [ordered]
+        for index, chunk in enumerate(chunks, 1):
+            print(f"[summarize] 模型 {args.model} 生成第 {index}/{len(chunks)} 批（{len(chunk)} 篇）")
+            raw = call_llm(build_prompt(chunk, include_meta=False), api_key, base_url, args.model)
+            payload = extract_json(raw)
+            merged_papers.update(normalize(payload, {"selected": chunk})["papers"])
+        meta: dict = {}
+        try:
+            raw_meta = call_llm(build_meta_prompt(selected, merged_papers), api_key, base_url, args.model, max_tokens=800)
+            meta = extract_json(raw_meta)
+        except (urllib.error.URLError, json.JSONDecodeError, KeyError, ValueError) as meta_error:
+            print(f"[summarize] 头条/总览生成失败（{meta_error}），使用默认文案", file=sys.stderr)
+            meta = fallback(papers, "meta fallback")
+        result = {
+            "headline": str(meta.get("headline") or "").strip(),
+            "overview": str(meta.get("overview") or "").strip(),
+            "observations": [str(x).strip() for x in (meta.get("observations") or []) if str(x).strip()],
+            "papers": merged_papers,
+        }
         missing = [key for key in ("headline", "overview", "observations") if not result.get(key)]
         if missing:
             raise ValueError("模型输出缺少字段: " + ", ".join(missing))

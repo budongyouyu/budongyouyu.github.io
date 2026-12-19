@@ -34,5 +34,11 @@
     "name": "引力与宇宙",
     "query": "cat:gr-qc OR cat:astro-ph.CO",
     "color": "#8aa4c8"
+  },
+  {
+    "key": "q-fin",
+    "name": "量化经济",
+    "query": "cat:q-fin.GN OR cat:q-fin.PM OR cat:q-fin.TR OR cat:q-fin.RM OR cat:q-fin.MF OR cat:q-fin.CP OR cat:q-fin.ST OR cat:q-fin.EC OR cat:q-fin.PR",
+    "color": "#f0a35e"
   }
 ]

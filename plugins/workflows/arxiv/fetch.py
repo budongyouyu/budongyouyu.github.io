@@ -33,7 +33,14 @@ NS = {
 GROUPS = {
     "Math": "cat:math.AP OR cat:math.AG OR cat:math.PR OR cat:math.ST OR cat:math.NT OR cat:math.CO",
     "Physics": "cat:hep-th OR cat:quant-ph OR cat:gr-qc",
+    "Econ": (
+        "cat:q-fin.GN OR cat:q-fin.PM OR cat:q-fin.TR OR cat:q-fin.RM OR cat:q-fin.MF "
+        "OR cat:q-fin.CP OR cat:q-fin.ST OR cat:q-fin.EC OR cat:q-fin.PR"
+    ),
 }
+
+# 每组入选篇数（合计 20）
+GROUP_COUNTS = {"Math": 5, "Physics": 5, "Econ": 10}
 
 HOT_TERMS = [
     "agent", "agents", "reasoning", "large language model", "language model",
@@ -163,7 +170,7 @@ def main() -> int:
                 wait = 45 * round_no
                 print(f"  {group}: wait {wait}s before retry", file=sys.stderr)
                 time.sleep(wait)
-        chosen = select(pool, args.per_group)
+        chosen = select(pool, GROUP_COUNTS.get(group, args.per_group))
         for item in chosen:
             item["group"] = group
         groups[group] = chosen

@@ -9,7 +9,7 @@
   1. heat    研究热度快照   heat.py   -> data/heat-<date>.json
                                         assets/heat-<date>.svg
                                         reports/heat-<date>.md
-  2. fetch   采集 + 初筛     fetch.py  -> data/papers-<date>.json（各抓 40 篇，各选 5 篇）
+  2. fetch   采集 + 初筛     fetch.py  -> data/papers-<date>.json（各抓 40 篇，分别选 5 / 5 / 10 篇（共 20 篇））
   3. digest  中文精读        data/summaries-<date>.json
              该文件由「精读步骤」写入（模型/人读摘要后落盘）；缺失时本脚本会生成骨架并以
              退出码 3 停下，绝不编造内容。
@@ -53,7 +53,7 @@ def run_step(label: str, command: list[str], timeout: int) -> int:
 
 
 def scaffold_summaries(post_date: str) -> Path:
-    """生成中文精读骨架：只列 10 篇的 id / 原题，正文留空，等精读步骤填写。"""
+    """生成中文精读骨架：只列 20 篇的 id / 原题，正文留空，等精读步骤填写。"""
     papers_path = DATA / f"papers-{post_date}.json"
     skeleton: dict = {
         "date": post_date,
@@ -146,7 +146,7 @@ def main() -> int:
             return code or 2
     if not summaries_path.exists():
         path = scaffold_summaries(post_date)
-        print("\n3/4 中文精读：还缺 10 篇中文摘要。", file=sys.stderr)
+        print("\n3/4 中文精读：还缺 20 篇中文摘要。", file=sys.stderr)
         print(f"    已生成骨架：{path}", file=sys.stderr)
         print("    请逐篇填 titleZh / why / points / keywords，并补 headline、overview、observations，", file=sys.stderr)
         print(f"    然后重跑：node run.mjs --no-heat --no-fetch --date {post_date}", file=sys.stderr)

@@ -4,10 +4,10 @@
 
 | 功能 | 阶段 | 脚本 | 一句话 |
 |---|---|---|---|
-| 研究热度 | heat | `heat.py` | 6 个领域在节点日 / 近 7 日 / 前 7 日的投稿量、7 日占比、动量、温度标签 |
-| 采集初筛 | fetch | `fetch.py` | 数学 6 类 + 理论物理 3 类各抓 40 篇，按关键词/时效/交叉列表打分，各取 5 篇 |
-| 中文精读 | digest | `data/summaries-<date>.json` | 10 篇的中文标题、理由、三条贡献、关键词（外部编辑，脚本不编造） |
-| 渲染成稿 | render | `render.py` | 校验后生成「热度报表 + 10 篇精读」正文、封面、manifest 发布包 |
+| 研究热度 | heat | `heat.py` | 7 个领域在节点日 / 近 7 日 / 前 7 日的投稿量、7 日占比、动量、温度标签 |
+| 采集初筛 | fetch | `fetch.py` | 数学 6 类 + 理论物理 3 类 + 量化经济 9 类各抓 40 篇，按关键词/时效/交叉列表打分，分别取 5 / 5 / 10 篇（共 20 篇） |
+| 中文精读 | digest | `data/summaries-<date>.json` | 20 篇的中文标题、理由、三条贡献、关键词（外部编辑或 `summarize.py` 自动生成） |
+| 渲染成稿 | render | `render.py` | 校验后生成「热度报表 + 20 篇精读」正文、封面、manifest 发布包 |
 | 发布构建 | publish | `run.mjs` → 站点 `scripts/publish.mjs` | 发布边界在网站，插件不写站点目录 |
 
 > 对外发布标识仍是 `arxiv-daily`（manifest.workflow、图片路径 `/assets/published/arxiv-daily/`），
@@ -44,7 +44,7 @@ fields.json ──> heat.py ──> data/heat-<date>.json
                           assets/heat-<date>.svg
                           reports/heat-<date>.md
 
-arXiv API ──> fetch.py ──> data/papers-<date>.json        # 40×2 池子 + 选中的 10 篇
+arXiv API ──> fetch.py ──> data/papers-<date>.json        # 40×3 池子 + 选中的 20 篇
 
 （精读步骤写入）data/summaries-<date>.json
 
@@ -63,12 +63,12 @@ run.mjs ──> G:\Project\personal-site\scripts\publish.mjs --bundle <包> --bu
 
 | 产物 | 内容 |
 |---|---|
-| `data/heat-<date>.json` | 数据节点、三个窗口的全站总量、6 个领域的计数 / 7 日占比 / 动量 / 温度标签 |
+| `data/heat-<date>.json` | 数据节点、三个窗口的全站总量、7 个领域的计数 / 7 日占比 / 动量 / 温度标签 |
 | `assets/heat-<date>.svg` | 热度横条图（深色、760px 宽） |
 | `reports/heat-<date>.md` | 单独的热度报表 Markdown（与推文同源） |
-| `data/papers-<date>.json` | 采集池、评分、选中的 10 篇（id / 标题 / 作者 / 分类 / 摘要 / 分组） |
+| `data/papers-<date>.json` | 采集池、评分、选中的 20 篇（id / 标题 / 作者 / 分类 / 摘要 / 分组） |
 | `data/summaries-<date>.json` | 中文精读；缺失时生成骨架，填完才继续 |
-| `outbox/<runId>/post.md` | 最终推文：研究热度日报 + 今日 10 篇精读 + 今日观察 + 方法边界 |
+| `outbox/<runId>/post.md` | 最终推文：研究热度日报 + 今日 20 篇精读 + 今日观察 + 方法边界 |
 | `outbox/<runId>/manifest.json` | 发布契约：workflow / slug / 分类 / 封面 / 资源映射 / 校验数字 |
 | `outbox/<runId>/assets/*` | 封面 + 热度图 |
 | `outbox/_drafts/arxiv-<date>-draft.md` | 仅在摘要不全等校验失败时出现，写明缺哪几篇 |
@@ -96,7 +96,7 @@ run.mjs ──> G:\Project\personal-site\scripts\publish.mjs --bundle <包> --bu
 
 ## 校验与失败行为
 
-- 必须 10 篇、数学 5 / 理论物理 5、每篇中文摘要齐全、热度报表非空；
+- 必须 20 篇、数学 5 / 理论物理 5 / 量化经济 10、每篇中文摘要齐全、热度报表非空；
 - 任一条不满足：写 `outbox/_drafts/`、退出码 2，不生成发布包、不碰站点；
 - 精读文件缺失：生成骨架、退出码 3；
 - 热度或采集失败但有旧数据：警告后继续；旧数据也没有则中止。
@@ -113,6 +113,7 @@ run.mjs ──> G:\Project\personal-site\scripts\publish.mjs --bundle <包> --bu
 | 量子信息 | `cat:quant-ph` |
 | 凝聚态 | `cat:cond-mat.str-el OR cat:cond-mat.mes-hall` |
 | 引力与宇宙 | `cat:gr-qc OR cat:astro-ph.CO` |
+| 量化经济（q-fin） | `cat:q-fin.GN OR cat:q-fin.PM OR cat:q-fin.TR OR cat:q-fin.RM OR cat:q-fin.MF OR cat:q-fin.CP OR cat:q-fin.ST OR cat:q-fin.EC OR cat:q-fin.PR` |
 
 换主题（基金、人才、期刊）只需替换 `fields.json` 的查询，或把 `heat.py` 里的 `arxiv_count` 换成别的数据源。
 
@@ -131,7 +132,7 @@ run.mjs ──> G:\Project\personal-site\scripts\publish.mjs --bundle <包> --bu
 
 ## 自动托管（GitHub Actions）
 
-仓库里的 `.github/workflows/arxiv-daily.yml` 每天 **08:30（北京时间，UTC 00:30）** 运行：
+仓库里的 `.github/workflows/arxiv-daily.yml` 每天 **09:17（北京时间，UTC 01:17）** 运行：
 热度快照 → 抓取初筛 → 中文精读（`summarize.py --auto-summarize`）→ 渲染 → 站点发布 →
 企业微信推送（文本 + 热度图 PNG）。可以手动 `workflow_dispatch`。
 

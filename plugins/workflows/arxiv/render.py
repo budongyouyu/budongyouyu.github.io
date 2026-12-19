@@ -3,7 +3,7 @@
 
 Inputs (all inside this plugin):
   - data/heat-YYYY-MM-DD.json       (field volume + momentum, from heat.py)
-  - data/papers-YYYY-MM-DD.json     (10 math/theory papers, from fetch.py)
+  - data/papers-YYYY-MM-DD.json     (20 math/physics/econ papers, from fetch.py)
   - data/summaries-YYYY-MM-DD.json  (Chinese editorial summaries, from the digest step)
 
 The heat report is aggregate data; the ten summaries are the only deep reads.
@@ -30,10 +30,12 @@ HEAT_ASSETS = HERE / "assets"
 DRAFTS = HERE / "outbox" / "_drafts"
 OUTBOX = HERE / "outbox"
 
-GROUPS = [("Math", "数学"), ("Physics", "理论物理")]
+GROUPS = [("Math", "数学"), ("Physics", "理论物理"), ("Econ", "量化经济")]
 GROUP_LABEL = dict(GROUPS)
-TABLE_LABEL = {"Math": "数学", "Physics": "物理"}
+TABLE_LABEL = {"Math": "数学", "Physics": "物理", "Econ": "量化经济"}
 GROUP_ORDER = [key for key, _ in GROUPS]
+EXPECTED_COUNTS = {"Math": 5, "Physics": 5, "Econ": 10}
+TOTAL_PAPERS = sum(EXPECTED_COUNTS.values())
 INK = "#e7eef8"
 MUTED = "#7f8d9f"
 FAINT = "#4e5b6c"
@@ -147,8 +149,8 @@ def make_cover(post_date: str, assets_dir: Path) -> Path:
   <circle cx="330" cy="208" r="150" fill="none" stroke="{LINE}" stroke-width=".8" opacity=".7"/>
   <circle cx="330" cy="208" r="196" fill="none" stroke="{LINE}" stroke-width=".6" stroke-dasharray="2 8" opacity=".5"/>
   <text x="46" y="386" font-family="Georgia, serif" font-size="30" fill="{INK}">arXiv Daily</text>
-  <text x="594" y="386" text-anchor="end" font-family="Consolas, monospace" font-size="9" letter-spacing="2.4" fill="{GREEN}">10 PAPERS</text>
-  <text x="594" y="410" text-anchor="end" font-family="Consolas, monospace" font-size="8" letter-spacing="2.6" fill="{INK}" opacity=".38">JIXIA / MATH · THEORY</text>
+  <text x="594" y="386" text-anchor="end" font-family="Consolas, monospace" font-size="9" letter-spacing="2.4" fill="{GREEN}">20 PAPERS</text>
+  <text x="594" y="410" text-anchor="end" font-family="Consolas, monospace" font-size="8" letter-spacing="2.6" fill="{INK}" opacity=".38">JIXIA / MATH · THEORY · ECON</text>
 </svg>
 '''
     path = assets_dir / "cover.svg"
@@ -176,7 +178,7 @@ def render(post_date: str, papers: dict, summaries: dict, heat: dict, asset_base
     overview = summaries.get("overview") or ""
     node_date = heat.get("nodeDate") or post_date
     title = f"{post_date} arXiv 研究热度与论文导读｜{headline}"
-    summary = f"数据节点 {node_date}：一份研究热度报表 + {len(ordered)} 篇数学/理论物理精读。{headline}。{first_sentence(overview, 88)}"
+    summary = f"数据节点 {node_date}：一份研究热度报表 + {len(ordered)} 篇数学/理论物理/量化经济精读。{headline}。{first_sentence(overview, 88)}"
     total_fetched = papers.get("pool") or papers.get("perGroup") or 40
 
     lines: list[str] = []
@@ -184,7 +186,7 @@ def render(post_date: str, papers: dict, summaries: dict, heat: dict, asset_base
     lines.append(f"title: {yaml_string(title)}")
     lines.append(f"date: {post_date}")
     lines.append("category: arxiv")
-    lines.append("tags: [arXiv, 研究热度, 数学, 理论物理, 论文导读]")
+    lines.append("tags: [arXiv, 研究热度, 数学, 理论物理, 量化经济, 论文导读]")
     lines.append(f"summary: {yaml_string(summary)}")
     lines.append(f"cover: {cover_url}")
     lines.append(f"papers: {len(ordered)}")
@@ -194,7 +196,7 @@ def render(post_date: str, papers: dict, summaries: dict, heat: dict, asset_base
     lines.append("")
     lines.append(f"> **今日导读**：{overview}")
     lines.append(">")
-    lines.append(f"> {len(ordered)} 篇精读 · 数学 {counts['Math']} / 理论物理 {counts['Physics']} · 热度数据节点 {node_date}")
+    lines.append(f"> {len(ordered)} 篇精读 · 数学 {counts['Math']} / 理论物理 {counts['Physics']} / 量化经济 {counts['Econ']} · 热度数据节点 {node_date}")
     lines.append("")
 
     lines.append("## 一、研究热度日报")
@@ -220,7 +222,7 @@ def render(post_date: str, papers: dict, summaries: dict, heat: dict, asset_base
     lines.append("> 口径：arXiv API `cat:` 查询 + `opensearch:totalResults`；交叉列表会重复计入，占比是相对同期全站投稿。热度是注意力指标，不是质量排名。")
     lines.append("")
 
-    lines.append("## 二、今日 10 篇精读")
+    lines.append(f"## 二、今日 {len(ordered)} 篇精读")
     lines.append("")
     lines.append("### 今日速览")
     lines.append("")
@@ -279,13 +281,13 @@ def render(post_date: str, papers: dict, summaries: dict, heat: dict, asset_base
     for key in GROUP_ORDER:
         lines.append(f"| {GROUP_LABEL[key]} | {total_fetched} | {counts[key]} | {max(0, total_fetched - counts[key])} |")
     lines.append("")
-    lines.append(f"共抓取 {total_fetched * 2} 篇，精读 {len(ordered)} 篇。")
+    lines.append(f"共抓取 {total_fetched * len(GROUP_ORDER)} 篇，精读 {len(ordered)} 篇。")
     lines.append("")
 
     lines.append("## 五、方法与边界")
     lines.append("")
     lines.append("- **热度**：arXiv API 的 `opensearch:totalResults`，分别为节点日、近 7 日、前 7 日计数；动量 = 近 7 日占比 / 前 7 日占比 − 1。")
-    lines.append("- **选文**：数学 6 个分类、理论物理 3 个分类各抓 40 篇，按关键词、时效与交叉列表评分，各取 5 篇，共 10 篇。")
+    lines.append("- **选文**：数学 6 个分类、理论物理 3 个分类、量化经济 9 个分类（q-fin）各抓 40 篇，按关键词、时效与交叉列表评分，分别取 5 / 5 / 10 篇，共 20 篇。")
     lines.append("- **导读**：中文标题、理由与要点基于论文摘要整理，不替代原文。")
     lines.append("- **边界**：预印本未经同行评审；热度是投稿量/注意力指标，不等于重要性。")
     lines.append("")
@@ -339,11 +341,11 @@ def main() -> int:
     heat = load_json(heat_path)
     selected = papers.get("selected") or []
     counts = {key: sum(1 for item in selected if item.get("group") == key) for key in GROUP_ORDER}
-    if len(selected) != 10:
-        print(f"expected 10 papers, got {len(selected)}; refusing to publish", file=sys.stderr)
+    if len(selected) != TOTAL_PAPERS:
+        print(f"expected {TOTAL_PAPERS} papers, got {len(selected)}; refusing to publish", file=sys.stderr)
         return 2
-    if counts != {"Math": 5, "Physics": 5}:
-        print(f"expected 5 math + 5 physics, got {counts}; refusing to publish", file=sys.stderr)
+    if counts != EXPECTED_COUNTS:
+        print(f"expected {EXPECTED_COUNTS}, got {counts}; refusing to publish", file=sys.stderr)
         return 2
     if not summaries.get("overview") or not summaries.get("observations"):
         print("summaries are incomplete (need overview and observations)", file=sys.stderr)

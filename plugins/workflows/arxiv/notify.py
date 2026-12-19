@@ -2,7 +2,7 @@
 """arXiv 每日导读 · 推送通知（只用标准库）。
 
 读取 status.json 的 lastRun 与对应 outbox 的 manifest/post.md 以及 data 目录下的
-heat/papers/summaries JSON，拼一条带关键数据（研究热度 + 10 篇标题）的消息推送；
+heat/papers/summaries JSON，拼一条带关键数据（研究热度 + 20 篇标题）的消息推送；
 企业微信渠道还会把 outbox/assets 里的热度图 SVG 转成 PNG 作为图片消息发送
 （需要系统里有 rsvg-convert 与中文字体）。
 
@@ -119,7 +119,7 @@ def compose(plugin_dir: Path, site_dir: Path, failed: str = "") -> tuple[str, st
     fields = heat.get("fields") or []
     if fields:
         lines.append("**研究热度**")
-        for field in fields[:6]:
+        for field in fields:
             lines.append(
                 f"· {field.get('name', '—')}：{percent(field.get('share7'))}｜{pct(field.get('momentum'))}｜{field.get('label', '—')}"
             )
