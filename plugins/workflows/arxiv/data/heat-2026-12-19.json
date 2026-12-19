@@ -1,7 +1,7 @@
 {
   "date": "2026-12-19",
   "nodeDate": "2026-12-17",
-  "generatedAt": "2026-12-19T12:37:08",
+  "generatedAt": "2026-12-19T12:52:48",
   "windows": {
     "node": "2026-12-17",
     "last7": [
@@ -93,7 +93,7 @@
       "key": "cond-mat",
       "name": "凝聚态",
       "query": "cat:cond-mat.str-el OR cat:cond-mat.mes-hall",
-      "countToday": null,
+      "countToday": 43,
       "count7": 286,
       "countPrev7": 260,
       "share7": 0.025763444734708586,
@@ -102,6 +102,20 @@
       "growth": 0.10000000000000009,
       "label": "平稳",
       "labelKey": "flat"
+    },
+    {
+      "key": "q-fin",
+      "name": "量化经济",
+      "query": "cat:q-fin.GN OR cat:q-fin.PM OR cat:q-fin.TR OR cat:q-fin.RM OR cat:q-fin.MF OR cat:q-fin.CP OR cat:q-fin.ST OR cat:q-fin.EC OR cat:q-fin.PR",
+      "countToday": 6,
+      "count7": 52,
+      "countPrev7": 47,
+      "share7": 0.004684262679037925,
+      "sharePrev7": 0.004447809217374846,
+      "momentum": 0.05316178147646289,
+      "growth": 0.1063829787234043,
+      "label": "升温",
+      "labelKey": "up"
     }
   ]
 }

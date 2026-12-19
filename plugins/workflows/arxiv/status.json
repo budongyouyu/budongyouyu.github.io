@@ -1,21 +1,39 @@
 {
   "lastRun": {
-    "date": "2026-12-19 12:38",
+    "date": "2026-12-19 12:52",
     "status": "ok",
-    "duration": "395.6s",
-    "papers": 10,
+    "duration": "229.3s",
+    "papers": 20,
     "groups": {
       "Math": 5,
-      "Physics": 5
+      "Physics": 5,
+      "Econ": 10
     },
     "heatNode": "2026-12-17",
-    "heatFields": 6,
-    "post": "outbox/20261219_123857/post.md",
-    "bundle": "outbox/20261219_123857",
-    "runId": "20261219_123857",
+    "heatFields": 7,
+    "post": "outbox/20261219_125257/post.md",
+    "bundle": "outbox/20261219_125257",
+    "runId": "20261219_125257",
     "headline": "arXiv 今日精选：自动摘要模式"
   },
   "history": [
+    {
+      "date": "2026-12-19 12:52",
+      "status": "ok",
+      "duration": "",
+      "papers": 20,
+      "groups": {
+        "Math": 5,
+        "Physics": 5,
+        "Econ": 10
+      },
+      "heatNode": "2026-12-17",
+      "heatFields": 7,
+      "post": "outbox/20261219_125257/post.md",
+      "bundle": "outbox/20261219_125257",
+      "runId": "20261219_125257",
+      "headline": "arXiv 今日精选：自动摘要模式"
+    },
     {
       "date": "2026-12-19 12:38",
       "status": "ok",
@@ -167,5 +185,5 @@
       "headline": "可证明的量子相，与 3.4% 的 AI 研究基线"
     }
   ],
-  "updatedAt": "2026-12-19T12:38:57"
+  "updatedAt": "2026-12-19T12:52:57"
 }

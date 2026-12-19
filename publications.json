@@ -3,23 +3,24 @@
   "publications": [
     {
       "workflow": "arxiv-daily",
-      "runId": "20261219_123857",
+      "runId": "20261219_125257",
       "slug": "arxiv-2026-12-19",
       "category": "arxiv",
       "date": "2026-12-19",
       "file": "arxiv/2026-12-19.md",
       "title": "2026-12-19 arXiv 研究热度与论文导读｜arXiv 今日精选：自动摘要模式",
       "cover": "/assets/published/arxiv-daily/2026-12-19/cover.svg",
-      "publishedAt": "2026-12-19T04:38:57.507Z",
-      "bundle": "plugins/workflows/arxiv/outbox/20261219_123857",
+      "publishedAt": "2026-12-19T04:52:57.888Z",
+      "bundle": "plugins/workflows/arxiv/outbox/20261219_125257",
       "checks": {
-        "papers": 10,
+        "papers": 20,
         "groups": {
           "Math": 5,
-          "Physics": 5
+          "Physics": 5,
+          "Econ": 10
         },
         "heatNode": "2026-12-17",
-        "heatFields": 6
+        "heatFields": 7
       }
     },
     {
@@ -101,5 +102,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-19T04:38:57.507Z"
+  "updatedAt": "2026-12-19T04:52:57.889Z"
 }

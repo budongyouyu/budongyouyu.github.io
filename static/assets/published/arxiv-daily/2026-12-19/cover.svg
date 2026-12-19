@@ -42,6 +42,6 @@
   <circle cx="330" cy="208" r="150" fill="none" stroke="#1c2836" stroke-width=".8" opacity=".7"/>
   <circle cx="330" cy="208" r="196" fill="none" stroke="#1c2836" stroke-width=".6" stroke-dasharray="2 8" opacity=".5"/>
   <text x="46" y="386" font-family="Georgia, serif" font-size="30" fill="#e7eef8">arXiv Daily</text>
-  <text x="594" y="386" text-anchor="end" font-family="Consolas, monospace" font-size="9" letter-spacing="2.4" fill="#7cf5e0">10 PAPERS</text>
-  <text x="594" y="410" text-anchor="end" font-family="Consolas, monospace" font-size="8" letter-spacing="2.6" fill="#e7eef8" opacity=".38">JIXIA / MATH · THEORY</text>
+  <text x="594" y="386" text-anchor="end" font-family="Consolas, monospace" font-size="9" letter-spacing="2.4" fill="#7cf5e0">20 PAPERS</text>
+  <text x="594" y="410" text-anchor="end" font-family="Consolas, monospace" font-size="8" letter-spacing="2.6" fill="#e7eef8" opacity=".38">JIXIA / MATH · THEORY · ECON</text>
 </svg>

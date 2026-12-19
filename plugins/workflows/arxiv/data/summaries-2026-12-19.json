@@ -2,7 +2,7 @@
   "auto": true,
   "autoReason": "没有可用的模型凭据（未配置 ARXIV_LLM_API_KEY）",
   "headline": "arXiv 今日精选：自动摘要模式",
-  "overview": "今天选出 10 篇数学与理论物理新投稿。中文精读模型本次未成功调用（没有可用的模型凭据（未配置 ARXIV_LLM_API_KEY）），这里仅保留原文标题与摘要要点，供快速浏览。",
+  "overview": "今天选出 20 篇数学、理论物理与量化经济新投稿。中文精读模型本次未成功调用（没有可用的模型凭据（未配置 ARXIV_LLM_API_KEY）），这里仅保留原文标题与摘要要点，供快速浏览。",
   "observations": [
     "本篇为自动兜底版本，未经过模型润色；可稍后重新运行生成完整中文精读。"
   ],
@@ -125,6 +125,126 @@
       ],
       "keywords": [
         "math.CO"
+      ]
+    },
+    "2612.29093": {
+      "titleZh": "AFPA: Alternating FBSDE--PINN Algorithm for Structural Carbon Allowance Pricing",
+      "why": "Structural models of emission trading systems determine the price of a carbon allowance based on market fundamentals, such as electricity demand, fuel prices, and cumulative emissions.",
+      "points": [
+        "Structural models of emission trading systems determine the price of a carbon allowance based on market fundamentals, such as electricity demand, fuel prices, and cumulative emissions.",
+        "Because the emission rate depends on the allowance price via the merit order of power generation, the allowance price is the solution to a fully coupled forward--backward stochastic differential equation (FBSDE).",
+        "Equivalently, it solves a nonlinear, degenerate parabolic partial differential equation (PDE) in several state variables with a discontinuous terminal condition."
+      ],
+      "keywords": [
+        "q-fin.CP"
+      ]
+    },
+    "2612.28446": {
+      "titleZh": "Conic Reformulations and Lagrangian Decomposition for the Multiproduct Newsvendor Problem with a Fixed-Cost Budget Constraint",
+      "why": "A multiproduct newsvendor problem is considered in which a retailer simultaneously selects the product types to carry and their order quantities, subject to a shared inventory-capacity constraint and a separate budget for the fixed costs of introducing product types.",
+      "points": [
+        "A multiproduct newsvendor problem is considered in which a retailer simultaneously selects the product types to carry and their order quantities, subject to a shared inventory-capacity constraint and a separate budget for the fixed costs of introducing product types.",
+        "The product-type constraint leads to a mixed-integer program.",
+        "We show that the problem is NP-hard for any demand distribution, and that its cardinality-constrained special case is NP-hard for bounded or discrete demand distributions."
+      ],
+      "keywords": [
+        "math.OC"
+      ]
+    },
+    "2612.28139": {
+      "titleZh": "Calibrating Local Rough Volatility Models: A Lifted Optimal-Transport Formulation Solved by Neural Operators",
+      "why": "We develop a method for repeatedly calibrating local stochastic volatility models to European option prices using rough Heston as a reference model.",
+      "points": [
+        "We develop a method for repeatedly calibrating local stochastic volatility models to European option prices using rough Heston as a reference model.",
+        "A finite-factor Markovian approximation of the rough variance dynamics leads to a semimartingale optimal transport problem with option prices as equality constraints and deviations from the reference characteristics as a cost.",
+        "We derive the dual Hamilton-Jacobi-Bellman equation and an explicit feedback formula for the optimal spot variance."
+      ],
+      "keywords": [
+        "q-fin.CP"
+      ]
+    },
+    "2612.27852": {
+      "titleZh": "Beyond Numerical Accuracy: Assessing the Temporal Resolution of LLM Recall in Government Bond Yields",
+      "why": "Large language models (LLMs) used for forecasting and backtesting on historical financial data may already contain the outcomes, creating look-ahead bias.",
+      "points": [
+        "Large language models (LLMs) used for forecasting and backtesting on historical financial data may already contain the outcomes, creating look-ahead bias.",
+        "Recall probes assess this risk by querying a model for past values and scoring numerical error.",
+        "For slowly moving series, however, a small error does not show that the answers track short-term movements, because interpolation between weekly values is already accurate."
+      ],
+      "keywords": [
+        "cs.CL"
+      ]
+    },
+    "2612.26143": {
+      "titleZh": "Sequential Admission and Predictive Participation of Symbolic Rules in Self-Evolving Agents under Delayed Feedback",
+      "why": "When a self-evolving forecasting agent proposes a new symbolic rule, the holding-period return labels required to validate it have not yet settled.",
+      "points": [
+        "When a self-evolving forecasting agent proposes a new symbolic rule, the holding-period return labels required to validate it have not yet settled.",
+        "When should the rule be formally admitted, and how much may it participate during probation?",
+        "We propose Martingale-CEGAR, decoupling reversible probationary weight from formal structural commitment."
+      ],
+      "keywords": [
+        "stat.AP"
+      ]
+    },
+    "2612.26053": {
+      "titleZh": "Equilibrium Prices in Heterogeneous Financial Markets: A Free Energy Approach",
+      "why": "We model a financial market as a population of agents heterogeneous in holdings, valuations, and types, coupled through a single market-clearing price.",
+      "points": [
+        "We model a financial market as a population of agents heterogeneous in holdings, valuations, and types, coupled through a single market-clearing price.",
+        "One free energy sets the trading utility against the entropy of the population and adds three pulls on valuations, chartist, fundamental and herd.",
+        "Every market in the paper follows from it by freezing components of the population."
+      ],
+      "keywords": [
+        "math.DS"
+      ]
+    },
+    "2612.25119": {
+      "titleZh": "Pareto Optimality for Distortion Risk Measures Beyond Risk Aversion",
+      "why": "This paper studies Pareto-optimal risk sharing under distortion risk measures beyond universal risk aversion.",
+      "points": [
+        "This paper studies Pareto-optimal risk sharing under distortion risk measures beyond universal risk aversion.",
+        "In a general constrained framework, we identify conditions under which every Pareto-optimal allocation can be supported by weighted-sum optimization, covering both risk-averse and risk-seeking agents.",
+        "For two agents, we develop an alternative formulation based on constrained optimization."
+      ],
+      "keywords": [
+        "q-fin.RM"
+      ]
+    },
+    "2612.23417": {
+      "titleZh": "LEXICON: Making Factors Talk with Language-Grounded Anchors in Stock Return Prediction",
+      "why": "Modern neural architectures improve cross-sectional stock-return prediction, but their latent representations lack stable financial identities across stocks and dates.",
+      "points": [
+        "Modern neural architectures improve cross-sectional stock-return prediction, but their latent representations lack stable financial identities across stocks and dates.",
+        "We propose LEXICON, an interpretable factor model in which prediction and explanation share one computation path.",
+        "LEXICON comprises: (i) a frozen anchor dictionary of atomic financial concepts, expressed as natural-language propositions tied to market states observable at prediction time and embedded by a frozen language model; (ii) a temporal-cross-sectional encoder grounded using those observed states; and (iii) balanced Optimal Transport that composes anchors into factors."
+      ],
+      "keywords": [
+        "cs.LG"
+      ]
+    },
+    "2612.21695": {
+      "titleZh": "Probabilistic mid-price forecasting with relative order book representations",
+      "why": "Probabilistic mid-price forecasting guides liquidity provision, yet differing price scales, depth, and static-quote rates complicate calibration across stocks.",
+      "points": [
+        "Probabilistic mid-price forecasting guides liquidity provision, yet differing price scales, depth, and static-quote rates complicate calibration across stocks.",
+        "Existing workflows either leak unit mismatch or collapse spreads under adaptive scaling, while models entangle coordinates with bilateral history.",
+        "To separate both effects, the Relative-state Limit Order Book predictor (RelaLOB) pairs relative coordinates with window attention and a bid-ask branch."
+      ],
+      "keywords": [
+        "q-fin.TR"
+      ]
+    },
+    "2612.21344": {
+      "titleZh": "Implied Volatility Surface Forecasting Under Earnings-Driven Distribution Shift: Transfer from Ordinary Trading Days",
+      "why": "Forecasting models work when test days look like training days.",
+      "points": [
+        "Forecasting models work when test days look like training days.",
+        "For the implied-volatility surface this usually holds, since the surface changes little from one day to the next.",
+        "The exception arrives on a schedule."
+      ],
+      "keywords": [
+        "cs.AI"
       ]
     }
   },
