@@ -121,7 +121,7 @@ def main() -> int:
 
     # 2/4 采集与初筛
     if not args.no_fetch:
-        code = run_step("2/4 采集与初筛", [sys.executable, str(FETCH), "--date", post_date], timeout=900)
+        code = run_step("2/4 采集与初筛", [sys.executable, str(FETCH), "--date", post_date], timeout=1500)
         if code != 0:
             if papers_path.exists():
                 print("!! 采集失败，继续使用已有 data/papers 文件", file=sys.stderr)

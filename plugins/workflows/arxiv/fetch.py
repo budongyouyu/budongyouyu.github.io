@@ -48,7 +48,7 @@ def normalize(text: str | None) -> str:
     return re.sub(r"\s+", " ", (text or "")).strip()
 
 
-def fetch_group(opener: urllib.request.OpenerDirector, query: str, limit: int, retries: int = 4) -> list[dict]:
+def fetch_group(opener: urllib.request.OpenerDirector, query: str, limit: int, retries: int = 6) -> list[dict]:
     params = urllib.parse.urlencode({
         "search_query": query,
         "start": 0,
@@ -70,7 +70,7 @@ def fetch_group(opener: urllib.request.OpenerDirector, query: str, limit: int, r
             if attempt < retries:
                 wait = 8.0 * attempt
                 if isinstance(error, urllib.error.HTTPError) and error.code in (429, 503):
-                    wait = 15.0 * attempt
+                    wait = max(wait, 20.0 * attempt)
                 print(f"  fetch retry {attempt} in {wait:.0f}s: {error}", file=sys.stderr)
                 time.sleep(min(wait, 120.0))
     else:

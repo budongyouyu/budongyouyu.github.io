@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
 """arXiv 每日导读 · 中文精读自动生成（10 篇 + headline/overview/observations）。
 
-默认调用 GitHub Models（Actions 里用 GITHUB_TOKEN，权限 models: read）：
-    https://models.github.ai/inference/chat/completions
+默认调用 OpenAI 兼容接口（如 DeepSeek）：
+    ARXIV_LLM_API_KEY       API key（必须；没有则直接写兜底版本）
+    ARXIV_LLM_BASE_URL      默认 https://api.deepseek.com
+    ARXIV_LLM_MODEL         默认 deepseek-chat
 
-也可用任意 OpenAI 兼容接口（本地 / 其他平台）：
-    ARXIV_LLM_API_KEY       API key
-    ARXIV_LLM_BASE_URL      默认 https://models.github.ai/inference
-    ARXIV_LLM_MODEL         默认 openai/gpt-4o-mini
+注：GitHub Models（models.github.ai）已于 2026-07-30 退役，现在对任何请求都只返回
+"OK"，所以这里不再默认使用它；检测到该域名会直接走兜底摘要。
 
 如果模型调用失败，脚本不会让工作流中断：会写出一个基于原标题/摘要的兜底版本
 （标记 auto=true），保证当天仍能发布与推送。用 --force 可强制重新生成。
@@ -175,7 +175,7 @@ def main() -> int:
     parser.add_argument("--date", default=date.today().isoformat())
     parser.add_argument("--papers", default="")
     parser.add_argument("--output", default="")
-    parser.add_argument("--model", default=env("ARXIV_LLM_MODEL", "openai/gpt-4o-mini"))
+    parser.add_argument("--model", default=env("ARXIV_LLM_MODEL", "deepseek-chat"))
     parser.add_argument("--force", action="store_true")
     args = parser.parse_args()
 
@@ -190,10 +190,17 @@ def main() -> int:
         return 0
 
     selected = papers["selected"]
-    api_key = env("ARXIV_LLM_API_KEY") or env("GITHUB_TOKEN")
-    base_url = env("ARXIV_LLM_BASE_URL", "https://models.github.ai/inference")
+    api_key = env("ARXIV_LLM_API_KEY")
+    base_url = env("ARXIV_LLM_BASE_URL", "https://api.deepseek.com")
+    if "models.github.ai" in base_url:
+        result = fallback(papers, "GitHub Models 已于 2026-07-30 退役")
+        result["date"] = args.date
+        out_path.parent.mkdir(parents=True, exist_ok=True)
+        out_path.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        print(f"[summarize] GitHub Models 已退役，写出兜底版本: {out_path}", file=sys.stderr)
+        return 0
     if not api_key:
-        result = fallback(papers, "没有可用的模型凭据")
+        result = fallback(papers, "没有可用的模型凭据（未配置 ARXIV_LLM_API_KEY）")
         result["date"] = args.date
         out_path.parent.mkdir(parents=True, exist_ok=True)
         out_path.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")

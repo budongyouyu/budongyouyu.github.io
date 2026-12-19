@@ -106,6 +106,11 @@ def pct_change(value: float | None, digits: int = 1) -> str:
     return f"{value * 100:+,.{digits}f}%"
 
 
+def shown(value) -> str:
+    """表格单元格：None / 缺失统一显示为 —（API 被限流时某些计数会是 None）。"""
+    return "—" if value is None else str(value)
+
+
 def make_cover(post_date: str, assets_dir: Path) -> Path:
     assets_dir.mkdir(parents=True, exist_ok=True)
     nodes = [
@@ -197,17 +202,17 @@ def render(post_date: str, papers: dict, summaries: dict, heat: dict, asset_base
     lines.append(f"数据节点：**{node_date}**（最近有提交的日期）；近 7 日窗口与前一 7 日对比。")
     totals = heat.get("totals") or {}
     lines.append(
-        f"节点日全站 {totals.get('today', '—')} 篇；近 7 日 {totals.get('last7', '—')} 篇；"
-        f"前 7 日 {totals.get('prev7', '—')} 篇。"
+        f"节点日全站 {shown(totals.get('today'))} 篇；近 7 日 {shown(totals.get('last7'))} 篇；"
+        f"前 7 日 {shown(totals.get('prev7'))} 篇。"
     )
     lines.append("")
     lines.append("| 领域 | 节点日 | 近 7 日 | 前 7 日 | 7 日占比 | 动量 | 温度 |")
     lines.append("|---|---:|---:|---:|---:|---:|---|")
     for field in heat.get("fields") or []:
         lines.append(
-            f"| {field.get('name', '—')} | {field.get('countToday', '—')} | {field.get('count7', '—')} | "
-            f"{field.get('countPrev7', '—')} | {pct(field.get('share7'))} | "
-            f"{pct_change(field.get('momentum'))} | {field.get('label', '—')} |"
+            f"| {field.get('name', '—')} | {shown(field.get('countToday'))} | {shown(field.get('count7'))} | "
+            f"{shown(field.get('countPrev7'))} | {pct(field.get('share7'))} | "
+            f"{pct_change(field.get('momentum'))} | {shown(field.get('label'))} |"
         )
     lines.append("")
     lines.append(f"![研究热度]({asset_base}heat-{post_date}.svg)")

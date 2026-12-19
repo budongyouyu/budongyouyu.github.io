@@ -10,7 +10,6 @@ permissions:
   contents: write
   pages: write
   id-token: write
-  models: read
 
 concurrency:
   group: arxiv-daily
@@ -19,7 +18,7 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
 
@@ -42,8 +41,9 @@ jobs:
           JIXIA_SITE: ${{ github.workspace }}
           JIXIA_PLUGINS: ${{ github.workspace }}/plugins/workflows
           TZ: Asia/Shanghai
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          ARXIV_LLM_MODEL: ${{ vars.ARXIV_LLM_MODEL || 'openai/gpt-4o-mini' }}
+          ARXIV_LLM_API_KEY: ${{ secrets.ARXIV_LLM_API_KEY }}
+          ARXIV_LLM_BASE_URL: ${{ vars.ARXIV_LLM_BASE_URL || 'https://api.deepseek.com' }}
+          ARXIV_LLM_MODEL: ${{ vars.ARXIV_LLM_MODEL || 'deepseek-chat' }}
         run: |
           cd plugins/workflows/arxiv
           node run.mjs --auto-summarize
