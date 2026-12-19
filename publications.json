@@ -3,15 +3,15 @@
   "publications": [
     {
       "workflow": "arxiv-daily",
-      "runId": "20261219_125257",
+      "runId": "20261219_135835",
       "slug": "arxiv-2026-12-19",
       "category": "arxiv",
       "date": "2026-12-19",
       "file": "arxiv/2026-12-19.md",
-      "title": "2026-12-19 arXiv 研究热度与论文导读｜arXiv 今日精选：自动摘要模式",
+      "title": "2026-12-19 arXiv 研究热度与论文导读｜今日arXiv：量子码分类与碳定价算法领衔",
       "cover": "/assets/published/arxiv-daily/2026-12-19/cover.svg",
-      "publishedAt": "2026-12-19T04:52:57.888Z",
-      "bundle": "plugins/workflows/arxiv/outbox/20261219_125257",
+      "publishedAt": "2026-12-19T05:58:35.607Z",
+      "bundle": "plugins/workflows/arxiv/outbox/20261219_135835",
       "checks": {
         "papers": 20,
         "groups": {
@@ -102,5 +102,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-19T04:52:57.889Z"
+  "updatedAt": "2026-12-19T05:58:35.607Z"
 }

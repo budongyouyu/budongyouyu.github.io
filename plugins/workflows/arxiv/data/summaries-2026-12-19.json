@@ -1,252 +1,339 @@
 {
-  "auto": true,
-  "autoReason": "没有可用的模型凭据（未配置 ARXIV_LLM_API_KEY）",
-  "headline": "arXiv 今日精选：自动摘要模式",
-  "overview": "今天选出 20 篇数学、理论物理与量化经济新投稿。中文精读模型本次未成功调用（没有可用的模型凭据（未配置 ARXIV_LLM_API_KEY）），这里仅保留原文标题与摘要要点，供快速浏览。",
+  "headline": "今日arXiv：量子码分类与碳定价算法领衔",
+  "overview": "今日投稿覆盖数学、理论物理与量化经济三大板块。理论物理聚焦对称性、量子码与假真空衰变，数学侧重数论、随机分析与图论分类，量化经济则集中于碳配额定价、波动率建模与股票收益预测等金融工程问题。整体呈现对称性分类与机器学习方法并进的趋势。",
   "observations": [
-    "本篇为自动兜底版本，未经过模型润色；可稍后重新运行生成完整中文精读。"
+    "理论物理板块多篇围绕对称性与对偶性展开，从Potts模型的连续非可逆对称性到量子码分类，显示对称性方法在量子信息与统计物理中的持续渗透。",
+    "数学板块兼具纯数论与组合图论，pro-p远阿贝尔几何、距离遗传图分类与Litt游戏获胜概率并列，体现从代数几何到博弈论的广泛跨度。",
+    "量化经济投稿高度集中于定价与预测算法，碳配额FBSDE-PINN、神经算子波动率校准与语言锚点因子预测共同指向机器学习在金融建模中的深度应用。"
   ],
   "papers": {
-    "2612.29417": {
-      "titleZh": "Continuous non-invertible symmetries in the Potts model",
-      "why": "We show that the 1+1$D$ $Q$-state Potts model for ${Q\\ge 4}$ hosts continuous families of non-invertible symmetries.",
+    "2612.29309": {
+      "titleZh": "Litt游戏中的有限时域获胜概率",
+      "why": "这篇论文研究一个看似简单的随机串计数游戏：两位玩家各自选择一个等长单词，看谁在同一个随机串中出现的重叠次数更多。作者证明了自相关较小的单词在足够长的串上严格更可能获胜，并给出了精确的临界长度，还讨论了偏置字母表下的情形。结论对组合概率和形式化验证都有参考价值。",
       "points": [
-        "We show that the 1+1$D$ $Q$-state Potts model for ${Q\\ge 4}$ hosts continuous families of non-invertible symmetries.",
-        "These symmetries commute with the Hamiltonian away from criticality and even in the presence of disorder.",
-        "The symmetries are constructed from quantum permutation groups: the quantum generalization of classical permutation groups governing the corresponding invertible $S_Q$ symmetries."
+        "证明自相关较小的单词从某个显式长度 n0 起严格更可能获胜，而在 n0 之前两者获胜概率相等；在 n0 处获胜计数恰好相差一个字符串。",
+        "证明在自相关不相等时，每位玩家严格获胜的概率始终低于二分之一，从而证明了 Basdevant 等人猜想 2 在公平硬币下的情形，并推广到任意有限均匀字母表。",
+        "将方法推广到字母概率不等的情形：当没有字母概率超过三分之一时证明二分之一上界，并在重叠条件成立时给出排序；还刻画了加权自重叠不同时任意字母律下的长串行为，并指出偏置硬币下优势可能因一次抛掷而反转。",
+        "主要定理及多数结果已在 Lean 中形式化。"
       ],
       "keywords": [
-        "cond-mat.str-el"
-      ]
-    },
-    "2612.29379": {
-      "titleZh": "Extremality Horizons and the Boundaries of Complex Moduli Space",
-      "why": "We derive extremal gravitational instanton solutions for theories of coupled axions, moduli, and gravity through the gradient flow of a scalar function.",
-      "points": [
-        "We derive extremal gravitational instanton solutions for theories of coupled axions, moduli, and gravity through the gradient flow of a scalar function.",
-        "This scalar function, evaluated on the asymptotic field values, is equal to the classical action evaluated on the instanton solution (up to a boundary term in the instanton core).",
-        "Using this result, we show that for axion theories obtained by compactifying a gauge theory on a circle, there are classical extremal instanton solutions whose action matches that expected from wrapping the worldline of an extremal charged black hole on the circle."
-      ],
-      "keywords": [
-        "hep-th"
-      ]
-    },
-    "2612.29370": {
-      "titleZh": "False vacuum decay near a tricritical point on quantum hardware",
-      "why": "False-vacuum decay is a paradigmatic non-perturbative phenomenon whose real-time dynamics remain challenging to simulate classically.",
-      "points": [
-        "False-vacuum decay is a paradigmatic non-perturbative phenomenon whose real-time dynamics remain challenging to simulate classically.",
-        "Quantum computers offer a promising alternative, but resolving these dynamics on noisy hardware requires careful validation.",
-        "The O'Brien-Fendley spin chain provides a controlled setting to test semiclassical predictions and assess the capabilities of present-day quantum processors."
-      ],
-      "keywords": [
-        "quant-ph"
-      ]
-    },
-    "2612.29346": {
-      "titleZh": "Screening operators and Lie algebra symmetry of q-characters",
-      "why": "We extend the action of the screening operators of a simply-laced quantum affine algebra U_q(g^) to the Grothendieck ring K_0(O) of the category O of modules over its Borel subalgebra and prove that they satisfy the Serre relations of the nilpotent Lie subalgebra of g.",
-      "points": [
-        "We extend the action of the screening operators of a simply-laced quantum affine algebra U_q(g^) to the Grothendieck ring K_0(O) of the category O of modules over its Borel subalgebra and prove that they satisfy the Serre relations of the nilpotent Lie subalgebra of g.",
-        "We use these operators to define an action of the Borel subalgebra of g on K_0(O) and to describe the Grothendieck ring of the category of finite-dimensional representations of U_q(g^) as invariants of this action.",
-        "We also formulate a conjecture about this action in the non-simply laced case."
-      ],
-      "keywords": [
-        "math.QA"
-      ]
-    },
-    "2612.29331": {
-      "titleZh": "Classification of quantum codes from symmetry and duality",
-      "why": "Many families of quantum codes, such as the toric, colour and bivariate bicycle codes, are symmetric under translations.",
-      "points": [
-        "Many families of quantum codes, such as the toric, colour and bivariate bicycle codes, are symmetric under translations.",
-        "A foundational result shows that translation-invariant quantum codes in 2D Euclidean space are equivalent to copies of the toric code.",
-        "This and later results rest on the commutativity of the translation group."
-      ],
-      "keywords": [
-        "quant-ph"
-      ]
-    },
-    "2612.29376": {
-      "titleZh": "Distinct sums and arithmetic means of powers",
-      "why": "How large can a set $A\\subseteq\\{1^k,2^k,\\ldots,n^k\\}$ be if every $k$-term sum, with repetitions allowed, determines its summands up to permutation?",
-      "points": [
-        "How large can a set $A\\subseteq\\{1^k,2^k,\\ldots,n^k\\}$ be if every $k$-term sum, with repetitions allowed, determines its summands up to permutation?",
-        "For every fixed $k\\ge2$ we prove that any such $B_k$-set satisfies $|A|\\le n/(\\log n)^{1-o_k(1)}$.",
-        "Even the bound $|A|=o(n)$ was previously known only for squares, by Alon and Erdős, and for cubes and fourth powers, by Croot, Mao, Pohoata, Sheffer, and Yip."
-      ],
-      "keywords": [
-        "math.NT"
-      ]
-    },
-    "2612.29355": {
-      "titleZh": "The pro-$p$ anabelian geometry of number fields with a complex prime",
-      "why": "Let $p$ be a prime number and assume the weak $p$-adic Schanuel conjecture.",
-      "points": [
-        "Let $p$ be a prime number and assume the weak $p$-adic Schanuel conjecture.",
-        "Let $K_1$ and $K_2$ be number fields, and write $K_i^{(p)}$ for the maximal pro-$p$ Galois extension of $K_i$.",
-        "We prove the following pro-$p$ version of the Neukirch--Uchida theorem."
-      ],
-      "keywords": [
-        "math.NT"
-      ]
-    },
-    "2612.29345": {
-      "titleZh": "New thoughts on stochastic maximal regularity: a harmonic analytic approach",
-      "why": "Let $p\\in[2,\\infty)$ and let $-A$ generate a bounded $C_0$-semigroup on a $\\operatorname{UMD}$ Banach space $X$ satisfying the $\\operatorname{S}_p$-condition.",
-      "points": [
-        "Let $p\\in[2,\\infty)$ and let $-A$ generate a bounded $C_0$-semigroup on a $\\operatorname{UMD}$ Banach space $X$ satisfying the $\\operatorname{S}_p$-condition.",
-        "We prove that $A$ has stochastic maximal $L^p$-regularity if and only if it satisfies the upper square function estimate \\[ \\|t\\mapsto A^{\\frac12}\\mathrm{e}^{-tA}x\\|_{γ(\\mathbb{R}_+;X)} \\lesssim \\|x\\|_X,\\qquad x\\in D(A).",
-        "\\] This provides a stochastic analogue of Weis' characterisation of deterministic maximal $L^p$-regularity in terms of $R$-sectoriality."
-      ],
-      "keywords": [
-        "math.FA"
+        "Litt游戏",
+        "自相关",
+        "获胜概率",
+        "生成函数",
+        "Lean形式化"
       ]
     },
     "2612.29324": {
-      "titleZh": "Complete classification of distance-hereditary graphs and graph states: Local complementation orbits and entanglement classes",
-      "why": "The classification of graphs is an important problem in both graph theory and quantum information.",
+      "titleZh": "距离遗传图与图态的完全分类：局部补轨道与纠缠类",
+      "why": "距离遗传图是一类结构良好的图，其图态包括 GHZ 态、线性簇态和中继态等重要量子态。本文给出了所有带标号距离遗传图的局部补等价类的完全分类，并由此得到相应图态的纠缠分类，还证明了 Bouchet 的一个猜想在距离遗传图情形下成立。",
       "points": [
-        "The classification of graphs is an important problem in both graph theory and quantum information.",
-        "Graphs support a notion of local equivalence through local complementation, with the corresponding graph states in quantum information supporting a similar notion of equivalence under stochastic local operations and classical communication (SLOCC).",
-        "For distance-hereditary (DH) graphs, whose graph states include GHZ, linear cluster, and repeater states, the two notions are known to coincide."
+        "给出所有带标号距离遗传图的局部补轨道的完全分类，并直接导出相应图态的纠缠分类，覆盖纠缠宽度至多为一的所有稳定子态。",
+        "证明这些等价类完全由二分纠缠决定；在图论上，距离遗传图与任何具有相同割秩函数的图局部补等价，从而在距离遗传图情形下证明了 Bouchet 的猜想（该猜想一般情形下不成立）。",
+        "基于图的强分裂分解，为强分裂树的每个无图顶点附着的内部节点（junction）找到一个局部补不变量比特；强分裂树与这些比特完全确定每个轨道，含 β 个 junction 的强分裂树恰好对应 2^β 个轨道。",
+        "树和比特均由二分纠缠决定，每个比特由树中单个二分划的纠缠奇偶性给出。"
       ],
       "keywords": [
-        "quant-ph"
+        "距离遗传图",
+        "局部补",
+        "图态",
+        "纠缠分类",
+        "强分裂分解"
       ]
     },
-    "2612.29309": {
-      "titleZh": "Finite-horizon win probabilities in Litt's game",
-      "why": "Two players count overlapping occurrences of their respective words in the same random string.",
+    "2612.29345": {
+      "titleZh": "随机极大正则性的新思考：调和分析方法",
+      "why": "随机极大 L^p 正则性是随机偏微分方程理论中的核心概念，但此前缺乏类似确定性情形下 Weis 定理那样的算子刻画。本文用调和分析工具证明了随机极大正则性等价于一个上平方函数估计，并建立了带算子值核的奇异随机积分算子的 T(1) 定理。",
       "points": [
-        "Two players count overlapping occurrences of their respective words in the same random string.",
-        "The words have equal length and the letters are independent and uniform on a finite alphabet.",
-        "We prove that the word with smaller autocorrelation is strictly more likely to win at every string length from an explicit $n_0$ onwards, and that the two are equally likely to win before it."
+        "在 p∈[2,∞)、UMD 空间 X 满足 S_p 条件且 -A 生成有界 C0 半群的设定下，证明 A 具有随机极大 L^p 正则性当且仅当满足上平方函数估计 ‖t↦A^{1/2}e^{-tA}x‖_{γ(R_+;X)} ≲ ‖x‖_X。",
+        "建立带算子值核的奇异随机积分算子的 T(1) 定理；对随机极大正则性中出现的核 t↦A^{1/2}e^{-tA}，T(1) 条件恰好就是上述上平方函数估计。",
+        "在 Acquistapace–Terreni 条件下，将定理用于非自治问题：只要冻结算子一致具有该性质，非自治问题也具有随机极大 L^p 正则性。",
+        "调和分析方法还给出解析性、时间正则性、外推和加权估计等已知结果的新证明（部分更简单），并对 p∈(2,∞) 给出 S_p 条件的新刻画。"
       ],
       "keywords": [
-        "math.CO"
+        "随机极大正则性",
+        "UMD空间",
+        "平方函数估计",
+        "T(1)定理",
+        "算子值核"
       ]
     },
-    "2612.29093": {
-      "titleZh": "AFPA: Alternating FBSDE--PINN Algorithm for Structural Carbon Allowance Pricing",
-      "why": "Structural models of emission trading systems determine the price of a carbon allowance based on market fundamentals, such as electricity demand, fuel prices, and cumulative emissions.",
+    "2612.29355": {
+      "titleZh": "含复素数的数域的 pro-p 远阿贝尔几何",
+      "why": "Neukirch–Uchida 定理说明数域的绝对伽罗瓦群在多大程度上决定数域本身。本文在弱 p 进 Schanuel 猜想下证明了一个 pro-p 版本：当 p=2 或至少一个数域含复素数时，pro-p 伽罗瓦群之间的拓扑同构由唯一的域同构诱导。",
       "points": [
-        "Structural models of emission trading systems determine the price of a carbon allowance based on market fundamentals, such as electricity demand, fuel prices, and cumulative emissions.",
-        "Because the emission rate depends on the allowance price via the merit order of power generation, the allowance price is the solution to a fully coupled forward--backward stochastic differential equation (FBSDE).",
-        "Equivalently, it solves a nonlinear, degenerate parabolic partial differential equation (PDE) in several state variables with a discontinuous terminal condition."
+        "在弱 p 进 Schanuel 猜想下，对 p=2 或 K1、K2 中至少一个含复素数的情形，证明任意拓扑同构 G(K1^(p)/K1) ≅ G(K2^(p)/K2) 由唯一的域同构 τ: K2^(p) → K1^(p) 诱导，且 τ(K2)=K1。",
+        "将结论推广到 p-闭伽罗瓦扩张 Ω_i/K_i：只要 Ω1、Ω2 中至少一个含复素数，同样的断言成立。",
+        "这是 Neukirch–Uchida 定理的 pro-p 版本，条件中“含复素数”的假设是关键。"
       ],
       "keywords": [
-        "q-fin.CP"
+        "pro-p伽罗瓦群",
+        "Neukirch–Uchida定理",
+        "远阿贝尔几何",
+        "Schanuel猜想",
+        "数域"
       ]
     },
-    "2612.28446": {
-      "titleZh": "Conic Reformulations and Lagrangian Decomposition for the Multiproduct Newsvendor Problem with a Fixed-Cost Budget Constraint",
-      "why": "A multiproduct newsvendor problem is considered in which a retailer simultaneously selects the product types to carry and their order quantities, subject to a shared inventory-capacity constraint and a separate budget for the fixed costs of introducing product types.",
+    "2612.29376": {
+      "titleZh": "幂的不同和与算术平均",
+      "why": "本文研究幂集 {1^k,…,n^k} 中满足“k 项和唯一确定被加数”的子集能有多大。作者对每个固定 k≥2 证明了比此前仅对平方、立方和四次幂已知的 o(n) 更强的上界，并构造了反例说明若只要求算术平均唯一则 o(n) 不再可能。",
       "points": [
-        "A multiproduct newsvendor problem is considered in which a retailer simultaneously selects the product types to carry and their order quantities, subject to a shared inventory-capacity constraint and a separate budget for the fixed costs of introducing product types.",
-        "The product-type constraint leads to a mixed-integer program.",
-        "We show that the problem is NP-hard for any demand distribution, and that its cardinality-constrained special case is NP-hard for bounded or discrete demand distributions."
+        "对每个固定 k≥2，证明任何 B_k 集 A⊆{1^k,…,n^k} 满足 |A| ≤ n/(log n)^{1-o_k(1)}；此前即使 o(n) 上界也仅对平方、立方和四次幂已知。",
+        "猜想若只要求对 y∈A 的和 ky 唯一（等价于 x1+…+xk=ky 在 A 中只有对角解），则 o(n) 结果不再可能；对平方情形证明了这一点，回答了 Gyarmati 和 Ruzsa 的问题。",
+        "对任意 ε>0，可将自然密度至少 1-ε 的 N 的子集分成有限多个正密度类，使每类平方后不含非平凡三项等差数列。",
+        "固定加数个数 ℓ≥2 而让指数增长：对任意 ε>0，存在自然密度至少 1-ε 的单一集合 S⊆N，使 {a^k: a∈S} 对所有充分大的 k 都是 B_ℓ 集；证明结合了 Gyarmati–Ruzsa 的思想与 Pila–Wilkie o-极小点计数定理。"
       ],
       "keywords": [
-        "math.OC"
+        "B_k集",
+        "幂和",
+        "三项等差数列",
+        "Pila–Wilkie定理",
+        "Vojta猜想"
       ]
     },
-    "2612.28139": {
-      "titleZh": "Calibrating Local Rough Volatility Models: A Lifted Optimal-Transport Formulation Solved by Neural Operators",
-      "why": "We develop a method for repeatedly calibrating local stochastic volatility models to European option prices using rough Heston as a reference model.",
+    "2612.29331": {
+      "titleZh": "由对称性与对偶性分类量子码",
+      "why": "许多重要量子码（环面码、颜色码、双变量自行车码）都具有平移对称性，而以往分类依赖平移群的可交换性。本文把分类推广到非交换对称群，证明满足庞加莱对偶的等变量子码在粗粒化、辅助比特和常数深度 Clifford 电路意义下由其拓扑荷群决定，并将结果扩展到双曲空间和素数维 qudit。",
       "points": [
-        "We develop a method for repeatedly calibrating local stochastic volatility models to European option prices using rough Heston as a reference model.",
-        "A finite-factor Markovian approximation of the rough variance dynamics leads to a semimartingale optimal transport problem with option prices as equality constraints and deviations from the reference characteristics as a cost.",
-        "We derive the dual Hamilton-Jacobi-Bellman equation and an explicit feedback formula for the optimal spot variance."
+        "分类满足庞加莱对偶的等变量子码：在粗粒化、辅助比特和常数深度 Clifford 电路意义下，码由其拓扑荷群决定；当且仅当每个荷都可移动时该群有限。",
+        "以往工作用平移群的可交换性证明有限性，本文改用与庞加莱对偶相关的更抽象对称群性质，从而将分类扩展到欧几里得空间之外。",
+        "证明 D 维双曲空间中的等变 CSS 码（平移不交换）在常数深度局域 Clifford 电路下等价于同调码的副本，将 Li–Williamson 的分类从欧几里得空间推广到双曲空间，并从 qubit 推广到素数维 qudit。",
+        "证明是构造性的，给出电路深度的显式界；还将二维情形扩展到带元校验的码，把 Haah 的分类推广到欧几里得空间之外，并给出双曲空间上等变稳定子码参数标度的上界。"
       ],
       "keywords": [
-        "q-fin.CP"
+        "量子码",
+        "等变码",
+        "庞加莱对偶",
+        "双曲空间",
+        "Clifford电路"
       ]
     },
-    "2612.27852": {
-      "titleZh": "Beyond Numerical Accuracy: Assessing the Temporal Resolution of LLM Recall in Government Bond Yields",
-      "why": "Large language models (LLMs) used for forecasting and backtesting on historical financial data may already contain the outcomes, creating look-ahead bias.",
+    "2612.29346": {
+      "titleZh": "筛选算子与 q-特征的李代数对称性",
+      "why": "q-特征是量子仿射代数表示理论中的核心工具，筛选算子是构造 q-特征的重要手段。本文把单边量子仿射代数的筛选算子作用扩展到 Borel 子代数表示范畴 O 的 Grothendieck 环上，证明它们满足幂零李代数的 Serre 关系，并用其描述有限维表示范畴的 Grothendieck 环。",
       "points": [
-        "Large language models (LLMs) used for forecasting and backtesting on historical financial data may already contain the outcomes, creating look-ahead bias.",
-        "Recall probes assess this risk by querying a model for past values and scoring numerical error.",
-        "For slowly moving series, however, a small error does not show that the answers track short-term movements, because interpolation between weekly values is already accurate."
+        "将单边量子仿射代数 U_q(g^) 的筛选算子作用扩展到其 Borel 子代数模范畴 O 的 Grothendieck 环 K_0(O)，并证明它们满足 g 的幂零李子代数的 Serre 关系。",
+        "用这些算子定义 g 的 Borel 子代数在 K_0(O) 上的作用，并将 U_q(g^) 有限维表示范畴的 Grothendieck 环描述为该作用的不变量。",
+        "对非单边情形提出关于该作用的猜想。"
       ],
       "keywords": [
-        "cs.CL"
+        "筛选算子",
+        "q-特征",
+        "量子仿射代数",
+        "Grothendieck环",
+        "Serre关系"
       ]
     },
-    "2612.26143": {
-      "titleZh": "Sequential Admission and Predictive Participation of Symbolic Rules in Self-Evolving Agents under Delayed Feedback",
-      "why": "When a self-evolving forecasting agent proposes a new symbolic rule, the holding-period return labels required to validate it have not yet settled.",
+    "2612.29370": {
+      "titleZh": "量子硬件上三临界点附近的假真空衰变",
+      "why": "假真空衰变是经典计算难以模拟的非微扰实时动力学现象。本文在 O'Brien–Fendley 自旋链上研究三临界点附近的假真空衰变，用张量网络模拟验证半经典标度，并在 IBM 80 量子比特处理器上实现 Trotter 化动力学，区分了 Trotter 误差与硬件噪声。",
       "points": [
-        "When a self-evolving forecasting agent proposes a new symbolic rule, the holding-period return labels required to validate it have not yet settled.",
-        "When should the rule be formally admitted, and how much may it participate during probation?",
-        "We propose Martingale-CEGAR, decoupling reversible probationary weight from formal structural commitment."
+        "O'Brien–Fendley 自旋链在三临界点附近有三个共存真空，纵向对称破缺磁场解除简并产生亚稳态；张量网络模拟显示衰变率呈现预期的半经典标度，与基于独立计算的扭结质量给出的预言一致。",
+        "在 IBM 量子处理器上用 80 个量子比特实现相应的 Trotter 化动力学，并与 TDVP 及无噪声 Trotter 化张量网络模拟对比，区分 Trotter 化误差与硬件噪声，识别电路深度带来的限制。",
+        "在所测试的误差缓解技术中，算符退相干重整化显著改善与无噪声电路模拟的一致性，使硬件测量能够分辨假真空动力学对磁场强度的依赖。"
       ],
       "keywords": [
-        "stat.AP"
+        "假真空衰变",
+        "量子模拟",
+        "O'Brien–Fendley链",
+        "张量网络",
+        "误差缓解"
       ]
     },
-    "2612.26053": {
-      "titleZh": "Equilibrium Prices in Heterogeneous Financial Markets: A Free Energy Approach",
-      "why": "We model a financial market as a population of agents heterogeneous in holdings, valuations, and types, coupled through a single market-clearing price.",
+    "2612.29379": {
+      "titleZh": "极值视界与复模空间的边界",
+      "why": "本文通过标量函数的梯度流构造耦合轴子、模与引力的极值引力瞬子解，并发现瞬子作用量在复化场空间的一个零作用量零面上消失，称为极值视界。作者还发现无限多个极值黑洞在该视界处变为无质量，暗示局域量子场论失效，并提出推广距离猜想的自然猜想。",
       "points": [
-        "We model a financial market as a population of agents heterogeneous in holdings, valuations, and types, coupled through a single market-clearing price.",
-        "One free energy sets the trading utility against the entropy of the population and adds three pulls on valuations, chartist, fundamental and herd.",
-        "Every market in the paper follows from it by freezing components of the population."
+        "通过标量函数的梯度流推导耦合轴子、模与引力的极值引力瞬子解；该标量函数在渐近场值处的取值等于瞬子解的经典作用量（差一个瞬子核内的边界项）。",
+        "对由规范理论紧化到圆上得到的轴子理论，证明存在经典极值瞬子解，其作用量与将极值带电黑洞世界线缠绕在圆上的预期一致。",
+        "这些极值瞬子解在复化场空间的一个零面上作用量为零，称为极值视界；无限多个极值黑洞也在该视界处变为无质量，标志局域量子场论失效。",
+        "在例子中，极值视界与退紧化相关的零面共同界定局域量子场论有效的复化场空间区域，由此提出推广距离猜想的猜想：局域量子场论必须在与实场空间无限距离边界由零测地线相连的点处或之前失效。"
       ],
       "keywords": [
-        "math.DS"
+        "极值瞬子",
+        "轴子",
+        "复模空间",
+        "距离猜想",
+        "量子引力"
       ]
     },
-    "2612.25119": {
-      "titleZh": "Pareto Optimality for Distortion Risk Measures Beyond Risk Aversion",
-      "why": "This paper studies Pareto-optimal risk sharing under distortion risk measures beyond universal risk aversion.",
+    "2612.29417": {
+      "titleZh": "Potts模型中的连续非可逆对称性",
+      "why": "非可逆对称性是近年凝聚态与高能物理的热点。本文证明 1+1 维 Q 态 Potts 模型在 Q≥4 时具有连续族的非可逆对称性，这些对称性在临界点之外甚至存在无序时仍与哈密顿量对易，并能解释可逆对称性无法解释的激发态简并。",
       "points": [
-        "This paper studies Pareto-optimal risk sharing under distortion risk measures beyond universal risk aversion.",
-        "In a general constrained framework, we identify conditions under which every Pareto-optimal allocation can be supported by weighted-sum optimization, covering both risk-averse and risk-seeking agents.",
-        "For two agents, we develop an alternative formulation based on constrained optimization."
+        "证明 1+1 维 Q 态 Potts 模型在 Q≥4 时具有连续族的非可逆对称性；这些对称性在临界点之外以及存在无序时仍与哈密顿量对易。",
+        "这些对称性由量子置换群构造，即支配相应可逆 S_Q 对称性的经典置换群的量子推广。",
+        "它们解释了仅靠可逆对称性无法解释的激发态简并，并可用于证明模型在 Q≥5 时出现希尔伯特空间碎裂。"
       ],
       "keywords": [
-        "q-fin.RM"
-      ]
-    },
-    "2612.23417": {
-      "titleZh": "LEXICON: Making Factors Talk with Language-Grounded Anchors in Stock Return Prediction",
-      "why": "Modern neural architectures improve cross-sectional stock-return prediction, but their latent representations lack stable financial identities across stocks and dates.",
-      "points": [
-        "Modern neural architectures improve cross-sectional stock-return prediction, but their latent representations lack stable financial identities across stocks and dates.",
-        "We propose LEXICON, an interpretable factor model in which prediction and explanation share one computation path.",
-        "LEXICON comprises: (i) a frozen anchor dictionary of atomic financial concepts, expressed as natural-language propositions tied to market states observable at prediction time and embedded by a frozen language model; (ii) a temporal-cross-sectional encoder grounded using those observed states; and (iii) balanced Optimal Transport that composes anchors into factors."
-      ],
-      "keywords": [
-        "cs.LG"
-      ]
-    },
-    "2612.21695": {
-      "titleZh": "Probabilistic mid-price forecasting with relative order book representations",
-      "why": "Probabilistic mid-price forecasting guides liquidity provision, yet differing price scales, depth, and static-quote rates complicate calibration across stocks.",
-      "points": [
-        "Probabilistic mid-price forecasting guides liquidity provision, yet differing price scales, depth, and static-quote rates complicate calibration across stocks.",
-        "Existing workflows either leak unit mismatch or collapse spreads under adaptive scaling, while models entangle coordinates with bilateral history.",
-        "To separate both effects, the Relative-state Limit Order Book predictor (RelaLOB) pairs relative coordinates with window attention and a bid-ask branch."
-      ],
-      "keywords": [
-        "q-fin.TR"
+        "Potts模型",
+        "非可逆对称性",
+        "量子置换群",
+        "希尔伯特空间碎裂",
+        "无序"
       ]
     },
     "2612.21344": {
-      "titleZh": "Implied Volatility Surface Forecasting Under Earnings-Driven Distribution Shift: Transfer from Ordinary Trading Days",
-      "why": "Forecasting models work when test days look like training days.",
+      "titleZh": "盈利公告驱动的分布偏移下的隐含波动率曲面预测：从普通交易日迁移",
+      "why": "这篇论文关注一个很实际的问题：财报公告会让期权隐含波动率曲面发生突变，平时表现好的预测模型在公告日可能大幅失效。作者用迁移学习和轻量适配器来应对这种可预见的分布偏移，并在真实买卖报价上评估预测质量。",
       "points": [
-        "Forecasting models work when test days look like training days.",
-        "For the implied-volatility surface this usually holds, since the surface changes little from one day to the next.",
-        "The exception arrives on a schedule."
+        "量化了财报公告导致的隐含波动率曲面联合分布偏移，发现普通交易日表现最好的模型在事件日退化最严重。",
+        "提出 Event-LoRA：在预训练曲面序列 Transformer 上加入 rank-8 适配器，仅需少量可训练参数即可匹配全量微调效果。",
+        "在 155,206 个留出合约上按实际现货价格重定价，Event-LoRA 的定价更接近市场报价，且标签稀缺时优势更明显。"
       ],
       "keywords": [
-        "cs.AI"
+        "隐含波动率曲面",
+        "分布偏移",
+        "迁移学习",
+        "Event-LoRA",
+        "期权定价"
+      ]
+    },
+    "2612.21695": {
+      "titleZh": "基于相对订单簿表示的概率中间价预测",
+      "why": "订单簿预测常受价格尺度、深度和静态报价率差异困扰，导致跨股票校准困难。本文提出相对坐标表示与注意力机制，并系统拆解了“活动校准”与“方向预测”两种效应，对做市和流动性研究有参考价值。",
+      "points": [
+        "提出 RelaLOB，将相对坐标与窗口注意力、买卖分支结合，分离坐标表示与双边历史的影响。",
+        "在六个上海市场面板上通过受控消融和分数分解表明，模型优势主要来自对价格变动活动的校准。",
+        "对比 NASDAQ 不同报价机制，指出静态一档簿更适合线性 logit，而宽价差和慢时钟下模型仅能校准活动性。"
+      ],
+      "keywords": [
+        "订单簿",
+        "中间价预测",
+        "概率预测",
+        "相对表示",
+        "市场微观结构"
+      ]
+    },
+    "2612.23417": {
+      "titleZh": "LEXICON：用语言锚点让因子“说话”的股票收益预测",
+      "why": "神经网络选股模型常缺乏稳定的金融含义，难以解释。LEXICON 把预测和解释放在同一条计算路径上，用自然语言定义的原子金融概念作为锚点，再通过最优传输组合成因子，兼顾可解释性与预测表现。",
+      "points": [
+        "构建冻结的原子金融概念锚点字典，用自然语言命题描述可观测市场状态，并由冻结语言模型嵌入。",
+        "通过平衡最优传输将锚点组合为因子，每个因子的金融含义与股票载荷权重直接对应，系统性得分可精确分解。",
+        "在 CSI 300 和 S&P 500 上取得 11 个基线中最高的平均 RankIC，并在两个市场均获得最高总年化收益和夏普比率。"
+      ],
+      "keywords": [
+        "因子模型",
+        "可解释性",
+        "语言锚点",
+        "最优传输",
+        "股票收益预测"
+      ]
+    },
+    "2612.25119": {
+      "titleZh": "超越风险厌恶的扭曲风险度量下的帕累托最优",
+      "why": "风险分担理论通常假设参与者风险厌恶，但现实中也可能存在风险寻求者。本文在更一般的约束框架下刻画帕累托最优配置的可支持条件，并讨论 VaR 等扭曲风险度量下前沿的凸性何时成立、何时失效。",
+      "points": [
+        "在一般约束框架下给出每个帕累托最优配置可由加权和优化支持的条件，同时覆盖风险厌恶与风险寻求主体。",
+        "针对两主体情形提出基于约束优化的替代表述，并在同质偏好下证明前沿凸性保证个体风险评估相等不增加其和的下确界。",
+        "给出 VaR 风险分担和伯努利总风险的显式刻画，并构造反例说明即使双方使用相同光滑严格递增扭曲函数，凸性仍可能失败。"
+      ],
+      "keywords": [
+        "帕累托最优",
+        "扭曲风险度量",
+        "风险分担",
+        "VaR",
+        "凸性"
+      ]
+    },
+    "2612.26053": {
+      "titleZh": "异质金融市场中的均衡价格：自由能方法",
+      "why": "本文用一个统一的自由能框架刻画持有量、估值和类型异质的交易者群体，把市场出清价格与统计均衡联系起来。它有助于理解羊群效应、图表派和基本面因素如何共同导致多重均衡，例如牛市与熊市并存。",
+      "points": [
+        "构建包含交易效用、人口熵以及图表派、基本面和羊群三种估值拉力的自由能模型，并通过冻结不同成分得到多种市场模型。",
+        "证明在市场出清价格下动力学沿自由能下降，且只能停在唯一的统计均衡——玻尔兹曼分布；在 CARA-高斯效用下给出均衡价格的显式形式。",
+        "证明类型层面的均衡对任意羊群权重都存在，并展示当羊群和图表拉力超过响应度与熵时，两阵营市场可出现两个稳定均衡。"
+      ],
+      "keywords": [
+        "自由能",
+        "异质主体",
+        "市场均衡",
+        "羊群效应",
+        "多重均衡"
+      ]
+    },
+    "2612.26143": {
+      "titleZh": "延迟反馈下自演化智能体中符号规则的序贯准入与预测参与",
+      "why": "自演化预测智能体提出新规则时，验证所需的收益标签尚未结算，何时正式接纳、试用期参与多少成为难题。本文提出可逆试用权重与正式结构承诺分离的框架，并在多重检验控制下给出在线准入保证。",
+      "points": [
+        "提出 Martingale-CEGAR，将可逆试用权重与正式结构承诺解耦，候选规则在匹配最小因果结算滞后的子流上积累证据并按日锁存。",
+        "设计 CalAbs 与 CalIUT 两种准入检验，在条件零假设下界定了在线正式晋升的 FDR、时间一致 SupFDR 以及预期真零影子权重比。",
+        "在 CSI 300 和 CSI 500 历史回放中，CalAbs 下 CART 与 LLM 提议者均能晋升节点并实现正式非根参与，而所有 BalancedIUT 联合门控路径均无晋升。"
+      ],
+      "keywords": [
+        "自演化智能体",
+        "符号规则",
+        "延迟反馈",
+        "在线FDR控制",
+        "序贯准入"
+      ]
+    },
+    "2612.27852": {
+      "titleZh": "超越数值精度：评估大语言模型对政府债券收益率回忆的时间分辨率",
+      "why": "用大语言模型做历史金融数据回测时，模型可能已经“记住”结果，造成前视偏差。仅看数值误差不够，因为缓慢变化的序列用周度插值也能很准。本文提出分辨率校准的回忆测试，检验模型是否真的跟踪日度变动。",
+      "points": [
+        "提出 Resolution-Calibrated Recall Test（RCRT），从日度回答和参考序列中剔除年度、月度或周度重构所能解释的变异，再估计残差回归斜率。",
+        "对四国十年期国债收益率和八个模型应用 RCRT，发现 Claude Opus 4.5 在美日收益率上中位绝对误差相同，但美国残差斜率为 0.65，日本为 -0.03。",
+        "三个闭源模型均在美国收益率上斜率最大，五个开源权重模型仅达到较粗层级或未检测到；数值精度可能掩盖模型对序列的跟踪粒度。"
+      ],
+      "keywords": [
+        "大语言模型",
+        "回忆测试",
+        "前视偏差",
+        "国债收益率",
+        "时间分辨率"
+      ]
+    },
+    "2612.28139": {
+      "titleZh": "校准局部粗糙波动率模型：由神经算子求解的提升最优传输表述",
+      "why": "局部随机波动率模型需要反复校准到欧式期权价格，计算成本高。本文把粗糙 Heston 的有限因子马尔可夫近似转化为半鞅最优传输问题，并用物理信息 DeepONet 离线学习对偶解，使定价映射可随报价变化重复使用。",
+      "points": [
+        "将粗糙方差动力学的有限因子马尔可夫近似表述为以期权价格为等式约束、以偏离参考特征为成本的半鞅最优传输问题。",
+        "推导对偶 Hamilton-Jacobi-Bellman 方程和最优现货方差的显式反馈公式，并用物理信息 DeepONet 离线学习对偶解族。",
+        "对学习到的算子关于对偶变量求导得到可复用的定价映射，在局部 Heston 及三因子、五因子局部提升 Heston 的模型生成报价上验证了恢复模型与目标价格的一致性。"
+      ],
+      "keywords": [
+        "粗糙波动率",
+        "局部随机波动率",
+        "最优传输",
+        "神经算子",
+        "期权校准"
+      ]
+    },
+    "2612.28446": {
+      "titleZh": "带固定成本预算约束的多产品报童问题的锥重构与拉格朗日分解",
+      "why": "多产品报童问题在共享库存容量之外还要考虑引入产品类型的固定成本预算，形成混合整数规划。本文分析其计算复杂度，给出多种需求分布下的凸锥与二阶锥重构，并提出拉格朗日割分解方法。",
+      "points": [
+        "证明该问题对任意需求分布都是 NP-hard，且基数约束特例在有界或离散需求分布下也是 NP-hard。",
+        "为三角分布推导凸锥表述，为均匀、三角和无分布需求给出经透视重构强化的混合整数二阶锥表述，并扩展出均值归一化方差惩罚模型。",
+        "提出按产品分解的拉格朗日割方法，在锥表述上优于现有求解器；在真实零售数据上，方差惩罚的无分布模型优于均匀和三角需求模型。"
+      ],
+      "keywords": [
+        "多产品报童",
+        "固定成本预算",
+        "锥重构",
+        "拉格朗日分解",
+        "混合整数规划"
+      ]
+    },
+    "2612.29093": {
+      "titleZh": "AFPA：用于结构性碳配额定价的交替 FBSDE--PINN 算法",
+      "why": "碳排放交易体系的结构性定价模型会导出全耦合正倒向随机微分方程，等价于带不连续终端条件的非线性退化抛物 PDE，传统网格法受维数灾难困扰，标准 PINN 在终端不连续处容易过冲。本文交替使用 PINN 与深度 FBSDE 求解器，以两种表示互相约束。",
+      "points": [
+        "提出 AFPA，用 PINN 强制 PDE 局部微分形式，用蒙特卡洛模拟的深度 FBSDE 求解器提供路径估计，并通过相互一致性项交替训练。",
+        "将蒙特卡洛估计作为概率一致性正则引入 PINN 损失，并证明这些估计中的蒙特卡洛噪声不会使期望正则项的最小化点产生偏差。",
+        "在终端不连续附近集中配置配点，并在排放上限处施加精确边界条件；在已知解的全耦合基准 FBSDE 上验证了蒙特卡洛监督的作用。"
+      ],
+      "keywords": [
+        "碳配额定价",
+        "FBSDE",
+        "PINN",
+        "蒙特卡洛",
+        "结构性模型"
       ]
     }
   },
-  "date": "2026-12-19"
+  "date": "2026-12-19",
+  "model": "deepseek-chat"
 }

@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "generatedAt": "2026-12-19T12:52:57",
+  "generatedAt": "2026-12-19T13:58:09",
   "pool": 40,
   "perGroup": 5,
   "groups": {
@@ -24,7 +24,7 @@
         "primary": "math.NT",
         "comment": "34 pages",
         "url": "https://arxiv.org/abs/2612.29376",
-        "score": 19.66,
+        "score": 19.57,
         "group": "Math"
       },
       {
@@ -42,7 +42,7 @@
         "primary": "math.NT",
         "comment": "21 pages",
         "url": "https://arxiv.org/abs/2612.29355",
-        "score": 18.15,
+        "score": 18.06,
         "group": "Math"
       },
       {
@@ -63,7 +63,7 @@
         "primary": "math.FA",
         "comment": "51 pages",
         "url": "https://arxiv.org/abs/2612.29345",
-        "score": 18.14,
+        "score": 18.05,
         "group": "Math"
       },
       {
@@ -86,7 +86,7 @@
         "primary": "quant-ph",
         "comment": "33 pages, 5 figures",
         "url": "https://arxiv.org/abs/2612.29324",
-        "score": 19.63,
+        "score": 19.54,
         "group": "Math"
       },
       {
@@ -105,7 +105,7 @@
         "primary": "math.CO",
         "comment": "",
         "url": "https://arxiv.org/abs/2612.29309",
-        "score": 19.62,
+        "score": 19.53,
         "group": "Math"
       }
     ],
@@ -130,7 +130,7 @@
         "primary": "cond-mat.str-el",
         "comment": "5+13 pages",
         "url": "https://arxiv.org/abs/2612.29417",
-        "score": 21.17,
+        "score": 21.08,
         "group": "Physics"
       },
       {
@@ -151,7 +151,7 @@
         "primary": "hep-th",
         "comment": "45 pages, 4 figures",
         "url": "https://arxiv.org/abs/2612.29379",
-        "score": 21.16,
+        "score": 21.07,
         "group": "Physics"
       },
       {
@@ -174,7 +174,7 @@
         "primary": "quant-ph",
         "comment": "17 pages, 11 figures, 1 table",
         "url": "https://arxiv.org/abs/2612.29370",
-        "score": 19.66,
+        "score": 19.57,
         "group": "Physics"
       },
       {
@@ -197,7 +197,7 @@
         "primary": "math.QA",
         "comment": "19 pages",
         "url": "https://arxiv.org/abs/2612.29346",
-        "score": 21.14,
+        "score": 21.05,
         "group": "Physics"
       },
       {
@@ -219,7 +219,7 @@
         "primary": "quant-ph",
         "comment": "114 pages, 14 figures",
         "url": "https://arxiv.org/abs/2612.29331",
-        "score": 25.64,
+        "score": 25.55,
         "group": "Physics"
       }
     ],
@@ -241,7 +241,7 @@
         "primary": "q-fin.CP",
         "comment": "19 pages, 4 tables",
         "url": "https://arxiv.org/abs/2612.29093",
-        "score": 16.48,
+        "score": 16.39,
         "group": "Econ"
       },
       {
@@ -261,7 +261,7 @@
         "primary": "math.OC",
         "comment": "",
         "url": "https://arxiv.org/abs/2612.28446",
-        "score": 13.08,
+        "score": 12.99,
         "group": "Econ"
       },
       {
@@ -282,7 +282,7 @@
         "primary": "q-fin.CP",
         "comment": "",
         "url": "https://arxiv.org/abs/2612.28139",
-        "score": 12.77,
+        "score": 12.68,
         "group": "Econ"
       },
       {
@@ -302,7 +302,7 @@
         "primary": "cs.CL",
         "comment": "52 pages, 6 figures, 40 tables. Includes supplementary information",
         "url": "https://arxiv.org/abs/2612.27852",
-        "score": 15.41,
+        "score": 15.32,
         "group": "Econ"
       },
       {
@@ -324,7 +324,7 @@
         "primary": "stat.AP",
         "comment": "41 pages, 5 figures, 25 tables (10 main, 15 appendix)",
         "url": "https://arxiv.org/abs/2612.26143",
-        "score": 16.81,
+        "score": 16.72,
         "group": "Econ"
       },
       {
@@ -345,7 +345,7 @@
         "primary": "math.DS",
         "comment": "",
         "url": "https://arxiv.org/abs/2612.26053",
-        "score": 19.71,
+        "score": 19.62,
         "group": "Econ"
       },
       {
@@ -366,7 +366,7 @@
         "primary": "q-fin.RM",
         "comment": "",
         "url": "https://arxiv.org/abs/2612.25119",
-        "score": 15.67,
+        "score": 15.58,
         "group": "Econ"
       },
       {
@@ -390,7 +390,7 @@
         "primary": "cs.LG",
         "comment": "Extended version of the paper accepted at KDD 2027",
         "url": "https://arxiv.org/abs/2612.23417",
-        "score": 14.0,
+        "score": 13.91,
         "group": "Econ"
       },
       {
@@ -410,7 +410,7 @@
         "primary": "q-fin.TR",
         "comment": "89 pages, 11 figures, including the Online Supplement",
         "url": "https://arxiv.org/abs/2612.21695",
-        "score": 11.25,
+        "score": 11.16,
         "group": "Econ"
       },
       {
@@ -442,7 +442,7 @@
         "primary": "cs.AI",
         "comment": "Accepted at the ICAIF 2026 Workshop on AI-Driven Market Microstructure",
         "url": "https://arxiv.org/abs/2612.21344",
-        "score": 10.78,
+        "score": 10.69,
         "group": "Econ"
       }
     ]
@@ -468,7 +468,7 @@
       "primary": "cond-mat.str-el",
       "comment": "5+13 pages",
       "url": "https://arxiv.org/abs/2612.29417",
-      "score": 21.17,
+      "score": 21.08,
       "group": "Physics"
     },
     {
@@ -489,7 +489,7 @@
       "primary": "hep-th",
       "comment": "45 pages, 4 figures",
       "url": "https://arxiv.org/abs/2612.29379",
-      "score": 21.16,
+      "score": 21.07,
       "group": "Physics"
     },
     {
@@ -512,7 +512,7 @@
       "primary": "quant-ph",
       "comment": "17 pages, 11 figures, 1 table",
       "url": "https://arxiv.org/abs/2612.29370",
-      "score": 19.66,
+      "score": 19.57,
       "group": "Physics"
     },
     {
@@ -535,7 +535,7 @@
       "primary": "math.QA",
       "comment": "19 pages",
       "url": "https://arxiv.org/abs/2612.29346",
-      "score": 21.14,
+      "score": 21.05,
       "group": "Physics"
     },
     {
@@ -557,7 +557,7 @@
       "primary": "quant-ph",
       "comment": "114 pages, 14 figures",
       "url": "https://arxiv.org/abs/2612.29331",
-      "score": 25.64,
+      "score": 25.55,
       "group": "Physics"
     },
     {
@@ -579,7 +579,7 @@
       "primary": "math.NT",
       "comment": "34 pages",
       "url": "https://arxiv.org/abs/2612.29376",
-      "score": 19.66,
+      "score": 19.57,
       "group": "Math"
     },
     {
@@ -597,7 +597,7 @@
       "primary": "math.NT",
       "comment": "21 pages",
       "url": "https://arxiv.org/abs/2612.29355",
-      "score": 18.15,
+      "score": 18.06,
       "group": "Math"
     },
     {
@@ -618,7 +618,7 @@
       "primary": "math.FA",
       "comment": "51 pages",
       "url": "https://arxiv.org/abs/2612.29345",
-      "score": 18.14,
+      "score": 18.05,
       "group": "Math"
     },
     {
@@ -641,7 +641,7 @@
       "primary": "quant-ph",
       "comment": "33 pages, 5 figures",
       "url": "https://arxiv.org/abs/2612.29324",
-      "score": 19.63,
+      "score": 19.54,
       "group": "Math"
     },
     {
@@ -660,7 +660,7 @@
       "primary": "math.CO",
       "comment": "",
       "url": "https://arxiv.org/abs/2612.29309",
-      "score": 19.62,
+      "score": 19.53,
       "group": "Math"
     },
     {
@@ -680,7 +680,7 @@
       "primary": "q-fin.CP",
       "comment": "19 pages, 4 tables",
       "url": "https://arxiv.org/abs/2612.29093",
-      "score": 16.48,
+      "score": 16.39,
       "group": "Econ"
     },
     {
@@ -700,7 +700,7 @@
       "primary": "math.OC",
       "comment": "",
       "url": "https://arxiv.org/abs/2612.28446",
-      "score": 13.08,
+      "score": 12.99,
       "group": "Econ"
     },
     {
@@ -721,7 +721,7 @@
       "primary": "q-fin.CP",
       "comment": "",
       "url": "https://arxiv.org/abs/2612.28139",
-      "score": 12.77,
+      "score": 12.68,
       "group": "Econ"
     },
     {
@@ -741,7 +741,7 @@
       "primary": "cs.CL",
       "comment": "52 pages, 6 figures, 40 tables. Includes supplementary information",
       "url": "https://arxiv.org/abs/2612.27852",
-      "score": 15.41,
+      "score": 15.32,
       "group": "Econ"
     },
     {
@@ -763,7 +763,7 @@
       "primary": "stat.AP",
       "comment": "41 pages, 5 figures, 25 tables (10 main, 15 appendix)",
       "url": "https://arxiv.org/abs/2612.26143",
-      "score": 16.81,
+      "score": 16.72,
       "group": "Econ"
     },
     {
@@ -784,7 +784,7 @@
       "primary": "math.DS",
       "comment": "",
       "url": "https://arxiv.org/abs/2612.26053",
-      "score": 19.71,
+      "score": 19.62,
       "group": "Econ"
     },
     {
@@ -805,7 +805,7 @@
       "primary": "q-fin.RM",
       "comment": "",
       "url": "https://arxiv.org/abs/2612.25119",
-      "score": 15.67,
+      "score": 15.58,
       "group": "Econ"
     },
     {
@@ -829,7 +829,7 @@
       "primary": "cs.LG",
       "comment": "Extended version of the paper accepted at KDD 2027",
       "url": "https://arxiv.org/abs/2612.23417",
-      "score": 14.0,
+      "score": 13.91,
       "group": "Econ"
     },
     {
@@ -849,7 +849,7 @@
       "primary": "q-fin.TR",
       "comment": "89 pages, 11 figures, including the Online Supplement",
       "url": "https://arxiv.org/abs/2612.21695",
-      "score": 11.25,
+      "score": 11.16,
       "group": "Econ"
     },
     {
@@ -881,7 +881,7 @@
       "primary": "cs.AI",
       "comment": "Accepted at the ICAIF 2026 Workshop on AI-Driven Market Microstructure",
       "url": "https://arxiv.org/abs/2612.21344",
-      "score": 10.78,
+      "score": 10.69,
       "group": "Econ"
     }
   ]

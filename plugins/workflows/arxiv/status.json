@@ -1,8 +1,8 @@
 {
   "lastRun": {
-    "date": "2026-12-19 12:52",
+    "date": "2026-12-19 13:58",
     "status": "ok",
-    "duration": "229.3s",
+    "duration": "192.5s",
     "papers": 20,
     "groups": {
       "Math": 5,
@@ -11,12 +11,29 @@
     },
     "heatNode": "2026-12-17",
     "heatFields": 7,
-    "post": "outbox/20261219_125257/post.md",
-    "bundle": "outbox/20261219_125257",
-    "runId": "20261219_125257",
-    "headline": "arXiv 今日精选：自动摘要模式"
+    "post": "outbox/20261219_135835/post.md",
+    "bundle": "outbox/20261219_135835",
+    "runId": "20261219_135835",
+    "headline": "今日arXiv：量子码分类与碳定价算法领衔"
   },
   "history": [
+    {
+      "date": "2026-12-19 13:58",
+      "status": "ok",
+      "duration": "",
+      "papers": 20,
+      "groups": {
+        "Math": 5,
+        "Physics": 5,
+        "Econ": 10
+      },
+      "heatNode": "2026-12-17",
+      "heatFields": 7,
+      "post": "outbox/20261219_135835/post.md",
+      "bundle": "outbox/20261219_135835",
+      "runId": "20261219_135835",
+      "headline": "今日arXiv：量子码分类与碳定价算法领衔"
+    },
     {
       "date": "2026-12-19 12:52",
       "status": "ok",
@@ -185,5 +202,5 @@
       "headline": "可证明的量子相，与 3.4% 的 AI 研究基线"
     }
   ],
-  "updatedAt": "2026-12-19T12:52:57"
+  "updatedAt": "2026-12-19T13:58:35"
 }
