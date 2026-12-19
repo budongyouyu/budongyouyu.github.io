@@ -1,0 +1,450 @@
+{
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-12T13:51:45",
+  "groups": {
+    "Math": [
+      {
+        "id": "2612.17291",
+        "title": "Two-Element Extension Dichotomy for Conway-Guy Tails and a Machine-Checked Classification for n = 11",
+        "summary": "A finite set of positive integers is sum-distinct if all of its subset sums are pairwise distinct. For the Conway-Guy sequence $u_0 = 0$, $u_1 = 1$, $u_n = 2u_{n-1} - u_{p(n)}$ with $p(n) = n - 1 - \\operatorname{round}(\\sqrt{2(n-1)})$ ($n \\ge 2$), let $S_n = \\{a_0(n) < \\dots < a_{n-1}(n) = u_n\\}$ ($a_i(n) = u_n - u_{n-1-i}$) and $C_{n-2} = S_n \\setminus \\{a_0(n), a_1(n)\\}$. Building on the signed subset-sum interval bounds of Lunnon (1988, Theorem 3.9), we give a self-contained Lean 4 formalization of the two contiguous forbidden bands $[1, a_1(n)-a_0(n)-1]$ and $[a_1(n)+1, a_0(n)+a_1(n)-1]$ in the difference set of $C_{n-2}$ for all $n \\ge 5$. From these bands we derive a sharp all-$n$ dichotomy for every $n$-element sum-distinct extension $C_{n-2} \\cup \\{x, y\\}$ with $x, y \\notin C_{n-2}$ and $0 < x < y < a_0(n) + a_1(n)$: away from the triangular transitions $p(n) = p(n-1)$ ($n \\in \\{5, 8, 12, 17, 23, \\dots\\}$), $(x, y) = (a_0(n), a_1(n))$ is unique; at every transition, the sole alternative is the same-height twin $(a_1(n)-a_0(n), a_0(n))$, which always exists by a universal $\\{2d, 3d\\} \\mapsto \\{d, 2d\\}$ swap lemma (unifying the known twins at $n = 5, 8$). For $n = 11$ ($u_{11} = 594$, $a_0 + a_1 = 718$), we further establish across all $\\binom{11}{2} = 55$ nine-element cores (allowing arbitrary permutations, unbounded replacements, and subset-sum reordering) that every $11$-element sum-distinct set sharing at least nine elements with $S_{11}$ and bounded by $718$ is either $S_{11}$ or one of exactly $15$ explicit sets attaining $718$. All main results are formally verified by the Lean 4.19.0 kernel with standard axioms only (zero sorry, admit, or native_decide). A separate dual-verified computation (not formalized in Lean) shows that even under three replacements ($165$ cores), the minimum non-seed maximum remains $718$. Neither result alters $526 \\le f(11) \\le 594$.",
+        "published": "2026-12-10T18:49:39Z",
+        "updated": "2026-12-10T18:49:39Z",
+        "authors": [
+          "Le Shen"
+        ],
+        "categories": [
+          "cs.DM",
+          "cs.LO",
+          "math.CO",
+          "math.NT"
+        ],
+        "primary": "cs.DM",
+        "comment": "10 pages, 2 tables. All main results (Theorems 1.1, 1.3, 1.5, 2.4 and Proposition 1.2) are formally verified in Lean 4.19.0 with standard axioms only (zero sorry/admit/native_decide). Code and CI verification suite: https://github.com/s17765152890-gif/conway-guy-rigidity (tag v1.0.2)",
+        "url": "https://arxiv.org/abs/2612.17291",
+        "score": 16.58,
+        "group": "Math"
+      },
+      {
+        "id": "2612.17214",
+        "title": "q-Mullineux involution from quantum monodromy",
+        "summary": "We study the operator $B$ describing the monodromy of the quantum connection for $Hilb^{m}(\\mathbb{C}^2)$ around the root-of-unity singularity located at $e^{2πi a/n} \\in \\mathbb{P}^1$. Using the level-one quantum Fock space and its commuting quantum affine and Heisenberg actions, we construct a natural square root $B=H^2$. We construct a basis of the full Fock space that agrees with the Leclerc--Thibon canonical basis on $n$-regular partitions but differs from it in general, and show that the half-monodromy operator $H$ acts in this basis by a $q$-weighted extended Mullineux involution.",
+        "published": "2026-12-10T18:02:25Z",
+        "updated": "2026-12-10T18:02:25Z",
+        "authors": [
+          "Galyna Dobrovolska",
+          "Eugene Gorsky",
+          "Andrey Smirnov"
+        ],
+        "categories": [
+          "math.RT",
+          "math-ph",
+          "math.AG",
+          "math.CO",
+          "math.QA"
+        ],
+        "primary": "math.RT",
+        "comment": "19 pages, 1 figure",
+        "url": "https://arxiv.org/abs/2612.17214",
+        "score": 18.01,
+        "group": "Math"
+      },
+      {
+        "id": "2612.17155",
+        "title": "Softmax Transformers Adaptively Learn Heterogeneous Functions in In-Context Nonparametric Regression",
+        "summary": "We investigate the generalization performance of Transformers in an in-context nonparametric regression setting. While Transformers have been shown to learn general classes of smooth functions in-context, it remains unclear whether Transformers can learn functions whose smoothness varies across the input domain. In this study, we show that softmax Transformers can adapt to spatially heterogeneous smoothness in in-context nonparametric regression over Besov classes, including those with a small integrability index. Specifically, we prove that Transformers can achieve a minimax optimal rate up to a logarithmic factor by adapting to local variations in smoothness across the input domain. A key aspect of our proof is that softmax attention enables Transformers to approximate a multiscale estimation procedure that selects among bandwidths of a fixed-order kernel.",
+        "published": "2026-12-10T17:27:59Z",
+        "updated": "2026-12-10T17:27:59Z",
+        "authors": [
+          "Thomas Anato",
+          "Mana Sakai",
+          "Masaaki Imaizumi"
+        ],
+        "categories": [
+          "stat.ML",
+          "cs.LG",
+          "math.ST"
+        ],
+        "primary": "stat.ML",
+        "comment": "The first two authors contributed equally",
+        "url": "https://arxiv.org/abs/2612.17155",
+        "score": 23.97,
+        "group": "Math"
+      },
+      {
+        "id": "2612.17085",
+        "title": "The Erdős Matching Conjecture for families with no three pairwise disjoint edges: the cases r = 4, 5 and 6",
+        "summary": "Let $f(n;r,k)$ be the largest number of edges in an $r$-uniform hypergraph on $n$ vertices with no $k$ pairwise disjoint edges. Erdős conjectured in 1965 that, for $n\\ge rk-1$, the value $f(n;r,k)$ equals $\\max\\{\\binom{rk-1}{r},\\binom{n}{r}-\\binom{n-k+1}{r}\\}$. We prove the case $k=3$ for $r\\in\\{4,5,6\\}$ and all $n\\ge 3r-1$. The intermediate cases $r=4$, $13\\le n\\le 17$; $r=5$, $16\\le n\\le 22$; and $r=6$, $19\\le n\\le 27$ lie between Kleitman's theorem for $n=rk$ and Frankl's bound for $n\\ge (2k-1)r-k+1$. To our knowledge, for $r=5$ and $r=6$ we give the first unconditional proof of these cases, and for $r=4$ the first formally verified one. The proof combines shifting, a link recursion for shifted families, $f(n;r,3)\\le f(n-1;r,3)+f(n-1;r-1,3)$, and five exact linear programming certificates for the base cases $(r,n)=(2,7)$, $(3,10)$, $(4,13)$, $(5,16)$ and $(6,19)$. The key new ingredient is a family of valid inequalities for shifted families, which we call pair inequalities. With them, the LP relaxation of each base case is exactly tight; without them, the relaxation for $(5,16)$ is off by more than $138$. All certificates are checked in exact integer arithmetic. The whole proof, including the cases $n\\le 3r$, is formalized in Lean 4, with every certificate evaluated in the kernel.",
+        "published": "2026-12-10T16:53:31Z",
+        "updated": "2026-12-10T16:53:31Z",
+        "authors": [
+          "Daniel-Antoniu Bence-Muk"
+        ],
+        "categories": [
+          "math.CO",
+          "cs.DM"
+        ],
+        "primary": "math.CO",
+        "comment": "8 pages. Certificates, checker scripts and a Lean 4 formalization of the whole proof are in the ancillary files. Also deposited at doi:10.5281/zenodo.24608317",
+        "url": "https://arxiv.org/abs/2612.17085",
+        "score": 19.42,
+        "group": "Math"
+      },
+      {
+        "id": "2612.17059",
+        "title": "A Tilted Entropy Lemma for Union-Closed Families",
+        "summary": "The entropy method of Gilmer, in the sharp form due to Sawin, shows that a finite union-closed family $\\mathcal F$ has an element of frequency at least $α=(3-\\sqrt5)/2$. The proof compares two facts about independent samples $A,B$ from the \\emph{uniform} measure on $\\mathcal F$: the union $A\\cup B$ has entropy at most $\\log|\\mathcal F|=\\mathsf H(A)$, while Sawin's inequality forces $\\mathsf H(A\\cup B)>\\mathsf H(A)$ if every element is rare. We observe that the uniform measure can be replaced by a one-parameter family of \\emph{tilted} measures: fix a pivot element $i$ and sample from the fibre containing $i$ with probability $β$ and from the fibre not containing $i$ with probability $1-β$, uniformly within each fibre. An explicit scalar inequality $D_r(β)\\ge0$, where $r$ is the frequency of $i$, certifies that the entropy comparison survives. Under it, some element $j$ satisfies $β\\mathbb P(j\\in X\\mid i\\in X)+(1-β)\\mathbb P(j\\in X\\mid i\\notin X)\\geα$. Sawin's theorem is the single point $β=r$ of this family, and the admissible $β$ extend strictly below $r$. We also give a quantitative version, whose consequence is a finite-size correction $α+0.07/\\ln|\\mathcal F|$ to the frequency bound, and a multi-pivot generalization. We explain why the method cannot move the constant $α$ itself.",
+        "published": "2026-12-10T16:35:15Z",
+        "updated": "2026-12-10T16:35:15Z",
+        "authors": [
+          "Sepehr Jahangiri"
+        ],
+        "categories": [
+          "math.CO",
+          "cs.IT"
+        ],
+        "primary": "math.CO",
+        "comment": "",
+        "url": "https://arxiv.org/abs/2612.17059",
+        "score": 22.39,
+        "group": "Math"
+      }
+    ],
+    "Physics": [
+      {
+        "id": "2612.17337",
+        "title": "Quantum dynamics of repeated Gutzwiller projection",
+        "summary": "Local occupancy constraints play a central role in strongly correlated electron systems, where they are conventionally enforced energetically by interactions. Here we introduce a Floquet circuit of spinful fermions in which the same constraint is enforced by Gutzwiller projection onto single occupancy after each period of brickwork hopping. The resulting nonunitary dynamics couples singlet filtering to spin exchange, selecting a Dicke state as the unique nondecaying state in each conserved magnetization sector. An exact solution of the one-magnon spectrum reveals mode-dependent exceptional points separating purely relaxational and damped oscillatory modes. Global SU(2) symmetry extends these exact modes across magnetization sectors, and analytical arguments near both unitary limits identify the slowest nonstationary modes within the descendant multiplets. Many-body numerical simulations further characterize the crossover from diffusive relaxation to damped oscillatory dynamics through the evolution of Dicke fidelity, spin correlations, and entanglement entropy. These results establish stroboscopically enforced occupancy constraints as a route to nonunitary dynamics of strongly entangled quantum many-body states, revealing the interplay of singlet filtering, diffusive relaxation, and SWAP-driven state recurrence and oscillations.",
+        "published": "2026-12-10T18:59:38Z",
+        "updated": "2026-12-10T18:59:38Z",
+        "authors": [
+          "Rui Wang",
+          "Elio J. König",
+          "Wen-Han Kao"
+        ],
+        "categories": [
+          "cond-mat.str-el",
+          "cond-mat.stat-mech",
+          "quant-ph"
+        ],
+        "primary": "cond-mat.str-el",
+        "comment": "27 pages, 13 figures",
+        "url": "https://arxiv.org/abs/2612.17337",
+        "score": 18.09,
+        "group": "Physics"
+      },
+      {
+        "id": "2612.17294",
+        "title": "Provably stable quantum thermal phases of matter",
+        "summary": "We prove the stability of ground-state order to both nonzero temperature and arbitrary weak local Hamiltonian perturbations for a class of quantum stabilizer Hamiltonians that includes the four-dimensional toric code and certain quantum LDPC codes. We identify sufficient conditions for such stability that build on two local-topological-order-type conditions familiar from ground-state stability --- local indistinguishability of ground states, and consistency between local and global ground spaces --- supplemented by a third condition requiring that small connected components of excitations be removable by operators acting locally in their vicinity. These conditions yield a convergent series expansion for the quantum partition function, which establishes three complementary manifestations of phase stability: analyticity of the free energy, robustness of bottlenecks in Hilbert space giving rise to long-lived passive memories, and, in finite spatial dimensions, equivalence of thermal states via two-way local quantum channel circuits. Our proof extends classical cluster-expansion methods to quantum systems via a spacetime path-integral representation of the partition function, an approach that also furnishes an alternative proof of ground-state stability. Our results provide a unified framework for understanding the robustness of low-temperature quantum phases of matter and passive quantum memories.",
+        "published": "2026-12-10T18:50:59Z",
+        "updated": "2026-12-10T18:50:59Z",
+        "authors": [
+          "Chao Yin",
+          "Yaodong Li",
+          "Vedika Khemani",
+          "Tibor Rakovszky"
+        ],
+        "categories": [
+          "quant-ph",
+          "cond-mat.stat-mech",
+          "math-ph"
+        ],
+        "primary": "quant-ph",
+        "comment": "75 pages, 12 figures",
+        "url": "https://arxiv.org/abs/2612.17294",
+        "score": 18.08,
+        "group": "Physics"
+      },
+      {
+        "id": "2612.17286",
+        "title": "Sampling Pauli-Propagated Operators with Neural Quantum States: Real-Time Correlations and Excitation Spectra of 2D Quantum Magnets",
+        "summary": "The excitation spectrum of a quantum magnet, which neutron scattering measures, follows from its real-time ground-state spin correlations. Computing these correlations in 2D is hard because it requires both an accurate correlated ground state and its time evolution. Quantum Monte Carlo (QMC) has a sign problem for frustrated magnets and yields only imaginary-time data, while matrix-product states (MPS) are limited by entanglement across the lattice width. Neural quantum states (NQS) describe frustrated ground states well but accumulate errors when evolved in time. We introduce PP-NQS, which splits the problem: Pauli propagation (PP), developed for quantum-circuit simulation, evolves the spin operator, while an NQS represents the ground state and is never evolved. The two are joined by a Monte Carlo average that needs only ratios of NQS amplitudes. Because Pauli strings that flip the same spins share one ratio, the network is evaluated once per group of strings rather than once per string, reducing the number of evaluations significantly. For the exact operator, the per-sample variance of this estimator is at most one at all times, however many strings the operator contains. Because the NQS is exactly translation invariant, one propagated operator yields every momentum. For sign-problem-free models (lattices of up to 900 spins for critical transverse field Ising model), PP-NQS follows published QMC and neural-network results, including the few-percent zone-boundary dip of the square Heisenberg lattice. For the frustrated J1-J2 model at J2/J1 = 0.5, it follows the exact real-time signal of the 6x6 lattice and recovers the known gap at M on 10x10 lattice beyond the reach of exact diagonalization and QMC.",
+        "published": "2026-12-10T18:47:06Z",
+        "updated": "2026-12-10T18:47:06Z",
+        "authors": [
+          "Arnab Bachhar",
+          "Tushar Kumar Jain",
+          "Raghav G. Jha",
+          "Alexander F. Kemper",
+          "Nicholas J. Mayhall"
+        ],
+        "categories": [
+          "quant-ph",
+          "cond-mat.str-el",
+          "hep-lat"
+        ],
+        "primary": "quant-ph",
+        "comment": "36 pages, 12 figures, 6 tables (13 pages main text and references, 23 pages appendices); 26-page Supplemental Material included as an ancillary file",
+        "url": "https://arxiv.org/abs/2612.17286",
+        "score": 18.08,
+        "group": "Physics"
+      },
+      {
+        "id": "2612.17273",
+        "title": "Neural Wavefunctions in Quantum Field Theory II: Spontaneous Symmetry Breaking",
+        "summary": "We use Variational Monte Carlo with Neural Quantum States (NQS) to study real scalar $φ^4$ theory in $1+1$ dimensions with a lattice regulator and take its continuum limit. In the continuum limit, divergent short-wavelength contributions to the energy eclipse long-wavelength contributions, which is one of the key challenges of the variational method in continuum quantum field theories. We overcome this obstacle by developing a coarse-graining procedure for the NQS that enables more efficient optimization of the variational wavefunction at long wavelengths. With this new ansatz, we are able to compute continuum observables in the symmetric and broken phases, locate the continuum critical point separating the two phases, and determine critical exponents.",
+        "published": "2026-12-10T18:42:11Z",
+        "updated": "2026-12-10T18:42:11Z",
+        "authors": [
+          "Paulo F. Bedaque",
+          "Hersh Kumar",
+          "Suryansh Rajawat",
+          "Gregory W. Ridgway"
+        ],
+        "categories": [
+          "hep-lat",
+          "hep-ph",
+          "quant-ph"
+        ],
+        "primary": "hep-lat",
+        "comment": "",
+        "url": "https://arxiv.org/abs/2612.17273",
+        "score": 21.07,
+        "group": "Physics"
+      },
+      {
+        "id": "2612.17148",
+        "title": "Asymptotic structure of Galilean AdS$_3$ gravity",
+        "summary": "The asymptotic structure of the non-relativistic limit of three-dimensional gravity in the presence of a negative cosmological constant is studied. This theory is formulated through a Chern-Simons action for the doubly extended Newton-Hooke algebra on AdS$_3$. Canonical realization of the asymptotic symmetries is given by the direct sum of two copies of the infinite-dimensional extension of the Maxwell algebra in 3D. The vanishing limit of the cosmological constant yields an infinite-dimensional extension of the extended Bargmann algebra. The proposed set of asymptotic conditions contains to the recently introduced dressed Newton-Cartan (NC) geometries. These configurations are endowed with four charges: energy, angular momentum, rest mass, and spin, with the latter bounded by the rest mass. For smooth configurations, both energy and angular momentum vanish, while the rest mass and the spin are half-integer multiples of the NC geometry rest mass, as it occurs with the energy and the angular momentum of BPS states in AdS$_3$ gravity. The Euclidean continuation of these Galilean configurations defines the G-thermal states, which we demand to have the topology of a solid torus with thermal contractible cycle. Their entropy is holographically recovered from a Cardy-like formula for the asymptotic growth of states, when we assume that the thermal NC geometry is the ground state of this sector of the theory.",
+        "published": "2026-12-10T17:23:43Z",
+        "updated": "2026-12-10T17:23:43Z",
+        "authors": [
+          "Luis Avilés",
+          "Oscar Fuentealba",
+          "Diego Hidalgo",
+          "Pablo Rodríguez"
+        ],
+        "categories": [
+          "hep-th",
+          "gr-qc"
+        ],
+        "primary": "hep-th",
+        "comment": "37 pages, no figures",
+        "url": "https://arxiv.org/abs/2612.17148",
+        "score": 25.46,
+        "group": "Physics"
+      }
+    ]
+  },
+  "selected": [
+    {
+      "id": "2612.17337",
+      "title": "Quantum dynamics of repeated Gutzwiller projection",
+      "summary": "Local occupancy constraints play a central role in strongly correlated electron systems, where they are conventionally enforced energetically by interactions. Here we introduce a Floquet circuit of spinful fermions in which the same constraint is enforced by Gutzwiller projection onto single occupancy after each period of brickwork hopping. The resulting nonunitary dynamics couples singlet filtering to spin exchange, selecting a Dicke state as the unique nondecaying state in each conserved magnetization sector. An exact solution of the one-magnon spectrum reveals mode-dependent exceptional points separating purely relaxational and damped oscillatory modes. Global SU(2) symmetry extends these exact modes across magnetization sectors, and analytical arguments near both unitary limits identify the slowest nonstationary modes within the descendant multiplets. Many-body numerical simulations further characterize the crossover from diffusive relaxation to damped oscillatory dynamics through the evolution of Dicke fidelity, spin correlations, and entanglement entropy. These results establish stroboscopically enforced occupancy constraints as a route to nonunitary dynamics of strongly entangled quantum many-body states, revealing the interplay of singlet filtering, diffusive relaxation, and SWAP-driven state recurrence and oscillations.",
+      "published": "2026-12-10T18:59:38Z",
+      "updated": "2026-12-10T18:59:38Z",
+      "authors": [
+        "Rui Wang",
+        "Elio J. König",
+        "Wen-Han Kao"
+      ],
+      "categories": [
+        "cond-mat.str-el",
+        "cond-mat.stat-mech",
+        "quant-ph"
+      ],
+      "primary": "cond-mat.str-el",
+      "comment": "27 pages, 13 figures",
+      "url": "https://arxiv.org/abs/2612.17337",
+      "score": 18.09,
+      "group": "Physics"
+    },
+    {
+      "id": "2612.17294",
+      "title": "Provably stable quantum thermal phases of matter",
+      "summary": "We prove the stability of ground-state order to both nonzero temperature and arbitrary weak local Hamiltonian perturbations for a class of quantum stabilizer Hamiltonians that includes the four-dimensional toric code and certain quantum LDPC codes. We identify sufficient conditions for such stability that build on two local-topological-order-type conditions familiar from ground-state stability --- local indistinguishability of ground states, and consistency between local and global ground spaces --- supplemented by a third condition requiring that small connected components of excitations be removable by operators acting locally in their vicinity. These conditions yield a convergent series expansion for the quantum partition function, which establishes three complementary manifestations of phase stability: analyticity of the free energy, robustness of bottlenecks in Hilbert space giving rise to long-lived passive memories, and, in finite spatial dimensions, equivalence of thermal states via two-way local quantum channel circuits. Our proof extends classical cluster-expansion methods to quantum systems via a spacetime path-integral representation of the partition function, an approach that also furnishes an alternative proof of ground-state stability. Our results provide a unified framework for understanding the robustness of low-temperature quantum phases of matter and passive quantum memories.",
+      "published": "2026-12-10T18:50:59Z",
+      "updated": "2026-12-10T18:50:59Z",
+      "authors": [
+        "Chao Yin",
+        "Yaodong Li",
+        "Vedika Khemani",
+        "Tibor Rakovszky"
+      ],
+      "categories": [
+        "quant-ph",
+        "cond-mat.stat-mech",
+        "math-ph"
+      ],
+      "primary": "quant-ph",
+      "comment": "75 pages, 12 figures",
+      "url": "https://arxiv.org/abs/2612.17294",
+      "score": 18.08,
+      "group": "Physics"
+    },
+    {
+      "id": "2612.17286",
+      "title": "Sampling Pauli-Propagated Operators with Neural Quantum States: Real-Time Correlations and Excitation Spectra of 2D Quantum Magnets",
+      "summary": "The excitation spectrum of a quantum magnet, which neutron scattering measures, follows from its real-time ground-state spin correlations. Computing these correlations in 2D is hard because it requires both an accurate correlated ground state and its time evolution. Quantum Monte Carlo (QMC) has a sign problem for frustrated magnets and yields only imaginary-time data, while matrix-product states (MPS) are limited by entanglement across the lattice width. Neural quantum states (NQS) describe frustrated ground states well but accumulate errors when evolved in time. We introduce PP-NQS, which splits the problem: Pauli propagation (PP), developed for quantum-circuit simulation, evolves the spin operator, while an NQS represents the ground state and is never evolved. The two are joined by a Monte Carlo average that needs only ratios of NQS amplitudes. Because Pauli strings that flip the same spins share one ratio, the network is evaluated once per group of strings rather than once per string, reducing the number of evaluations significantly. For the exact operator, the per-sample variance of this estimator is at most one at all times, however many strings the operator contains. Because the NQS is exactly translation invariant, one propagated operator yields every momentum. For sign-problem-free models (lattices of up to 900 spins for critical transverse field Ising model), PP-NQS follows published QMC and neural-network results, including the few-percent zone-boundary dip of the square Heisenberg lattice. For the frustrated J1-J2 model at J2/J1 = 0.5, it follows the exact real-time signal of the 6x6 lattice and recovers the known gap at M on 10x10 lattice beyond the reach of exact diagonalization and QMC.",
+      "published": "2026-12-10T18:47:06Z",
+      "updated": "2026-12-10T18:47:06Z",
+      "authors": [
+        "Arnab Bachhar",
+        "Tushar Kumar Jain",
+        "Raghav G. Jha",
+        "Alexander F. Kemper",
+        "Nicholas J. Mayhall"
+      ],
+      "categories": [
+        "quant-ph",
+        "cond-mat.str-el",
+        "hep-lat"
+      ],
+      "primary": "quant-ph",
+      "comment": "36 pages, 12 figures, 6 tables (13 pages main text and references, 23 pages appendices); 26-page Supplemental Material included as an ancillary file",
+      "url": "https://arxiv.org/abs/2612.17286",
+      "score": 18.08,
+      "group": "Physics"
+    },
+    {
+      "id": "2612.17273",
+      "title": "Neural Wavefunctions in Quantum Field Theory II: Spontaneous Symmetry Breaking",
+      "summary": "We use Variational Monte Carlo with Neural Quantum States (NQS) to study real scalar $φ^4$ theory in $1+1$ dimensions with a lattice regulator and take its continuum limit. In the continuum limit, divergent short-wavelength contributions to the energy eclipse long-wavelength contributions, which is one of the key challenges of the variational method in continuum quantum field theories. We overcome this obstacle by developing a coarse-graining procedure for the NQS that enables more efficient optimization of the variational wavefunction at long wavelengths. With this new ansatz, we are able to compute continuum observables in the symmetric and broken phases, locate the continuum critical point separating the two phases, and determine critical exponents.",
+      "published": "2026-12-10T18:42:11Z",
+      "updated": "2026-12-10T18:42:11Z",
+      "authors": [
+        "Paulo F. Bedaque",
+        "Hersh Kumar",
+        "Suryansh Rajawat",
+        "Gregory W. Ridgway"
+      ],
+      "categories": [
+        "hep-lat",
+        "hep-ph",
+        "quant-ph"
+      ],
+      "primary": "hep-lat",
+      "comment": "",
+      "url": "https://arxiv.org/abs/2612.17273",
+      "score": 21.07,
+      "group": "Physics"
+    },
+    {
+      "id": "2612.17148",
+      "title": "Asymptotic structure of Galilean AdS$_3$ gravity",
+      "summary": "The asymptotic structure of the non-relativistic limit of three-dimensional gravity in the presence of a negative cosmological constant is studied. This theory is formulated through a Chern-Simons action for the doubly extended Newton-Hooke algebra on AdS$_3$. Canonical realization of the asymptotic symmetries is given by the direct sum of two copies of the infinite-dimensional extension of the Maxwell algebra in 3D. The vanishing limit of the cosmological constant yields an infinite-dimensional extension of the extended Bargmann algebra. The proposed set of asymptotic conditions contains to the recently introduced dressed Newton-Cartan (NC) geometries. These configurations are endowed with four charges: energy, angular momentum, rest mass, and spin, with the latter bounded by the rest mass. For smooth configurations, both energy and angular momentum vanish, while the rest mass and the spin are half-integer multiples of the NC geometry rest mass, as it occurs with the energy and the angular momentum of BPS states in AdS$_3$ gravity. The Euclidean continuation of these Galilean configurations defines the G-thermal states, which we demand to have the topology of a solid torus with thermal contractible cycle. Their entropy is holographically recovered from a Cardy-like formula for the asymptotic growth of states, when we assume that the thermal NC geometry is the ground state of this sector of the theory.",
+      "published": "2026-12-10T17:23:43Z",
+      "updated": "2026-12-10T17:23:43Z",
+      "authors": [
+        "Luis Avilés",
+        "Oscar Fuentealba",
+        "Diego Hidalgo",
+        "Pablo Rodríguez"
+      ],
+      "categories": [
+        "hep-th",
+        "gr-qc"
+      ],
+      "primary": "hep-th",
+      "comment": "37 pages, no figures",
+      "url": "https://arxiv.org/abs/2612.17148",
+      "score": 25.46,
+      "group": "Physics"
+    },
+    {
+      "id": "2612.17291",
+      "title": "Two-Element Extension Dichotomy for Conway-Guy Tails and a Machine-Checked Classification for n = 11",
+      "summary": "A finite set of positive integers is sum-distinct if all of its subset sums are pairwise distinct. For the Conway-Guy sequence $u_0 = 0$, $u_1 = 1$, $u_n = 2u_{n-1} - u_{p(n)}$ with $p(n) = n - 1 - \\operatorname{round}(\\sqrt{2(n-1)})$ ($n \\ge 2$), let $S_n = \\{a_0(n) < \\dots < a_{n-1}(n) = u_n\\}$ ($a_i(n) = u_n - u_{n-1-i}$) and $C_{n-2} = S_n \\setminus \\{a_0(n), a_1(n)\\}$. Building on the signed subset-sum interval bounds of Lunnon (1988, Theorem 3.9), we give a self-contained Lean 4 formalization of the two contiguous forbidden bands $[1, a_1(n)-a_0(n)-1]$ and $[a_1(n)+1, a_0(n)+a_1(n)-1]$ in the difference set of $C_{n-2}$ for all $n \\ge 5$. From these bands we derive a sharp all-$n$ dichotomy for every $n$-element sum-distinct extension $C_{n-2} \\cup \\{x, y\\}$ with $x, y \\notin C_{n-2}$ and $0 < x < y < a_0(n) + a_1(n)$: away from the triangular transitions $p(n) = p(n-1)$ ($n \\in \\{5, 8, 12, 17, 23, \\dots\\}$), $(x, y) = (a_0(n), a_1(n))$ is unique; at every transition, the sole alternative is the same-height twin $(a_1(n)-a_0(n), a_0(n))$, which always exists by a universal $\\{2d, 3d\\} \\mapsto \\{d, 2d\\}$ swap lemma (unifying the known twins at $n = 5, 8$). For $n = 11$ ($u_{11} = 594$, $a_0 + a_1 = 718$), we further establish across all $\\binom{11}{2} = 55$ nine-element cores (allowing arbitrary permutations, unbounded replacements, and subset-sum reordering) that every $11$-element sum-distinct set sharing at least nine elements with $S_{11}$ and bounded by $718$ is either $S_{11}$ or one of exactly $15$ explicit sets attaining $718$. All main results are formally verified by the Lean 4.19.0 kernel with standard axioms only (zero sorry, admit, or native_decide). A separate dual-verified computation (not formalized in Lean) shows that even under three replacements ($165$ cores), the minimum non-seed maximum remains $718$. Neither result alters $526 \\le f(11) \\le 594$.",
+      "published": "2026-12-10T18:49:39Z",
+      "updated": "2026-12-10T18:49:39Z",
+      "authors": [
+        "Le Shen"
+      ],
+      "categories": [
+        "cs.DM",
+        "cs.LO",
+        "math.CO",
+        "math.NT"
+      ],
+      "primary": "cs.DM",
+      "comment": "10 pages, 2 tables. All main results (Theorems 1.1, 1.3, 1.5, 2.4 and Proposition 1.2) are formally verified in Lean 4.19.0 with standard axioms only (zero sorry/admit/native_decide). Code and CI verification suite: https://github.com/s17765152890-gif/conway-guy-rigidity (tag v1.0.2)",
+      "url": "https://arxiv.org/abs/2612.17291",
+      "score": 16.58,
+      "group": "Math"
+    },
+    {
+      "id": "2612.17214",
+      "title": "q-Mullineux involution from quantum monodromy",
+      "summary": "We study the operator $B$ describing the monodromy of the quantum connection for $Hilb^{m}(\\mathbb{C}^2)$ around the root-of-unity singularity located at $e^{2πi a/n} \\in \\mathbb{P}^1$. Using the level-one quantum Fock space and its commuting quantum affine and Heisenberg actions, we construct a natural square root $B=H^2$. We construct a basis of the full Fock space that agrees with the Leclerc--Thibon canonical basis on $n$-regular partitions but differs from it in general, and show that the half-monodromy operator $H$ acts in this basis by a $q$-weighted extended Mullineux involution.",
+      "published": "2026-12-10T18:02:25Z",
+      "updated": "2026-12-10T18:02:25Z",
+      "authors": [
+        "Galyna Dobrovolska",
+        "Eugene Gorsky",
+        "Andrey Smirnov"
+      ],
+      "categories": [
+        "math.RT",
+        "math-ph",
+        "math.AG",
+        "math.CO",
+        "math.QA"
+      ],
+      "primary": "math.RT",
+      "comment": "19 pages, 1 figure",
+      "url": "https://arxiv.org/abs/2612.17214",
+      "score": 18.01,
+      "group": "Math"
+    },
+    {
+      "id": "2612.17155",
+      "title": "Softmax Transformers Adaptively Learn Heterogeneous Functions in In-Context Nonparametric Regression",
+      "summary": "We investigate the generalization performance of Transformers in an in-context nonparametric regression setting. While Transformers have been shown to learn general classes of smooth functions in-context, it remains unclear whether Transformers can learn functions whose smoothness varies across the input domain. In this study, we show that softmax Transformers can adapt to spatially heterogeneous smoothness in in-context nonparametric regression over Besov classes, including those with a small integrability index. Specifically, we prove that Transformers can achieve a minimax optimal rate up to a logarithmic factor by adapting to local variations in smoothness across the input domain. A key aspect of our proof is that softmax attention enables Transformers to approximate a multiscale estimation procedure that selects among bandwidths of a fixed-order kernel.",
+      "published": "2026-12-10T17:27:59Z",
+      "updated": "2026-12-10T17:27:59Z",
+      "authors": [
+        "Thomas Anato",
+        "Mana Sakai",
+        "Masaaki Imaizumi"
+      ],
+      "categories": [
+        "stat.ML",
+        "cs.LG",
+        "math.ST"
+      ],
+      "primary": "stat.ML",
+      "comment": "The first two authors contributed equally",
+      "url": "https://arxiv.org/abs/2612.17155",
+      "score": 23.97,
+      "group": "Math"
+    },
+    {
+      "id": "2612.17085",
+      "title": "The Erdős Matching Conjecture for families with no three pairwise disjoint edges: the cases r = 4, 5 and 6",
+      "summary": "Let $f(n;r,k)$ be the largest number of edges in an $r$-uniform hypergraph on $n$ vertices with no $k$ pairwise disjoint edges. Erdős conjectured in 1965 that, for $n\\ge rk-1$, the value $f(n;r,k)$ equals $\\max\\{\\binom{rk-1}{r},\\binom{n}{r}-\\binom{n-k+1}{r}\\}$. We prove the case $k=3$ for $r\\in\\{4,5,6\\}$ and all $n\\ge 3r-1$. The intermediate cases $r=4$, $13\\le n\\le 17$; $r=5$, $16\\le n\\le 22$; and $r=6$, $19\\le n\\le 27$ lie between Kleitman's theorem for $n=rk$ and Frankl's bound for $n\\ge (2k-1)r-k+1$. To our knowledge, for $r=5$ and $r=6$ we give the first unconditional proof of these cases, and for $r=4$ the first formally verified one. The proof combines shifting, a link recursion for shifted families, $f(n;r,3)\\le f(n-1;r,3)+f(n-1;r-1,3)$, and five exact linear programming certificates for the base cases $(r,n)=(2,7)$, $(3,10)$, $(4,13)$, $(5,16)$ and $(6,19)$. The key new ingredient is a family of valid inequalities for shifted families, which we call pair inequalities. With them, the LP relaxation of each base case is exactly tight; without them, the relaxation for $(5,16)$ is off by more than $138$. All certificates are checked in exact integer arithmetic. The whole proof, including the cases $n\\le 3r$, is formalized in Lean 4, with every certificate evaluated in the kernel.",
+      "published": "2026-12-10T16:53:31Z",
+      "updated": "2026-12-10T16:53:31Z",
+      "authors": [
+        "Daniel-Antoniu Bence-Muk"
+      ],
+      "categories": [
+        "math.CO",
+        "cs.DM"
+      ],
+      "primary": "math.CO",
+      "comment": "8 pages. Certificates, checker scripts and a Lean 4 formalization of the whole proof are in the ancillary files. Also deposited at doi:10.5281/zenodo.24608317",
+      "url": "https://arxiv.org/abs/2612.17085",
+      "score": 19.42,
+      "group": "Math"
+    },
+    {
+      "id": "2612.17059",
+      "title": "A Tilted Entropy Lemma for Union-Closed Families",
+      "summary": "The entropy method of Gilmer, in the sharp form due to Sawin, shows that a finite union-closed family $\\mathcal F$ has an element of frequency at least $α=(3-\\sqrt5)/2$. The proof compares two facts about independent samples $A,B$ from the \\emph{uniform} measure on $\\mathcal F$: the union $A\\cup B$ has entropy at most $\\log|\\mathcal F|=\\mathsf H(A)$, while Sawin's inequality forces $\\mathsf H(A\\cup B)>\\mathsf H(A)$ if every element is rare. We observe that the uniform measure can be replaced by a one-parameter family of \\emph{tilted} measures: fix a pivot element $i$ and sample from the fibre containing $i$ with probability $β$ and from the fibre not containing $i$ with probability $1-β$, uniformly within each fibre. An explicit scalar inequality $D_r(β)\\ge0$, where $r$ is the frequency of $i$, certifies that the entropy comparison survives. Under it, some element $j$ satisfies $β\\mathbb P(j\\in X\\mid i\\in X)+(1-β)\\mathbb P(j\\in X\\mid i\\notin X)\\geα$. Sawin's theorem is the single point $β=r$ of this family, and the admissible $β$ extend strictly below $r$. We also give a quantitative version, whose consequence is a finite-size correction $α+0.07/\\ln|\\mathcal F|$ to the frequency bound, and a multi-pivot generalization. We explain why the method cannot move the constant $α$ itself.",
+      "published": "2026-12-10T16:35:15Z",
+      "updated": "2026-12-10T16:35:15Z",
+      "authors": [
+        "Sepehr Jahangiri"
+      ],
+      "categories": [
+        "math.CO",
+        "cs.IT"
+      ],
+      "primary": "math.CO",
+      "comment": "",
+      "url": "https://arxiv.org/abs/2612.17059",
+      "score": 22.39,
+      "group": "Math"
+    }
+  ]
+}

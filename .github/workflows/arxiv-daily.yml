@@ -1,0 +1,98 @@
+name: arXiv 每日导读
+
+on:
+  schedule:
+    # UTC 00:30 = 北京时间 08:30，每天一次
+    - cron: "30 0 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+  models: read
+
+concurrency:
+  group: arxiv-daily
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: 安装 rsvg-convert 与中文字体（企业微信图表推送用）
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq librsvg2-bin fonts-noto-cjk
+
+      - name: 生成 arXiv 每日导读（热度 → 采集 → 中文精读 → 渲染 → 发布）
+        id: run
+        env:
+          JIXIA_SITE: ${{ github.workspace }}
+          JIXIA_PLUGINS: ${{ github.workspace }}/plugins/workflows
+          TZ: Asia/Shanghai
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ARXIV_LLM_MODEL: ${{ vars.ARXIV_LLM_MODEL || 'openai/gpt-4o-mini' }}
+        run: |
+          cd plugins/workflows/arxiv
+          node run.mjs --auto-summarize
+
+      - name: 推送到企业微信
+        if: always()
+        env:
+          JIXIA_SITE: ${{ github.workspace }}
+          JIXIA_PUBLIC_URL: https://budongyouyu.github.io
+          GITHUB_SERVER_URL: ${{ github.server_url }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          GITHUB_RUN_ID: ${{ github.run_id }}
+          NOTIFY_KIND: ${{ secrets.WECOM_WEBHOOK != '' && 'wecom' || 'none' }}
+          NOTIFY_WEBHOOK: ${{ secrets.WECOM_WEBHOOK }}
+          RUN_OUTCOME: ${{ steps.run.outcome }}
+        run: |
+          cd plugins/workflows/arxiv
+          if [ "$RUN_OUTCOME" = "success" ]; then
+            python3 notify.py || echo "notify failed (non-fatal)"
+          else
+            python3 notify.py --failed "run.mjs failed in GitHub Actions" || echo "notify failed (non-fatal)"
+          fi
+
+      - name: 提交状态（数据 / 内容 / 静态资源 / 发布审计）
+        if: success()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "no state change"
+          else
+            git commit -m "chore: arxiv daily $(TZ=Asia/Shanghai date +%F)"
+            git pull --rebase origin main
+            git push
+          fi
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

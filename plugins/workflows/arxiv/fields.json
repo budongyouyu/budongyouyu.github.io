@@ -1,0 +1,38 @@
+[
+  {
+    "key": "ai",
+    "name": "AI / 机器学习",
+    "query": "cat:cs.AI OR cat:cs.LG",
+    "color": "#4da3ff"
+  },
+  {
+    "key": "math",
+    "name": "数学",
+    "query": "cat:math.AP OR cat:math.AG OR cat:math.PR OR cat:math.ST OR cat:math.NT OR cat:math.CO",
+    "color": "#7cf5e0"
+  },
+  {
+    "key": "hep-th",
+    "name": "理论物理",
+    "query": "cat:hep-th",
+    "color": "#ffb86b"
+  },
+  {
+    "key": "quant-ph",
+    "name": "量子信息",
+    "query": "cat:quant-ph",
+    "color": "#9b8cff"
+  },
+  {
+    "key": "cond-mat",
+    "name": "凝聚态",
+    "query": "cat:cond-mat.str-el OR cat:cond-mat.mes-hall",
+    "color": "#ff8fab"
+  },
+  {
+    "key": "gr-qc",
+    "name": "引力与宇宙",
+    "query": "cat:gr-qc OR cat:astro-ph.CO",
+    "color": "#8aa4c8"
+  }
+]

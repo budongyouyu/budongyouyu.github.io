@@ -1,0 +1,76 @@
+{
+  "id": "arxiv",
+  "name": "arXiv 研究热度与每日精读",
+  "version": "3.0.0",
+  "description": "一体化 arXiv 插件：先用 arXiv API 的 totalResults 做 6 个领域的投稿量热度快照（节点日 / 近 7 日 / 前 7 日、占比与动量），再从数学与理论物理新投稿里各筛 5 篇共 10 篇写中文精读，最后渲染成一份「热度报表 + 10 篇精读」发布包。",
+  "entry": "node G:\\DeepSeekWorkSpace\\plugins\\workflows\\arxiv\\run.mjs",
+  "publishWorkflowId": "arxiv-daily",
+  "publishWorkflowIdNote": "对外发布标识仍为 arxiv-daily：网站 scripts/publish.mjs 的工作流白名单、assets/published/arxiv-daily/ 图片路径与已发布文章都依赖它，改这里会让旧图片 404。插件实体只有 arxiv/ 一个目录。",
+  "schedule": {
+    "cron": "30 8 * * *",
+    "timezone": "Asia/Shanghai",
+    "human": "每天 08:30（Asia/Shanghai）",
+    "enabled": false,
+    "note": "未启用；等你明确下达执行命令后再创建 DSH 定时任务。"
+  },
+  "steps": [
+    {
+      "id": "heat",
+      "name": "研究热度",
+      "script": "heat.py",
+      "detail": "以最近有提交的日期为节点，用 arXiv API 的 opensearch:totalResults 统计 6 个领域在节点日、近 7 日、前 7 日的投稿量，算 7 日占比（分母是全站同期投稿）与动量，画横条 SVG 并写 Markdown 报表。"
+    },
+    {
+      "id": "fetch",
+      "name": "采集与初筛",
+      "script": "fetch.py",
+      "detail": "数学 6 个分类、理论物理 3 个分类（hep-th / quant-ph / gr-qc）各抓最新 40 篇，按关键词、时效、交叉列表打分，各取 5 篇共 10 篇。"
+    },
+    {
+      "id": "digest",
+      "name": "中文精读",
+      "script": "data/summaries-YYYY-MM-DD.json",
+      "detail": "为 10 篇写中文标题、一句话理由、三条核心贡献、关键词，并写 headline / overview / observations；只基于摘要与原文，不编造。文件缺失时 run.py 生成骨架并以退出码 3 停下。"
+    },
+    {
+      "id": "render",
+      "name": "渲染发布包",
+      "script": "render.py",
+      "detail": "校验「10 篇、数学 5 / 物理 5、摘要齐全、热度报表非空」，生成封面与推文 Markdown，写出 outbox/<runId>/{manifest.json, post.md, assets/}；校验失败写 outbox/_drafts/ 并以非零码退出。"
+    },
+    {
+      "id": "publish",
+      "name": "发布与构建",
+      "script": "run.mjs -> personal-site/scripts/publish.mjs",
+      "detail": "把发布包交给网站：校验 manifest、复制到 content/arxiv/ 与 static/assets/published/arxiv-daily/，再重建 public/。插件本身不写网站目录。"
+    }
+  ],
+  "inputs": [
+    { "path": "fields.json", "detail": "热度领域定义（6 个领域，每个一条 cat: 查询）" },
+    { "path": "data/summaries-YYYY-MM-DD.json", "detail": "10 篇中文精读（外部编辑输入，可由 --scaffold 生成骨架）" }
+  ],
+  "outputs": [
+    { "path": "data/heat-YYYY-MM-DD.json", "detail": "热度快照：窗口、全站总量、6 个领域的计数 / 占比 / 动量 / 温度标签" },
+    { "path": "assets/heat-YYYY-MM-DD.svg", "detail": "热度横条图（深色，760px 宽）" },
+    { "path": "reports/heat-YYYY-MM-DD.md", "detail": "热度报表单独 Markdown（与发布包内容同源）" },
+    { "path": "data/papers-YYYY-MM-DD.json", "detail": "采集池与选中的 10 篇（含 id / 标题 / 作者 / 分类 / 摘要 / 评分 / 分组）" },
+    { "path": "data/summaries-YYYY-MM-DD.json", "detail": "中文精读文件：骨架生成或编辑填写后进入渲染" },
+    { "path": "outbox/<runId>/manifest.json", "detail": "发布契约清单（workflow / slug / 分类 / 封面 / 资源映射 / 校验数字）" },
+    { "path": "outbox/<runId>/post.md", "detail": "最终推文：研究热度日报 + 今日 10 篇精读 + 今日观察 + 方法与边界" },
+    { "path": "outbox/<runId>/assets/cover.svg", "detail": "每期封面图" },
+    { "path": "outbox/<runId>/assets/heat-YYYY-MM-DD.svg", "detail": "随文热度图" },
+    { "path": "outbox/_drafts/arxiv-YYYY-MM-DD-draft.md", "detail": "仅在摘要不全等校验失败时写出，说明缺哪几篇" },
+    { "path": "status.json", "detail": "最近一次运行的 runId / bundle / 篇数 / 热度节点 / 标题 / 耗时 + 20 条历史" },
+    { "path": "personal-site/content/arxiv/YYYY-MM-DD.md", "detail": "发布后：站点正文" },
+    { "path": "personal-site/static/assets/published/arxiv-daily/YYYY-MM-DD/*", "detail": "发布后：站点图片" },
+    { "path": "personal-site/public/", "detail": "发布后：重建的静态站" }
+  ],
+  "sources": [
+    { "name": "arXiv API", "detail": "export.arxiv.org/api/query：totalResults 计数 + 元数据与摘要；请求间默认 3 秒礼貌间隔" }
+  ],
+  "limits": [
+    "热度是投稿量/注意力指标，不是质量或引用影响力排名",
+    "cat: 查询含交叉列表，同一篇论文会重复计入多个领域，占比可重叠",
+    "预印本未经同行评审；中文导读基于摘要整理，不替代原文"
+  ]
+}
