@@ -2,8 +2,8 @@ name: arXiv 每日导读
 
 on:
   schedule:
-    # UTC 00:30 = 北京时间 08:30，每天一次
-    - cron: "30 0 * * *"
+    # UTC 01:17 = 北京时间 09:17，避开整点 GitHub cron 高峰（共享出口 IP 更容易被 arXiv 限流）
+    - cron: "17 1 * * *"
   workflow_dispatch: {}
 
 permissions:
@@ -46,7 +46,7 @@ jobs:
           ARXIV_LLM_MODEL: ${{ vars.ARXIV_LLM_MODEL || 'deepseek-chat' }}
         run: |
           cd plugins/workflows/arxiv
-          node run.mjs --auto-summarize
+          node run.mjs --auto-summarize --heat-delay 5
 
       - name: 推送到企业微信
         if: always()

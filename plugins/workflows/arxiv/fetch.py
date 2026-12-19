@@ -48,7 +48,7 @@ def normalize(text: str | None) -> str:
     return re.sub(r"\s+", " ", (text or "")).strip()
 
 
-def fetch_group(opener: urllib.request.OpenerDirector, query: str, limit: int, retries: int = 6) -> list[dict]:
+def fetch_group(opener: urllib.request.OpenerDirector, query: str, limit: int, retries: int = 3) -> list[dict]:
     params = urllib.parse.urlencode({
         "search_query": query,
         "start": 0,
@@ -151,11 +151,18 @@ def main() -> int:
     selected: list[dict] = []
     for group, query in GROUPS.items():
         print(f"fetch {group} ...", file=sys.stderr)
-        try:
-            pool = fetch_group(opener, query, args.pool)
-        except Exception as error:  # noqa: BLE001
-            print(f"  {group} failed: {error}", file=sys.stderr)
-            pool = []
+        pool: list[dict] = []
+        for round_no in range(1, 4):
+            try:
+                pool = fetch_group(opener, query, args.pool)
+                if pool:
+                    break
+            except Exception as error:  # noqa: BLE001
+                print(f"  {group} attempt {round_no} failed: {error}", file=sys.stderr)
+            if round_no < 3:
+                wait = 45 * round_no
+                print(f"  {group}: wait {wait}s before retry", file=sys.stderr)
+                time.sleep(wait)
         chosen = select(pool, args.per_group)
         for item in chosen:
             item["group"] = group

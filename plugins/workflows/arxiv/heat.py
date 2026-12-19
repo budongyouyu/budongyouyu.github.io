@@ -16,6 +16,7 @@ import argparse
 import html
 import json
 import math
+import random
 import sys
 import time
 import urllib.error
@@ -211,7 +212,7 @@ def main() -> int:
     node = day
     totals = {}
     initial = arxiv_count(opener, "", day, day)
-    time.sleep(args.delay)
+    time.sleep(args.delay + random.uniform(0.0, 1.5))
     if initial:
         totals["today"] = initial
     else:
@@ -219,7 +220,7 @@ def main() -> int:
         for offset in range(1, 8):
             probe = day - timedelta(days=offset)
             count = arxiv_count(opener, "", probe, probe)
-            time.sleep(args.delay)
+            time.sleep(args.delay + random.uniform(0.0, 1.5))
             print(f"  probe {probe.isoformat()}: {count}", file=sys.stderr)
             if count:
                 node = probe
@@ -232,7 +233,7 @@ def main() -> int:
     for key, (start, end) in (("last7", last7), ("prev7", prev7)):
         totals[key] = arxiv_count(opener, "", start, end)
         print(f"  total {key}: {totals[key]}", file=sys.stderr)
-        time.sleep(args.delay)
+        time.sleep(args.delay + random.uniform(0.0, 1.5))
 
     rows = []
     for field in fields:
@@ -240,7 +241,7 @@ def main() -> int:
         for key, (start, end) in (("node", (node, node)), ("last7", last7), ("prev7", prev7)):
             counts[key] = arxiv_count(opener, field["query"], start, end)
             print(f"  {field['name']} {key}: {counts[key]}", file=sys.stderr)
-            time.sleep(args.delay)
+            time.sleep(args.delay + random.uniform(0.0, 1.5))
         share7 = counts["last7"] / totals["last7"] if counts["last7"] is not None and totals["last7"] else None
         share_prev = counts["prev7"] / totals["prev7"] if counts["prev7"] is not None and totals["prev7"] else None
         momentum = (share7 / share_prev - 1.0) if share7 is not None and share_prev not in (None, 0) else None
@@ -248,6 +249,8 @@ def main() -> int:
         if counts["last7"] is not None and counts["prev7"] not in (None, 0):
             growth = counts["last7"] / counts["prev7"] - 1.0
         label, label_key = label_for(momentum)
+        if counts["last7"] is None or counts["prev7"] is None:
+            label, label_key = "—", "unknown"
         rows.append({
             "key": field["key"],
             "name": field["name"],

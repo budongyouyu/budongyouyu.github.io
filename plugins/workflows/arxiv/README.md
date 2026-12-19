@@ -128,3 +128,22 @@ run.mjs ──> G:\Project\personal-site\scripts\publish.mjs --bundle <包> --bu
 
 `workflow.json` 里计划为每天 08:30（Asia/Shanghai），**当前 `schedule.enabled = false`**，
 没有创建任何 DSH 定时任务；需要时再明确下达执行命令。
+
+## 自动托管（GitHub Actions）
+
+仓库里的 `.github/workflows/arxiv-daily.yml` 每天 **08:30（北京时间，UTC 00:30）** 运行：
+热度快照 → 抓取初筛 → 中文精读（`summarize.py --auto-summarize`）→ 渲染 → 站点发布 →
+企业微信推送（文本 + 热度图 PNG）。可以手动 `workflow_dispatch`。
+
+中文精读需要模型凭据（OpenAI 兼容接口）：
+
+- 仓库 **Settings → Secrets and variables → Actions** 新建 secret `ARXIV_LLM_API_KEY`；
+- 可选变量 `ARXIV_LLM_BASE_URL`（默认 `https://api.deepseek.com`）与
+  `ARXIV_LLM_MODEL`（默认 `deepseek-chat`）；
+- 没配 key（或调用失败）时 `summarize.py` 会写兜底摘要（原标题 + 摘要原句，`auto=true`），
+  发布与推送照常进行，不会中断；之后配置好 key 再手动触发一次即可换成中文精读；
+- 注：GitHub Models（`models.github.ai`）已于 2026-07-30 退役，现在只返回 `OK`，不要再用。
+
+arXiv API 在 GitHub 共享出口 IP 上会触发 HTTP 429：`heat.py` 与 `fetch.py` 都带指数退避重试，
+`run.py` 放宽了热度/采集的超时；偶发失败时企业微信会收到失败告警（含运行日志链接），
+冷却几分钟后在 Actions 页面手动 Run workflow 即可补跑。

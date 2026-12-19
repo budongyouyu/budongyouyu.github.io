@@ -90,7 +90,9 @@ def main() -> int:
     parser.add_argument("--heat-offline", action="store_true", help="热度步骤只校验已有快照，不访问 arXiv")
     parser.add_argument("--heat-reuse", action="store_true", help="热度步骤复用已有快照，只重画图与报表")
     parser.add_argument("--auto-summarize", action="store_true",
-                        help="缺少 summaries 时自动调用 summarize.py（GitHub Models / 已配置的 LLM）生成")
+                        help="缺少 summaries 时自动调用 summarize.py（OpenAI 兼容接口）生成")
+    parser.add_argument("--heat-delay", type=float, default=3.0,
+                        help="热度 API 调用间的礼貌间隔秒数（GitHub Actions 建议 5）")
     args = parser.parse_args()
 
     started = time.time()
@@ -101,7 +103,7 @@ def main() -> int:
 
     # 1/4 研究热度
     if not args.no_heat:
-        command = [sys.executable, str(HEAT), "--date", post_date]
+        command = [sys.executable, str(HEAT), "--date", post_date, "--delay", str(args.heat_delay)]
         if args.heat_reuse:
             command.append("--reuse")
         elif args.heat_offline:
