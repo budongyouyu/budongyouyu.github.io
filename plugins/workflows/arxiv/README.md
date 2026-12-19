@@ -27,7 +27,7 @@ python heat.py --date 2026-12-12 --reuse      # 复用已抓快照，只重画�
 python heat.py --date 2026-12-12 --offline    # 不联网，只校验已有快照
 
 # 只抓取并初筛
-python fetch.py --date 2026-12-12 --pool 40 --per-group 5
+python fetch.py --date 2026-12-12 --pool 40
 
 # 没有精读文件时先跑一遍，生成骨架（退出码 3，不发布）
 python run.py --no-heat --no-fetch --date 2026-12-12

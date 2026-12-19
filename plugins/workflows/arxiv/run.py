@@ -136,11 +136,11 @@ def main() -> int:
             print(f"!! 缺少 {papers_path}", file=sys.stderr)
             return 2
 
-    # 3/4 中文精读（外部输入；--auto-summarize 时由 summarize.py 自动生成）
-    if not summaries_path.exists() and args.auto_summarize:
-        print("3/4 中文精读：缺失，调用 summarize.py 自动生成", flush=True)
-        code = run_step("3/4 中文精读（自动生成）",
-                        [sys.executable, str(SUMMARIZE), "--date", post_date], timeout=360)
+    # 3/4 中文精读（外部输入；--auto-summarize 时每次调用 summarize.py，由它判断是否已齐全/可升级）
+    if args.auto_summarize:
+        print("3/4 中文精读：调用 summarize.py（缺失则生成，过期则重写，已齐全则跳过）", flush=True)
+        code = run_step("3/4 中文精读（自动）",
+                        [sys.executable, str(SUMMARIZE), "--date", post_date], timeout=500)
         if code != 0 or not summaries_path.exists():
             print("!! 自动生成中文精读失败", file=sys.stderr)
             return code or 2
