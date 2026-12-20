@@ -3,6 +3,28 @@
   "publications": [
     {
       "workflow": "arxiv-daily",
+      "runId": "20261220_142553",
+      "slug": "arxiv-2026-12-20",
+      "category": "arxiv",
+      "date": "2026-12-20",
+      "file": "arxiv/2026-12-20.md",
+      "title": "2026-12-20 arXiv 研究热度与论文导读｜今日arXiv：量子对称性与量化金融新进展",
+      "cover": "/assets/published/arxiv-daily/2026-12-20/cover.svg",
+      "publishedAt": "2026-12-20T06:25:53.900Z",
+      "bundle": "plugins/workflows/arxiv/outbox/20261220_142553",
+      "checks": {
+        "papers": 20,
+        "groups": {
+          "Math": 5,
+          "Physics": 5,
+          "Econ": 10
+        },
+        "heatNode": "2026-12-17",
+        "heatFields": 7
+      }
+    },
+    {
+      "workflow": "arxiv-daily",
       "runId": "20261219_135835",
       "slug": "arxiv-2026-12-19",
       "category": "arxiv",
@@ -102,5 +124,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-19T05:58:35.607Z"
+  "updatedAt": "2026-12-20T06:25:53.900Z"
 }

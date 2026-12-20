@@ -1,0 +1,888 @@
+{
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-20T14:25:30",
+  "pool": 40,
+  "perGroup": 5,
+  "groups": {
+    "Math": [
+      {
+        "id": "2612.29376",
+        "title": "Distinct sums and arithmetic means of powers",
+        "summary": "How large can a set $A\\subseteq\\{1^k,2^k,\\ldots,n^k\\}$ be if every $k$-term sum, with repetitions allowed, determines its summands up to permutation? For every fixed $k\\ge2$ we prove that any such $B_k$-set satisfies $|A|\\le n/(\\log n)^{1-o_k(1)}$. Even the bound $|A|=o(n)$ was previously known only for squares, by Alon and Erdős, and for cubes and fourth powers, by Croot, Mao, Pohoata, Sheffer, and Yip. In contrast, we conjecture that such a $o(n)$ result is no longer possible if we only require uniqueness for the sums $ky$ with $y\\in A$, or equivalently, if $x_1+\\cdots+x_k=ky$ has only diagonal solutions in $A$. We prove this for squares, answering a question of Gyarmati and Ruzsa. In fact, for every $\\varepsilon>0$ we can partition a subset of $\\mathbb{N}$ of natural density at least $1-\\varepsilon$ into finitely many classes of positive density so that squaring each class gives a set with no non-trivial three-term arithmetic progression. Finally, fix the number $\\ell\\ge2$ of summands and let the exponent grow. For every $\\varepsilon>0$, we find a single set $S\\subseteq\\mathbb{N}$ of natural density at least $1-\\varepsilon$ such that $\\{a^k:a\\in S\\}$ is a $B_\\ell$-set for every sufficiently large $k$. The proof combines the original idea of Gyarmati and Ruzsa, which also lies behind our three-term progression free construction above, together with a rather surprising application of the Pila-Wilkie o-minimal point counting theorem. Using a separate argument conditional on Vojta's truncated height inequality, we also argue that one can even take $S=\\mathbb{N}$.",
+        "published": "2026-12-17T18:47:33Z",
+        "updated": "2026-12-17T18:47:33Z",
+        "authors": [
+          "André Hisatsuga",
+          "Rafael Miyazaki",
+          "Cosmin Pohoata",
+          "Channing Yang"
+        ],
+        "categories": [
+          "math.NT",
+          "math.CO"
+        ],
+        "primary": "math.NT",
+        "comment": "34 pages",
+        "url": "https://arxiv.org/abs/2612.29376",
+        "score": 17.53,
+        "group": "Math"
+      },
+      {
+        "id": "2612.29355",
+        "title": "The pro-$p$ anabelian geometry of number fields with a complex prime",
+        "summary": "Let $p$ be a prime number and assume the weak $p$-adic Schanuel conjecture. Let $K_1$ and $K_2$ be number fields, and write $K_i^{(p)}$ for the maximal pro-$p$ Galois extension of $K_i$. We prove the following pro-$p$ version of the Neukirch--Uchida theorem. If $p=2$ or at least one of $K_1,K_2$ has a complex prime, then every topological isomorphism $G(K_1^{(p)}/K_1)\\xrightarrow{\\sim}G(K_2^{(p)}/K_2)$ is induced by a unique field isomorphism $τ:K_2^{(p)}\\xrightarrow{\\sim}K_1^{(p)}$ with $τ(K_2)=K_1$. More generally, the same assertion holds for $p$-closed Galois extensions $Ω_i/K_i$ if at least one of $Ω_1,Ω_2$ has a complex prime.",
+        "published": "2026-12-17T18:40:07Z",
+        "updated": "2026-12-17T18:40:07Z",
+        "authors": [
+          "Ryoji Shimizu"
+        ],
+        "categories": [
+          "math.NT"
+        ],
+        "primary": "math.NT",
+        "comment": "21 pages",
+        "url": "https://arxiv.org/abs/2612.29355",
+        "score": 16.02,
+        "group": "Math"
+      },
+      {
+        "id": "2612.29345",
+        "title": "New thoughts on stochastic maximal regularity: a harmonic analytic approach",
+        "summary": "Let $p\\in[2,\\infty)$ and let $-A$ generate a bounded $C_0$-semigroup on a $\\operatorname{UMD}$ Banach space $X$ satisfying the $\\operatorname{S}_p$-condition. We prove that $A$ has stochastic maximal $L^p$-regularity if and only if it satisfies the upper square function estimate \\[ \\|t\\mapsto A^{\\frac12}\\mathrm{e}^{-tA}x\\|_{γ(\\mathbb{R}_+;X)} \\lesssim \\|x\\|_X,\\qquad x\\in D(A). \\] This provides a stochastic analogue of Weis' characterisation of deterministic maximal $L^p$-regularity in terms of $R$-sectoriality. To prove this characterisation, we establish a $T(1)$-theorem for singular stochastic integral operators with operator-valued kernels. For the kernel $t\\mapsto A^{\\frac12}\\mathrm{e}^{-tA}$ arising in stochastic maximal regularity, the $T(1)$-condition is precisely the upper square function estimate above. Under the Acquistapace--Terreni conditions, the same theorem yields stochastic maximal $L^p$-regularity for non-autonomous problems whenever the frozen operators have this property uniformly. Our harmonic analytic approach also yields new and, in several cases, simpler proofs of known results on analyticity, temporal regularity, extrapolation and weighted estimates. Furthermore, for $p\\in(2,\\infty)$ we obtain a new characterisation of the $\\operatorname{S}_p$-condition, a geometric property of $X$ underlying stochastic maximal regularity.",
+        "published": "2026-12-17T18:35:04Z",
+        "updated": "2026-12-17T18:35:04Z",
+        "authors": [
+          "Emiel Lorist",
+          "Floris Roodenburg"
+        ],
+        "categories": [
+          "math.FA",
+          "math.AP",
+          "math.PR"
+        ],
+        "primary": "math.FA",
+        "comment": "51 pages",
+        "url": "https://arxiv.org/abs/2612.29345",
+        "score": 16.01,
+        "group": "Math"
+      },
+      {
+        "id": "2612.29324",
+        "title": "Complete classification of distance-hereditary graphs and graph states: Local complementation orbits and entanglement classes",
+        "summary": "The classification of graphs is an important problem in both graph theory and quantum information. Graphs support a notion of local equivalence through local complementation, with the corresponding graph states in quantum information supporting a similar notion of equivalence under stochastic local operations and classical communication (SLOCC). For distance-hereditary (DH) graphs, whose graph states include GHZ, linear cluster, and repeater states, the two notions are known to coincide. We present a complete classification of the equivalence classes known as local complementation orbits for all labeled DH graphs. This directly yields an entanglement classification for the corresponding graph states that extends to all stabilizer states of entanglement width at most one. We show that these classes are fully determined by bipartite entanglement. In graph-theoretical terms, a DH graph is related by local complementations to every graph with the same cut-rank function, proving for DH graphs a conjecture of Bouchet that is false in general. Our classification builds on the split decomposition of graphs. We find a local complementation invariant bit for every junction of the strong split tree of the graph, i.e. every inner node with no graph vertex attached. The strong split tree and these bits completely specify each orbit, and a strong split tree with $β$ junctions carries exactly $2^β$ orbits. The tree and the bits are both determined by bipartite entanglement, with each bit given by the parity of the entanglement across a single bipartition read off from the tree. The classification is constructive and gives efficient algorithms to decide local equivalence in linear time, reach a normal form, and compute orbit sizes.",
+        "published": "2026-12-17T18:24:59Z",
+        "updated": "2026-12-17T18:24:59Z",
+        "authors": [
+          "Lukas Haller",
+          "Roderich Moessner",
+          "Pieter W. Claeys"
+        ],
+        "categories": [
+          "quant-ph",
+          "cond-mat.stat-mech",
+          "cs.DM",
+          "math.CO"
+        ],
+        "primary": "quant-ph",
+        "comment": "33 pages, 5 figures",
+        "url": "https://arxiv.org/abs/2612.29324",
+        "score": 17.5,
+        "group": "Math"
+      },
+      {
+        "id": "2612.29309",
+        "title": "Finite-horizon win probabilities in Litt's game",
+        "summary": "Two players count overlapping occurrences of their respective words in the same random string. The words have equal length and the letters are independent and uniform on a finite alphabet. We prove that the word with smaller autocorrelation is strictly more likely to win at every string length from an explicit $n_0$ onwards, and that the two are equally likely to win before it. At length $n_0$ the winning counts differ by exactly one string. For unequal autocorrelations each player's chance of a strict win stays below one half. This proves Conjecture 2 of Basdevant, Hénard, Maurel-Segala and Singh for fair coins and extends it to every finite uniform alphabet. The proof factors the generating function of the lead and shows that no factor has a negative coefficient. It also applies to letters of unequal probability. There we prove the bound one half whenever no letter has probability greater than one third, and the ordering under a condition on the overlaps. As long as the lead has not changed hands, the player who wins less often wins by more, in the sense of the convex order. If the weighted self-overlaps differ, we determine the behavior for long strings under every letter law. For a biased coin the advantage can reverse in a single toss. The main theorem and most of the other results have been formalized in Lean.",
+        "published": "2026-12-17T18:16:52Z",
+        "updated": "2026-12-17T18:16:52Z",
+        "authors": [
+          "Vaios Laschos"
+        ],
+        "categories": [
+          "math.CO",
+          "math.PR"
+        ],
+        "primary": "math.CO",
+        "comment": "",
+        "url": "https://arxiv.org/abs/2612.29309",
+        "score": 17.49,
+        "group": "Math"
+      }
+    ],
+    "Physics": [
+      {
+        "id": "2612.29417",
+        "title": "Continuous non-invertible symmetries in the Potts model",
+        "summary": "We show that the 1+1$D$ $Q$-state Potts model for ${Q\\ge 4}$ hosts continuous families of non-invertible symmetries. These symmetries commute with the Hamiltonian away from criticality and even in the presence of disorder. The symmetries are constructed from quantum permutation groups: the quantum generalization of classical permutation groups governing the corresponding invertible $S_Q$ symmetries. They resolve degeneracies of excited states that cannot be explained by the invertible symmetries alone, and can be used to show that the model exhibits Hilbert space fragmentation for ${Q\\ge 5}$.",
+        "published": "2026-12-17T18:57:02Z",
+        "updated": "2026-12-17T18:57:02Z",
+        "authors": [
+          "Arkya Chatterjee",
+          "Nathanan Tantivasadakarn"
+        ],
+        "categories": [
+          "cond-mat.str-el",
+          "cond-mat.stat-mech",
+          "hep-th",
+          "math.QA",
+          "quant-ph"
+        ],
+        "primary": "cond-mat.str-el",
+        "comment": "5+13 pages",
+        "url": "https://arxiv.org/abs/2612.29417",
+        "score": 19.04,
+        "group": "Physics"
+      },
+      {
+        "id": "2612.29379",
+        "title": "Extremality Horizons and the Boundaries of Complex Moduli Space",
+        "summary": "We derive extremal gravitational instanton solutions for theories of coupled axions, moduli, and gravity through the gradient flow of a scalar function. This scalar function, evaluated on the asymptotic field values, is equal to the classical action evaluated on the instanton solution (up to a boundary term in the instanton core). Using this result, we show that for axion theories obtained by compactifying a gauge theory on a circle, there are classical extremal instanton solutions whose action matches that expected from wrapping the worldline of an extremal charged black hole on the circle. Such extremal instanton solutions have zero action along a null surface in complexified field space, which we call the extremality horizon. An infinite tower of extremal black holes also becomes massless at the extremality horizon, signaling a breakdown of local quantum field theory. In examples, we find that the extremality horizon and the null surface associated with decompactification bound the region of complexified field space in which local quantum field theory is valid. This motivates a natural conjecture, generalizing the Distance Conjecture, that local quantum field theory must break down at or before points in complexified field space which are connected to infinite-distance boundaries of the real field space by null geodesics.",
+        "published": "2026-12-17T18:48:31Z",
+        "updated": "2026-12-17T18:48:31Z",
+        "authors": [
+          "Muldrow Etheredge",
+          "Ben Heidenreich",
+          "Matthew Reece",
+          "Tom Rudelius"
+        ],
+        "categories": [
+          "hep-th"
+        ],
+        "primary": "hep-th",
+        "comment": "45 pages, 4 figures",
+        "url": "https://arxiv.org/abs/2612.29379",
+        "score": 19.03,
+        "group": "Physics"
+      },
+      {
+        "id": "2612.29370",
+        "title": "False vacuum decay near a tricritical point on quantum hardware",
+        "summary": "False-vacuum decay is a paradigmatic non-perturbative phenomenon whose real-time dynamics remain challenging to simulate classically. Quantum computers offer a promising alternative, but resolving these dynamics on noisy hardware requires careful validation. The O'Brien-Fendley spin chain provides a controlled setting to test semiclassical predictions and assess the capabilities of present-day quantum processors. The model supports a phase with three coexisting vacua, near to its tricritical point, whose degeneracy is lifted by a longitudinal symmetry-breaking magnetic field to produce metastable states. We show using tensor-network simulations that the decay rates exhibit the expected semiclassical scaling, consistent with predictions based on an independently calculated kink mass. We implement the corresponding Trotterised dynamics on an IBM quantum processor using 80 qubits. Benchmarking the hardware results against TDVP and noiseless Trotterised tensor-network simulations distinguishes Trotterisation errors from hardware noise and identifies the limitations imposed by circuit depth. Among the error-mitigation techniques tested, operator decoherence renormalisation substantially improves agreement with noiseless circuit simulations, enabling the hardware measurements to resolve how false-vacuum dynamics depends on the magnetic field strength.",
+        "published": "2026-12-17T18:45:24Z",
+        "updated": "2026-12-17T18:45:24Z",
+        "authors": [
+          "Joana Fraxanet",
+          "James Ingoldby",
+          "Michael Spannowsky",
+          "Simon Williams",
+          "Matthew Wingate"
+        ],
+        "categories": [
+          "quant-ph",
+          "hep-lat"
+        ],
+        "primary": "quant-ph",
+        "comment": "17 pages, 11 figures, 1 table",
+        "url": "https://arxiv.org/abs/2612.29370",
+        "score": 17.53,
+        "group": "Physics"
+      },
+      {
+        "id": "2612.29346",
+        "title": "Screening operators and Lie algebra symmetry of q-characters",
+        "summary": "We extend the action of the screening operators of a simply-laced quantum affine algebra U_q(g^) to the Grothendieck ring K_0(O) of the category O of modules over its Borel subalgebra and prove that they satisfy the Serre relations of the nilpotent Lie subalgebra of g. We use these operators to define an action of the Borel subalgebra of g on K_0(O) and to describe the Grothendieck ring of the category of finite-dimensional representations of U_q(g^) as invariants of this action. We also formulate a conjecture about this action in the non-simply laced case.",
+        "published": "2026-12-17T18:35:17Z",
+        "updated": "2026-12-17T18:35:17Z",
+        "authors": [
+          "Edward Frenkel",
+          "David Hernandez"
+        ],
+        "categories": [
+          "math.QA",
+          "hep-th",
+          "math-ph",
+          "math.RT",
+          "nlin.SI"
+        ],
+        "primary": "math.QA",
+        "comment": "19 pages",
+        "url": "https://arxiv.org/abs/2612.29346",
+        "score": 19.01,
+        "group": "Physics"
+      },
+      {
+        "id": "2612.29331",
+        "title": "Classification of quantum codes from symmetry and duality",
+        "summary": "Many families of quantum codes, such as the toric, colour and bivariate bicycle codes, are symmetric under translations. A foundational result shows that translation-invariant quantum codes in 2D Euclidean space are equivalent to copies of the toric code. This and later results rest on the commutativity of the translation group. In this work we classify equivariant quantum codes, the generalisation of translation-invariant codes beyond commutative symmetry groups, that satisfy Poincaré duality. An equivariant code is determined, up to coarse-graining, ancillas and a constant-depth Clifford circuit, by its group of topological charges, and that group is finite exactly when every charge is mobile. Where earlier work established finiteness using the commutativity of the translation group, we establish it from a more abstract property of the symmetry group related to Poincaré duality, extending the classification beyond Euclidean space. In particular, we show that equivariant CSS codes defined in D-dimensional hyperbolic space, where translations do not commute, are equivalent to copies of homological codes under a constant-depth local Clifford circuit. This extends the classification of Li-Williamson beyond Euclidean space and from qubits to prime-dimensional qudits. Our proof is constructive and yields an explicit bound on the depth of the circuit. We also extend the 2D case to codes with metachecks, generalising the classification of Haah beyond Euclidean space for stabiliser codes. Furthermore, we upper bound the parameter scaling of equivariant stabiliser codes on hyperbolic surfaces, showing they scale at best like homological codes. This is in contrast to constraining locality alone, which permits asymptotically good codes to be embedded into hyperbolic surfaces with constant spatial overhead. The bound is therefore a consequence of symmetry rather than of the geometry.",
+        "published": "2026-12-17T18:30:52Z",
+        "updated": "2026-12-17T18:30:52Z",
+        "authors": [
+          "Alexander Essery",
+          "Nikolas P. Breuckmann"
+        ],
+        "categories": [
+          "quant-ph",
+          "cond-mat.str-el",
+          "math-ph",
+          "math.AT"
+        ],
+        "primary": "quant-ph",
+        "comment": "114 pages, 14 figures",
+        "url": "https://arxiv.org/abs/2612.29331",
+        "score": 23.51,
+        "group": "Physics"
+      }
+    ],
+    "Econ": [
+      {
+        "id": "2612.29093",
+        "title": "AFPA: Alternating FBSDE--PINN Algorithm for Structural Carbon Allowance Pricing",
+        "summary": "Structural models of emission trading systems determine the price of a carbon allowance based on market fundamentals, such as electricity demand, fuel prices, and cumulative emissions. Because the emission rate depends on the allowance price via the merit order of power generation, the allowance price is the solution to a fully coupled forward--backward stochastic differential equation (FBSDE). Equivalently, it solves a nonlinear, degenerate parabolic partial differential equation (PDE) in several state variables with a discontinuous terminal condition. Grid-based solvers suffer from the curse of dimensionality, and standard physics-informed neural networks (PINNs) tend to overshoot and undershoot near the terminal discontinuity. We propose an Alternating FBSDE--PINN Algorithm (AFPA) that uses two representations of the same pricing problem. The PINN enforces the local differential form of the PDE, and a deep FBSDE solver simulated by Monte Carlo provides pathwise estimates based on the probabilistic representation. These two neural networks are alternately trained and coupled through mutual consistency terms. In particular, the Monte Carlo estimates enter the PINN loss as a probabilistic consistency regularization, and we show that Monte Carlo noise in these estimates does not bias the minimizer of the expected regularization term. Collocation points concentrated near the discontinuity and an exact boundary condition at the emission cap complete the method. Numerical experiments on fully coupled benchmark FBSDEs with known solutions show that the Monte Carlo supervision reduces the PINN error at the initial state and along the trajectories by a factor of up to five, and that each coupling direction improves the receiving network when the emitting network is the more accurate one.",
+        "published": "2026-12-17T16:38:54Z",
+        "updated": "2026-12-17T16:38:54Z",
+        "authors": [
+          "Erwan Chartier",
+          "Matthias Ehrhardt"
+        ],
+        "categories": [
+          "q-fin.CP",
+          "q-fin.MF"
+        ],
+        "primary": "q-fin.CP",
+        "comment": "19 pages, 4 tables",
+        "url": "https://arxiv.org/abs/2612.29093",
+        "score": 14.35,
+        "group": "Econ"
+      },
+      {
+        "id": "2612.28446",
+        "title": "Conic Reformulations and Lagrangian Decomposition for the Multiproduct Newsvendor Problem with a Fixed-Cost Budget Constraint",
+        "summary": "A multiproduct newsvendor problem is considered in which a retailer simultaneously selects the product types to carry and their order quantities, subject to a shared inventory-capacity constraint and a separate budget for the fixed costs of introducing product types. The product-type constraint leads to a mixed-integer program. We show that the problem is NP-hard for any demand distribution, and that its cardinality-constrained special case is NP-hard for bounded or discrete demand distributions. We derive a convex conic formulation for triangular demand, which otherwise has a nonconvex cubic objective, and mixed-integer second-order cone formulations, strengthened by the perspective reformulation, for uniform, triangular, and distribution-free demands. The distribution-free model is extended with a mean-normalized variance penalty that, for independent demands, upper-bounds the variance of total profit under every demand distribution with given means and variances. We further propose a Lagrangian cut method that decomposes the problem by product for any fixed product selection. The Lagrangian cut method outperforms state-of-the-art solvers applied to the conic formulations, while the perspective reformulation is effective for uniform demand. On real, publicly available retail data, the variance-penalized distribution-free model outperforms the uniform and triangular demand models and, with fixed training windows, marginally outperforms an empirical data-driven benchmark extended with the fixed-cost budget.",
+        "published": "2026-12-17T11:48:19Z",
+        "updated": "2026-12-17T11:48:19Z",
+        "authors": [
+          "Tatyana Chernonog",
+          "Noam Goldberg"
+        ],
+        "categories": [
+          "math.OC",
+          "q-fin.PM"
+        ],
+        "primary": "math.OC",
+        "comment": "",
+        "url": "https://arxiv.org/abs/2612.28446",
+        "score": 10.95,
+        "group": "Econ"
+      },
+      {
+        "id": "2612.28139",
+        "title": "Calibrating Local Rough Volatility Models: A Lifted Optimal-Transport Formulation Solved by Neural Operators",
+        "summary": "We develop a method for repeatedly calibrating local stochastic volatility models to European option prices using rough Heston as a reference model. A finite-factor Markovian approximation of the rough variance dynamics leads to a semimartingale optimal transport problem with option prices as equality constraints and deviations from the reference characteristics as a cost. We derive the dual Hamilton-Jacobi-Bellman equation and an explicit feedback formula for the optimal spot variance. A physics-informed DeepONet learns the family of dual solutions offline. Differentiating the learned operator with respect to the dual variables gives a pricing map that can be reused as quotes change. We test the method on model-generated quotes for local Heston and three- and five-factor local lifted Heston models. Independent simulations of the recovered models indicate good agreement with target option prices across a range of parameter regimes.",
+        "published": "2026-12-17T08:06:55Z",
+        "updated": "2026-12-17T08:06:55Z",
+        "authors": [
+          "Liexin Cheng",
+          "Xue Cheng",
+          "Shuaiqiang Liu"
+        ],
+        "categories": [
+          "q-fin.CP",
+          "q-fin.PR"
+        ],
+        "primary": "q-fin.CP",
+        "comment": "",
+        "url": "https://arxiv.org/abs/2612.28139",
+        "score": 10.64,
+        "group": "Econ"
+      },
+      {
+        "id": "2612.27852",
+        "title": "Beyond Numerical Accuracy: Assessing the Temporal Resolution of LLM Recall in Government Bond Yields",
+        "summary": "Large language models (LLMs) used for forecasting and backtesting on historical financial data may already contain the outcomes, creating look-ahead bias. Recall probes assess this risk by querying a model for past values and scoring numerical error. For slowly moving series, however, a small error does not show that the answers track short-term movements, because interpolation between weekly values is already accurate. We propose the Resolution-Calibrated Recall Test (RCRT). From a single set of daily answers, RCRT removes the variation explained by specified annual, monthly, or weekly reconstructions from both the answers and the reference series, then estimates the regression slope of the answer residuals on the reference residuals with a block-bootstrap interval. We apply RCRT to ten-year government bond yields from four countries across eight models. Claude Opus 4.5 achieves the same median absolute error on U.S. and Japanese yields (1.0 bp), yet its residual slope beyond weekly reconstructions is 0.65 [0.46, 0.80] for the United States versus -0.03 [-0.11, 0.05] for Japan. For each of the three closed models, this slope is largest for U.S. yields, even relative to German and French yields with comparable variation beyond weekly reconstructions. The five open-weight models reach only coarser tiers or show no detection, and the U.S.-Japan contrast replicates on disjoint dates for the two closed models tested. Numerical accuracy alone can therefore conceal how finely a model's answers track a series; backtests relying on daily movements should test recall at that scale separately for each series and model.",
+        "published": "2026-12-17T03:49:25Z",
+        "updated": "2026-12-17T03:49:25Z",
+        "authors": [
+          "Yuki Oda",
+          "Kiyoshi Izumi"
+        ],
+        "categories": [
+          "cs.CL",
+          "q-fin.GN"
+        ],
+        "primary": "cs.CL",
+        "comment": "52 pages, 6 figures, 40 tables. Includes supplementary information",
+        "url": "https://arxiv.org/abs/2612.27852",
+        "score": 13.28,
+        "group": "Econ"
+      },
+      {
+        "id": "2612.26143",
+        "title": "Sequential Admission and Predictive Participation of Symbolic Rules in Self-Evolving Agents under Delayed Feedback",
+        "summary": "When a self-evolving forecasting agent proposes a new symbolic rule, the holding-period return labels required to validate it have not yet settled. When should the rule be formally admitted, and how much may it participate during probation? We propose Martingale-CEGAR, decoupling reversible probationary weight from formal structural commitment. Candidates accumulate evidence across interleaved substreams matching the minimum causal settlement lag, latch daily, and commit at five-day decision boundaries. Absolute admission (CalAbs) tests cross-sectional ranking skill; same-stream joint admission (CalIUT) further requires paired rank gain over the parent on the same substream and step. Under explicit conditional-null assumptions on realized effective scores, we bound both online formal-promotion FDR (and time-uniform SupFDR) and the expected true-null shadow weight ratio at any pre-specified time and asset. In historical replays on CSI 300 and CSI 500 constituents, promotions occur in both pools under CalAbs, whereas all four BalancedIUT joint-gating paths record zero promotions. On CSI 500 under CalAbs, CART and LLM proposers promote 18 and 20 nodes over the full trajectory including warmup, achieving formal non-root participation in 393 and 357 of 432 evaluation epochs. The LLM proposer attains a five-day RankIC higher by 0.00092 and a full-sample Net Sharpe ratio lower by 0.0120. Across both pools and three historical windows, all six paired 95% confidence intervals for proposer Net Sharpe differences span zero, as do intervals comparing downstream deep-tail free-boundary exits against the matched no-risk baseline.",
+        "published": "2026-12-16T08:38:49Z",
+        "updated": "2026-12-16T08:38:49Z",
+        "authors": [
+          "Weiran Zhao",
+          "Ting Gao"
+        ],
+        "categories": [
+          "stat.AP",
+          "q-fin.CP",
+          "q-fin.ST",
+          "stat.ML"
+        ],
+        "primary": "stat.AP",
+        "comment": "41 pages, 5 figures, 25 tables (10 main, 15 appendix)",
+        "url": "https://arxiv.org/abs/2612.26143",
+        "score": 14.69,
+        "group": "Econ"
+      },
+      {
+        "id": "2612.26053",
+        "title": "Equilibrium Prices in Heterogeneous Financial Markets: A Free Energy Approach",
+        "summary": "We model a financial market as a population of agents heterogeneous in holdings, valuations, and types, coupled through a single market-clearing price. One free energy sets the trading utility against the entropy of the population and adds three pulls on valuations, chartist, fundamental and herd. Every market in the paper follows from it by freezing components of the population. Freezing the valuation law and the type law reduces it to the free energy of trading. Under the clearing price the dynamics descends this free energy without the cost of the holdings, and it can rest only at a unique statistical equilibrium, the Boltzmann law, in which the holdings spread around the optimal ones. With CARA--Gaussian utility the equilibrium price is the responsiveness-weighted average valuation, discounted by the supply. Freezing the valuation law alone lets the type law move as well, and the dynamics can then rest only at logit fixed points over types. We prove that these equilibria exist for every herd weight. The herd and chartist pulls can make the equilibrium multiple, and we show that in two camps, once they outweigh the responsiveness and the entropy, the market can have two stable equilibria, a bull and a bear.",
+        "published": "2026-12-16T07:25:58Z",
+        "updated": "2026-12-16T07:25:58Z",
+        "authors": [
+          "Carlos García-Azpeitia"
+        ],
+        "categories": [
+          "math.DS",
+          "math.AP",
+          "math.PR",
+          "q-fin.MF"
+        ],
+        "primary": "math.DS",
+        "comment": "",
+        "url": "https://arxiv.org/abs/2612.26053",
+        "score": 17.58,
+        "group": "Econ"
+      },
+      {
+        "id": "2612.25119",
+        "title": "Pareto Optimality for Distortion Risk Measures Beyond Risk Aversion",
+        "summary": "This paper studies Pareto-optimal risk sharing under distortion risk measures beyond universal risk aversion. In a general constrained framework, we identify conditions under which every Pareto-optimal allocation can be supported by weighted-sum optimization, covering both risk-averse and risk-seeking agents. For two agents, we develop an alternative formulation based on constrained optimization. Under homogeneous preferences, we show that convexity of the resulting frontier ensures that imposing equality of individual risk assessments does not increase the infimum of their sum. We identify settings in which convexity arises beyond conventional assumptions on risk preferences, with explicit characterizations for risk sharing with Value-at-Risk and for Bernoulli aggregate risks. We also provide an analytical counterexample showing that convexity may fail even when both agents use the same smooth and strictly increasing distortion function. Our results highlight the interplay between risk preferences, feasibility constraints and the distribution of the aggregate loss in shaping the Pareto frontier.",
+        "published": "2026-12-15T18:52:52Z",
+        "updated": "2026-12-15T18:52:52Z",
+        "authors": [
+          "Mario Ghossoub",
+          "Qinghua Ren",
+          "Ruodu Wang"
+        ],
+        "categories": [
+          "q-fin.RM",
+          "econ.TH"
+        ],
+        "primary": "q-fin.RM",
+        "comment": "",
+        "url": "https://arxiv.org/abs/2612.25119",
+        "score": 13.54,
+        "group": "Econ"
+      },
+      {
+        "id": "2612.23417",
+        "title": "LEXICON: Making Factors Talk with Language-Grounded Anchors in Stock Return Prediction",
+        "summary": "Modern neural architectures improve cross-sectional stock-return prediction, but their latent representations lack stable financial identities across stocks and dates. We propose LEXICON, an interpretable factor model in which prediction and explanation share one computation path. LEXICON comprises: (i) a frozen anchor dictionary of atomic financial concepts, expressed as natural-language propositions tied to market states observable at prediction time and embedded by a frozen language model; (ii) a temporal-cross-sectional encoder grounded using those observed states; and (iii) balanced Optimal Transport that composes anchors into factors. Each learned factor composition defines the factor's financial meaning and provides the weights used to compute stock-specific loadings. The systematic score thus decomposes exactly into factor- and anchor-level contributions, with a bounded idiosyncratic alpha reported separately. On CSI 300 and S&P 500, LEXICON attains the highest mean RankIC (0.0773 and 0.0128, respectively) among 11 baselines, as well as the highest gross annualized return and Sharpe ratio in both markets. Semantic audits show that anchor alignments agree with observed market states, and ablations and inference-time audits support the predictive roles of state grounding, balanced composition, and anchor identity.",
+        "published": "2026-12-14T22:54:28Z",
+        "updated": "2026-12-14T22:54:28Z",
+        "authors": [
+          "Namhyoung Kim",
+          "Jiwon Park",
+          "Yosep Na",
+          "Jae Wook Song"
+        ],
+        "categories": [
+          "cs.LG",
+          "q-fin.CP",
+          "q-fin.PM",
+          "q-fin.ST"
+        ],
+        "primary": "cs.LG",
+        "comment": "Extended version of the paper accepted at KDD 2027",
+        "url": "https://arxiv.org/abs/2612.23417",
+        "score": 11.87,
+        "group": "Econ"
+      },
+      {
+        "id": "2612.21695",
+        "title": "Probabilistic mid-price forecasting with relative order book representations",
+        "summary": "Probabilistic mid-price forecasting guides liquidity provision, yet differing price scales, depth, and static-quote rates complicate calibration across stocks. Existing workflows either leak unit mismatch or collapse spreads under adaptive scaling, while models entangle coordinates with bilateral history. To separate both effects, the Relative-state Limit Order Book predictor (RelaLOB) pairs relative coordinates with window attention and a bid-ask branch. Controlled ablations and score decompositions across six Shanghai panels show RelaLOB beats z-scores and individual benchmarks mostly by calibrating movement activity. Depth shares remain informative on static quotes, whereas branch gains favor training stocks and quieter sessions over 33 days. Contrasting NASDAQ regimes bound these mechanisms: static one-tick books favor linear logit, while wider spreads and slower clocks leave RelaLOB calibrating only activity. Forecasters should therefore match complexity to quote dynamics, separate movement from direction, and apply relative inputs to risk monitoring.",
+        "published": "2026-12-14T07:55:08Z",
+        "updated": "2026-12-14T07:55:08Z",
+        "authors": [
+          "Peiguang Zhang",
+          "Heping Fang",
+          "Peng Yang"
+        ],
+        "categories": [
+          "q-fin.TR"
+        ],
+        "primary": "q-fin.TR",
+        "comment": "89 pages, 11 figures, including the Online Supplement",
+        "url": "https://arxiv.org/abs/2612.21695",
+        "score": 9.12,
+        "group": "Econ"
+      },
+      {
+        "id": "2612.21344",
+        "title": "Implied Volatility Surface Forecasting Under Earnings-Driven Distribution Shift: Transfer from Ordinary Trading Days",
+        "summary": "Forecasting models work when test days look like training days. For the implied-volatility surface this usually holds, since the surface changes little from one day to the next. The exception arrives on a schedule. An earnings announcement is known in advance, yet the surface response to it is a discontinuous change in the joint distribution over strikes and maturities. We measure that shift, forecast the shifted surface, and judge the forecast where options trade, against the quoted bid and ask. On 1,395 earnings transitions across 63 names drawn from a 319-underlying option corpus, models that are strong on ordinary days degrade $6.0$ to $7.9\\times$ against matched non-event days of the same symbol and month. The model with the lowest ordinary-day error is the worst hit. Event-LoRA, a rank-8 adapter on a surface-sequence Transformer that is pretrained on pre-2022 market transitions and then frozen, comes in 22% under a linear regression fit on past earnings events, significant under two-way clustered tests and in each held-out year. It also beats a transfer-pretrained VAE+LSTM, the strongest deep comparator, with a margin that grows from 7% to 37% as event labels are cut tenfold. Tolerance to scarce labels comes from transfer, while the adapter matches full fine-tuning of the same backbone with $42\\times$ fewer trainable weights. Repricing 155,206 held-out contracts at the realized spot, Event-LoRA prices closer to the market than the benchmark in units of the quoted spread, and no model places more prices inside the spread. Under a controlled counterfactual with fills at the quoted bid and ask, it lowers the break-even directional hit rate of a stated policy by 0.42 percentage points.",
+        "published": "2026-12-14T02:13:39Z",
+        "updated": "2026-12-14T02:13:39Z",
+        "authors": [
+          "Hyunoh Yeo",
+          "Jaehoon Lee",
+          "Seunghan Lee",
+          "Jun Seo",
+          "Junhyeok Kang",
+          "Sungdong Yoo",
+          "Minjae Kim",
+          "Tae Yoon Lim",
+          "Sangjun Han",
+          "Dongwan Kang",
+          "Hwanil Choi",
+          "Soonyoung Lee",
+          "Wonbin Ahn"
+        ],
+        "categories": [
+          "cs.AI",
+          "q-fin.CP",
+          "q-fin.PR"
+        ],
+        "primary": "cs.AI",
+        "comment": "Accepted at the ICAIF 2026 Workshop on AI-Driven Market Microstructure",
+        "url": "https://arxiv.org/abs/2612.21344",
+        "score": 9.0,
+        "group": "Econ"
+      }
+    ]
+  },
+  "selected": [
+    {
+      "id": "2612.29417",
+      "title": "Continuous non-invertible symmetries in the Potts model",
+      "summary": "We show that the 1+1$D$ $Q$-state Potts model for ${Q\\ge 4}$ hosts continuous families of non-invertible symmetries. These symmetries commute with the Hamiltonian away from criticality and even in the presence of disorder. The symmetries are constructed from quantum permutation groups: the quantum generalization of classical permutation groups governing the corresponding invertible $S_Q$ symmetries. They resolve degeneracies of excited states that cannot be explained by the invertible symmetries alone, and can be used to show that the model exhibits Hilbert space fragmentation for ${Q\\ge 5}$.",
+      "published": "2026-12-17T18:57:02Z",
+      "updated": "2026-12-17T18:57:02Z",
+      "authors": [
+        "Arkya Chatterjee",
+        "Nathanan Tantivasadakarn"
+      ],
+      "categories": [
+        "cond-mat.str-el",
+        "cond-mat.stat-mech",
+        "hep-th",
+        "math.QA",
+        "quant-ph"
+      ],
+      "primary": "cond-mat.str-el",
+      "comment": "5+13 pages",
+      "url": "https://arxiv.org/abs/2612.29417",
+      "score": 19.04,
+      "group": "Physics"
+    },
+    {
+      "id": "2612.29379",
+      "title": "Extremality Horizons and the Boundaries of Complex Moduli Space",
+      "summary": "We derive extremal gravitational instanton solutions for theories of coupled axions, moduli, and gravity through the gradient flow of a scalar function. This scalar function, evaluated on the asymptotic field values, is equal to the classical action evaluated on the instanton solution (up to a boundary term in the instanton core). Using this result, we show that for axion theories obtained by compactifying a gauge theory on a circle, there are classical extremal instanton solutions whose action matches that expected from wrapping the worldline of an extremal charged black hole on the circle. Such extremal instanton solutions have zero action along a null surface in complexified field space, which we call the extremality horizon. An infinite tower of extremal black holes also becomes massless at the extremality horizon, signaling a breakdown of local quantum field theory. In examples, we find that the extremality horizon and the null surface associated with decompactification bound the region of complexified field space in which local quantum field theory is valid. This motivates a natural conjecture, generalizing the Distance Conjecture, that local quantum field theory must break down at or before points in complexified field space which are connected to infinite-distance boundaries of the real field space by null geodesics.",
+      "published": "2026-12-17T18:48:31Z",
+      "updated": "2026-12-17T18:48:31Z",
+      "authors": [
+        "Muldrow Etheredge",
+        "Ben Heidenreich",
+        "Matthew Reece",
+        "Tom Rudelius"
+      ],
+      "categories": [
+        "hep-th"
+      ],
+      "primary": "hep-th",
+      "comment": "45 pages, 4 figures",
+      "url": "https://arxiv.org/abs/2612.29379",
+      "score": 19.03,
+      "group": "Physics"
+    },
+    {
+      "id": "2612.29370",
+      "title": "False vacuum decay near a tricritical point on quantum hardware",
+      "summary": "False-vacuum decay is a paradigmatic non-perturbative phenomenon whose real-time dynamics remain challenging to simulate classically. Quantum computers offer a promising alternative, but resolving these dynamics on noisy hardware requires careful validation. The O'Brien-Fendley spin chain provides a controlled setting to test semiclassical predictions and assess the capabilities of present-day quantum processors. The model supports a phase with three coexisting vacua, near to its tricritical point, whose degeneracy is lifted by a longitudinal symmetry-breaking magnetic field to produce metastable states. We show using tensor-network simulations that the decay rates exhibit the expected semiclassical scaling, consistent with predictions based on an independently calculated kink mass. We implement the corresponding Trotterised dynamics on an IBM quantum processor using 80 qubits. Benchmarking the hardware results against TDVP and noiseless Trotterised tensor-network simulations distinguishes Trotterisation errors from hardware noise and identifies the limitations imposed by circuit depth. Among the error-mitigation techniques tested, operator decoherence renormalisation substantially improves agreement with noiseless circuit simulations, enabling the hardware measurements to resolve how false-vacuum dynamics depends on the magnetic field strength.",
+      "published": "2026-12-17T18:45:24Z",
+      "updated": "2026-12-17T18:45:24Z",
+      "authors": [
+        "Joana Fraxanet",
+        "James Ingoldby",
+        "Michael Spannowsky",
+        "Simon Williams",
+        "Matthew Wingate"
+      ],
+      "categories": [
+        "quant-ph",
+        "hep-lat"
+      ],
+      "primary": "quant-ph",
+      "comment": "17 pages, 11 figures, 1 table",
+      "url": "https://arxiv.org/abs/2612.29370",
+      "score": 17.53,
+      "group": "Physics"
+    },
+    {
+      "id": "2612.29346",
+      "title": "Screening operators and Lie algebra symmetry of q-characters",
+      "summary": "We extend the action of the screening operators of a simply-laced quantum affine algebra U_q(g^) to the Grothendieck ring K_0(O) of the category O of modules over its Borel subalgebra and prove that they satisfy the Serre relations of the nilpotent Lie subalgebra of g. We use these operators to define an action of the Borel subalgebra of g on K_0(O) and to describe the Grothendieck ring of the category of finite-dimensional representations of U_q(g^) as invariants of this action. We also formulate a conjecture about this action in the non-simply laced case.",
+      "published": "2026-12-17T18:35:17Z",
+      "updated": "2026-12-17T18:35:17Z",
+      "authors": [
+        "Edward Frenkel",
+        "David Hernandez"
+      ],
+      "categories": [
+        "math.QA",
+        "hep-th",
+        "math-ph",
+        "math.RT",
+        "nlin.SI"
+      ],
+      "primary": "math.QA",
+      "comment": "19 pages",
+      "url": "https://arxiv.org/abs/2612.29346",
+      "score": 19.01,
+      "group": "Physics"
+    },
+    {
+      "id": "2612.29331",
+      "title": "Classification of quantum codes from symmetry and duality",
+      "summary": "Many families of quantum codes, such as the toric, colour and bivariate bicycle codes, are symmetric under translations. A foundational result shows that translation-invariant quantum codes in 2D Euclidean space are equivalent to copies of the toric code. This and later results rest on the commutativity of the translation group. In this work we classify equivariant quantum codes, the generalisation of translation-invariant codes beyond commutative symmetry groups, that satisfy Poincaré duality. An equivariant code is determined, up to coarse-graining, ancillas and a constant-depth Clifford circuit, by its group of topological charges, and that group is finite exactly when every charge is mobile. Where earlier work established finiteness using the commutativity of the translation group, we establish it from a more abstract property of the symmetry group related to Poincaré duality, extending the classification beyond Euclidean space. In particular, we show that equivariant CSS codes defined in D-dimensional hyperbolic space, where translations do not commute, are equivalent to copies of homological codes under a constant-depth local Clifford circuit. This extends the classification of Li-Williamson beyond Euclidean space and from qubits to prime-dimensional qudits. Our proof is constructive and yields an explicit bound on the depth of the circuit. We also extend the 2D case to codes with metachecks, generalising the classification of Haah beyond Euclidean space for stabiliser codes. Furthermore, we upper bound the parameter scaling of equivariant stabiliser codes on hyperbolic surfaces, showing they scale at best like homological codes. This is in contrast to constraining locality alone, which permits asymptotically good codes to be embedded into hyperbolic surfaces with constant spatial overhead. The bound is therefore a consequence of symmetry rather than of the geometry.",
+      "published": "2026-12-17T18:30:52Z",
+      "updated": "2026-12-17T18:30:52Z",
+      "authors": [
+        "Alexander Essery",
+        "Nikolas P. Breuckmann"
+      ],
+      "categories": [
+        "quant-ph",
+        "cond-mat.str-el",
+        "math-ph",
+        "math.AT"
+      ],
+      "primary": "quant-ph",
+      "comment": "114 pages, 14 figures",
+      "url": "https://arxiv.org/abs/2612.29331",
+      "score": 23.51,
+      "group": "Physics"
+    },
+    {
+      "id": "2612.29376",
+      "title": "Distinct sums and arithmetic means of powers",
+      "summary": "How large can a set $A\\subseteq\\{1^k,2^k,\\ldots,n^k\\}$ be if every $k$-term sum, with repetitions allowed, determines its summands up to permutation? For every fixed $k\\ge2$ we prove that any such $B_k$-set satisfies $|A|\\le n/(\\log n)^{1-o_k(1)}$. Even the bound $|A|=o(n)$ was previously known only for squares, by Alon and Erdős, and for cubes and fourth powers, by Croot, Mao, Pohoata, Sheffer, and Yip. In contrast, we conjecture that such a $o(n)$ result is no longer possible if we only require uniqueness for the sums $ky$ with $y\\in A$, or equivalently, if $x_1+\\cdots+x_k=ky$ has only diagonal solutions in $A$. We prove this for squares, answering a question of Gyarmati and Ruzsa. In fact, for every $\\varepsilon>0$ we can partition a subset of $\\mathbb{N}$ of natural density at least $1-\\varepsilon$ into finitely many classes of positive density so that squaring each class gives a set with no non-trivial three-term arithmetic progression. Finally, fix the number $\\ell\\ge2$ of summands and let the exponent grow. For every $\\varepsilon>0$, we find a single set $S\\subseteq\\mathbb{N}$ of natural density at least $1-\\varepsilon$ such that $\\{a^k:a\\in S\\}$ is a $B_\\ell$-set for every sufficiently large $k$. The proof combines the original idea of Gyarmati and Ruzsa, which also lies behind our three-term progression free construction above, together with a rather surprising application of the Pila-Wilkie o-minimal point counting theorem. Using a separate argument conditional on Vojta's truncated height inequality, we also argue that one can even take $S=\\mathbb{N}$.",
+      "published": "2026-12-17T18:47:33Z",
+      "updated": "2026-12-17T18:47:33Z",
+      "authors": [
+        "André Hisatsuga",
+        "Rafael Miyazaki",
+        "Cosmin Pohoata",
+        "Channing Yang"
+      ],
+      "categories": [
+        "math.NT",
+        "math.CO"
+      ],
+      "primary": "math.NT",
+      "comment": "34 pages",
+      "url": "https://arxiv.org/abs/2612.29376",
+      "score": 17.53,
+      "group": "Math"
+    },
+    {
+      "id": "2612.29355",
+      "title": "The pro-$p$ anabelian geometry of number fields with a complex prime",
+      "summary": "Let $p$ be a prime number and assume the weak $p$-adic Schanuel conjecture. Let $K_1$ and $K_2$ be number fields, and write $K_i^{(p)}$ for the maximal pro-$p$ Galois extension of $K_i$. We prove the following pro-$p$ version of the Neukirch--Uchida theorem. If $p=2$ or at least one of $K_1,K_2$ has a complex prime, then every topological isomorphism $G(K_1^{(p)}/K_1)\\xrightarrow{\\sim}G(K_2^{(p)}/K_2)$ is induced by a unique field isomorphism $τ:K_2^{(p)}\\xrightarrow{\\sim}K_1^{(p)}$ with $τ(K_2)=K_1$. More generally, the same assertion holds for $p$-closed Galois extensions $Ω_i/K_i$ if at least one of $Ω_1,Ω_2$ has a complex prime.",
+      "published": "2026-12-17T18:40:07Z",
+      "updated": "2026-12-17T18:40:07Z",
+      "authors": [
+        "Ryoji Shimizu"
+      ],
+      "categories": [
+        "math.NT"
+      ],
+      "primary": "math.NT",
+      "comment": "21 pages",
+      "url": "https://arxiv.org/abs/2612.29355",
+      "score": 16.02,
+      "group": "Math"
+    },
+    {
+      "id": "2612.29345",
+      "title": "New thoughts on stochastic maximal regularity: a harmonic analytic approach",
+      "summary": "Let $p\\in[2,\\infty)$ and let $-A$ generate a bounded $C_0$-semigroup on a $\\operatorname{UMD}$ Banach space $X$ satisfying the $\\operatorname{S}_p$-condition. We prove that $A$ has stochastic maximal $L^p$-regularity if and only if it satisfies the upper square function estimate \\[ \\|t\\mapsto A^{\\frac12}\\mathrm{e}^{-tA}x\\|_{γ(\\mathbb{R}_+;X)} \\lesssim \\|x\\|_X,\\qquad x\\in D(A). \\] This provides a stochastic analogue of Weis' characterisation of deterministic maximal $L^p$-regularity in terms of $R$-sectoriality. To prove this characterisation, we establish a $T(1)$-theorem for singular stochastic integral operators with operator-valued kernels. For the kernel $t\\mapsto A^{\\frac12}\\mathrm{e}^{-tA}$ arising in stochastic maximal regularity, the $T(1)$-condition is precisely the upper square function estimate above. Under the Acquistapace--Terreni conditions, the same theorem yields stochastic maximal $L^p$-regularity for non-autonomous problems whenever the frozen operators have this property uniformly. Our harmonic analytic approach also yields new and, in several cases, simpler proofs of known results on analyticity, temporal regularity, extrapolation and weighted estimates. Furthermore, for $p\\in(2,\\infty)$ we obtain a new characterisation of the $\\operatorname{S}_p$-condition, a geometric property of $X$ underlying stochastic maximal regularity.",
+      "published": "2026-12-17T18:35:04Z",
+      "updated": "2026-12-17T18:35:04Z",
+      "authors": [
+        "Emiel Lorist",
+        "Floris Roodenburg"
+      ],
+      "categories": [
+        "math.FA",
+        "math.AP",
+        "math.PR"
+      ],
+      "primary": "math.FA",
+      "comment": "51 pages",
+      "url": "https://arxiv.org/abs/2612.29345",
+      "score": 16.01,
+      "group": "Math"
+    },
+    {
+      "id": "2612.29324",
+      "title": "Complete classification of distance-hereditary graphs and graph states: Local complementation orbits and entanglement classes",
+      "summary": "The classification of graphs is an important problem in both graph theory and quantum information. Graphs support a notion of local equivalence through local complementation, with the corresponding graph states in quantum information supporting a similar notion of equivalence under stochastic local operations and classical communication (SLOCC). For distance-hereditary (DH) graphs, whose graph states include GHZ, linear cluster, and repeater states, the two notions are known to coincide. We present a complete classification of the equivalence classes known as local complementation orbits for all labeled DH graphs. This directly yields an entanglement classification for the corresponding graph states that extends to all stabilizer states of entanglement width at most one. We show that these classes are fully determined by bipartite entanglement. In graph-theoretical terms, a DH graph is related by local complementations to every graph with the same cut-rank function, proving for DH graphs a conjecture of Bouchet that is false in general. Our classification builds on the split decomposition of graphs. We find a local complementation invariant bit for every junction of the strong split tree of the graph, i.e. every inner node with no graph vertex attached. The strong split tree and these bits completely specify each orbit, and a strong split tree with $β$ junctions carries exactly $2^β$ orbits. The tree and the bits are both determined by bipartite entanglement, with each bit given by the parity of the entanglement across a single bipartition read off from the tree. The classification is constructive and gives efficient algorithms to decide local equivalence in linear time, reach a normal form, and compute orbit sizes.",
+      "published": "2026-12-17T18:24:59Z",
+      "updated": "2026-12-17T18:24:59Z",
+      "authors": [
+        "Lukas Haller",
+        "Roderich Moessner",
+        "Pieter W. Claeys"
+      ],
+      "categories": [
+        "quant-ph",
+        "cond-mat.stat-mech",
+        "cs.DM",
+        "math.CO"
+      ],
+      "primary": "quant-ph",
+      "comment": "33 pages, 5 figures",
+      "url": "https://arxiv.org/abs/2612.29324",
+      "score": 17.5,
+      "group": "Math"
+    },
+    {
+      "id": "2612.29309",
+      "title": "Finite-horizon win probabilities in Litt's game",
+      "summary": "Two players count overlapping occurrences of their respective words in the same random string. The words have equal length and the letters are independent and uniform on a finite alphabet. We prove that the word with smaller autocorrelation is strictly more likely to win at every string length from an explicit $n_0$ onwards, and that the two are equally likely to win before it. At length $n_0$ the winning counts differ by exactly one string. For unequal autocorrelations each player's chance of a strict win stays below one half. This proves Conjecture 2 of Basdevant, Hénard, Maurel-Segala and Singh for fair coins and extends it to every finite uniform alphabet. The proof factors the generating function of the lead and shows that no factor has a negative coefficient. It also applies to letters of unequal probability. There we prove the bound one half whenever no letter has probability greater than one third, and the ordering under a condition on the overlaps. As long as the lead has not changed hands, the player who wins less often wins by more, in the sense of the convex order. If the weighted self-overlaps differ, we determine the behavior for long strings under every letter law. For a biased coin the advantage can reverse in a single toss. The main theorem and most of the other results have been formalized in Lean.",
+      "published": "2026-12-17T18:16:52Z",
+      "updated": "2026-12-17T18:16:52Z",
+      "authors": [
+        "Vaios Laschos"
+      ],
+      "categories": [
+        "math.CO",
+        "math.PR"
+      ],
+      "primary": "math.CO",
+      "comment": "",
+      "url": "https://arxiv.org/abs/2612.29309",
+      "score": 17.49,
+      "group": "Math"
+    },
+    {
+      "id": "2612.29093",
+      "title": "AFPA: Alternating FBSDE--PINN Algorithm for Structural Carbon Allowance Pricing",
+      "summary": "Structural models of emission trading systems determine the price of a carbon allowance based on market fundamentals, such as electricity demand, fuel prices, and cumulative emissions. Because the emission rate depends on the allowance price via the merit order of power generation, the allowance price is the solution to a fully coupled forward--backward stochastic differential equation (FBSDE). Equivalently, it solves a nonlinear, degenerate parabolic partial differential equation (PDE) in several state variables with a discontinuous terminal condition. Grid-based solvers suffer from the curse of dimensionality, and standard physics-informed neural networks (PINNs) tend to overshoot and undershoot near the terminal discontinuity. We propose an Alternating FBSDE--PINN Algorithm (AFPA) that uses two representations of the same pricing problem. The PINN enforces the local differential form of the PDE, and a deep FBSDE solver simulated by Monte Carlo provides pathwise estimates based on the probabilistic representation. These two neural networks are alternately trained and coupled through mutual consistency terms. In particular, the Monte Carlo estimates enter the PINN loss as a probabilistic consistency regularization, and we show that Monte Carlo noise in these estimates does not bias the minimizer of the expected regularization term. Collocation points concentrated near the discontinuity and an exact boundary condition at the emission cap complete the method. Numerical experiments on fully coupled benchmark FBSDEs with known solutions show that the Monte Carlo supervision reduces the PINN error at the initial state and along the trajectories by a factor of up to five, and that each coupling direction improves the receiving network when the emitting network is the more accurate one.",
+      "published": "2026-12-17T16:38:54Z",
+      "updated": "2026-12-17T16:38:54Z",
+      "authors": [
+        "Erwan Chartier",
+        "Matthias Ehrhardt"
+      ],
+      "categories": [
+        "q-fin.CP",
+        "q-fin.MF"
+      ],
+      "primary": "q-fin.CP",
+      "comment": "19 pages, 4 tables",
+      "url": "https://arxiv.org/abs/2612.29093",
+      "score": 14.35,
+      "group": "Econ"
+    },
+    {
+      "id": "2612.28446",
+      "title": "Conic Reformulations and Lagrangian Decomposition for the Multiproduct Newsvendor Problem with a Fixed-Cost Budget Constraint",
+      "summary": "A multiproduct newsvendor problem is considered in which a retailer simultaneously selects the product types to carry and their order quantities, subject to a shared inventory-capacity constraint and a separate budget for the fixed costs of introducing product types. The product-type constraint leads to a mixed-integer program. We show that the problem is NP-hard for any demand distribution, and that its cardinality-constrained special case is NP-hard for bounded or discrete demand distributions. We derive a convex conic formulation for triangular demand, which otherwise has a nonconvex cubic objective, and mixed-integer second-order cone formulations, strengthened by the perspective reformulation, for uniform, triangular, and distribution-free demands. The distribution-free model is extended with a mean-normalized variance penalty that, for independent demands, upper-bounds the variance of total profit under every demand distribution with given means and variances. We further propose a Lagrangian cut method that decomposes the problem by product for any fixed product selection. The Lagrangian cut method outperforms state-of-the-art solvers applied to the conic formulations, while the perspective reformulation is effective for uniform demand. On real, publicly available retail data, the variance-penalized distribution-free model outperforms the uniform and triangular demand models and, with fixed training windows, marginally outperforms an empirical data-driven benchmark extended with the fixed-cost budget.",
+      "published": "2026-12-17T11:48:19Z",
+      "updated": "2026-12-17T11:48:19Z",
+      "authors": [
+        "Tatyana Chernonog",
+        "Noam Goldberg"
+      ],
+      "categories": [
+        "math.OC",
+        "q-fin.PM"
+      ],
+      "primary": "math.OC",
+      "comment": "",
+      "url": "https://arxiv.org/abs/2612.28446",
+      "score": 10.95,
+      "group": "Econ"
+    },
+    {
+      "id": "2612.28139",
+      "title": "Calibrating Local Rough Volatility Models: A Lifted Optimal-Transport Formulation Solved by Neural Operators",
+      "summary": "We develop a method for repeatedly calibrating local stochastic volatility models to European option prices using rough Heston as a reference model. A finite-factor Markovian approximation of the rough variance dynamics leads to a semimartingale optimal transport problem with option prices as equality constraints and deviations from the reference characteristics as a cost. We derive the dual Hamilton-Jacobi-Bellman equation and an explicit feedback formula for the optimal spot variance. A physics-informed DeepONet learns the family of dual solutions offline. Differentiating the learned operator with respect to the dual variables gives a pricing map that can be reused as quotes change. We test the method on model-generated quotes for local Heston and three- and five-factor local lifted Heston models. Independent simulations of the recovered models indicate good agreement with target option prices across a range of parameter regimes.",
+      "published": "2026-12-17T08:06:55Z",
+      "updated": "2026-12-17T08:06:55Z",
+      "authors": [
+        "Liexin Cheng",
+        "Xue Cheng",
+        "Shuaiqiang Liu"
+      ],
+      "categories": [
+        "q-fin.CP",
+        "q-fin.PR"
+      ],
+      "primary": "q-fin.CP",
+      "comment": "",
+      "url": "https://arxiv.org/abs/2612.28139",
+      "score": 10.64,
+      "group": "Econ"
+    },
+    {
+      "id": "2612.27852",
+      "title": "Beyond Numerical Accuracy: Assessing the Temporal Resolution of LLM Recall in Government Bond Yields",
+      "summary": "Large language models (LLMs) used for forecasting and backtesting on historical financial data may already contain the outcomes, creating look-ahead bias. Recall probes assess this risk by querying a model for past values and scoring numerical error. For slowly moving series, however, a small error does not show that the answers track short-term movements, because interpolation between weekly values is already accurate. We propose the Resolution-Calibrated Recall Test (RCRT). From a single set of daily answers, RCRT removes the variation explained by specified annual, monthly, or weekly reconstructions from both the answers and the reference series, then estimates the regression slope of the answer residuals on the reference residuals with a block-bootstrap interval. We apply RCRT to ten-year government bond yields from four countries across eight models. Claude Opus 4.5 achieves the same median absolute error on U.S. and Japanese yields (1.0 bp), yet its residual slope beyond weekly reconstructions is 0.65 [0.46, 0.80] for the United States versus -0.03 [-0.11, 0.05] for Japan. For each of the three closed models, this slope is largest for U.S. yields, even relative to German and French yields with comparable variation beyond weekly reconstructions. The five open-weight models reach only coarser tiers or show no detection, and the U.S.-Japan contrast replicates on disjoint dates for the two closed models tested. Numerical accuracy alone can therefore conceal how finely a model's answers track a series; backtests relying on daily movements should test recall at that scale separately for each series and model.",
+      "published": "2026-12-17T03:49:25Z",
+      "updated": "2026-12-17T03:49:25Z",
+      "authors": [
+        "Yuki Oda",
+        "Kiyoshi Izumi"
+      ],
+      "categories": [
+        "cs.CL",
+        "q-fin.GN"
+      ],
+      "primary": "cs.CL",
+      "comment": "52 pages, 6 figures, 40 tables. Includes supplementary information",
+      "url": "https://arxiv.org/abs/2612.27852",
+      "score": 13.28,
+      "group": "Econ"
+    },
+    {
+      "id": "2612.26143",
+      "title": "Sequential Admission and Predictive Participation of Symbolic Rules in Self-Evolving Agents under Delayed Feedback",
+      "summary": "When a self-evolving forecasting agent proposes a new symbolic rule, the holding-period return labels required to validate it have not yet settled. When should the rule be formally admitted, and how much may it participate during probation? We propose Martingale-CEGAR, decoupling reversible probationary weight from formal structural commitment. Candidates accumulate evidence across interleaved substreams matching the minimum causal settlement lag, latch daily, and commit at five-day decision boundaries. Absolute admission (CalAbs) tests cross-sectional ranking skill; same-stream joint admission (CalIUT) further requires paired rank gain over the parent on the same substream and step. Under explicit conditional-null assumptions on realized effective scores, we bound both online formal-promotion FDR (and time-uniform SupFDR) and the expected true-null shadow weight ratio at any pre-specified time and asset. In historical replays on CSI 300 and CSI 500 constituents, promotions occur in both pools under CalAbs, whereas all four BalancedIUT joint-gating paths record zero promotions. On CSI 500 under CalAbs, CART and LLM proposers promote 18 and 20 nodes over the full trajectory including warmup, achieving formal non-root participation in 393 and 357 of 432 evaluation epochs. The LLM proposer attains a five-day RankIC higher by 0.00092 and a full-sample Net Sharpe ratio lower by 0.0120. Across both pools and three historical windows, all six paired 95% confidence intervals for proposer Net Sharpe differences span zero, as do intervals comparing downstream deep-tail free-boundary exits against the matched no-risk baseline.",
+      "published": "2026-12-16T08:38:49Z",
+      "updated": "2026-12-16T08:38:49Z",
+      "authors": [
+        "Weiran Zhao",
+        "Ting Gao"
+      ],
+      "categories": [
+        "stat.AP",
+        "q-fin.CP",
+        "q-fin.ST",
+        "stat.ML"
+      ],
+      "primary": "stat.AP",
+      "comment": "41 pages, 5 figures, 25 tables (10 main, 15 appendix)",
+      "url": "https://arxiv.org/abs/2612.26143",
+      "score": 14.69,
+      "group": "Econ"
+    },
+    {
+      "id": "2612.26053",
+      "title": "Equilibrium Prices in Heterogeneous Financial Markets: A Free Energy Approach",
+      "summary": "We model a financial market as a population of agents heterogeneous in holdings, valuations, and types, coupled through a single market-clearing price. One free energy sets the trading utility against the entropy of the population and adds three pulls on valuations, chartist, fundamental and herd. Every market in the paper follows from it by freezing components of the population. Freezing the valuation law and the type law reduces it to the free energy of trading. Under the clearing price the dynamics descends this free energy without the cost of the holdings, and it can rest only at a unique statistical equilibrium, the Boltzmann law, in which the holdings spread around the optimal ones. With CARA--Gaussian utility the equilibrium price is the responsiveness-weighted average valuation, discounted by the supply. Freezing the valuation law alone lets the type law move as well, and the dynamics can then rest only at logit fixed points over types. We prove that these equilibria exist for every herd weight. The herd and chartist pulls can make the equilibrium multiple, and we show that in two camps, once they outweigh the responsiveness and the entropy, the market can have two stable equilibria, a bull and a bear.",
+      "published": "2026-12-16T07:25:58Z",
+      "updated": "2026-12-16T07:25:58Z",
+      "authors": [
+        "Carlos García-Azpeitia"
+      ],
+      "categories": [
+        "math.DS",
+        "math.AP",
+        "math.PR",
+        "q-fin.MF"
+      ],
+      "primary": "math.DS",
+      "comment": "",
+      "url": "https://arxiv.org/abs/2612.26053",
+      "score": 17.58,
+      "group": "Econ"
+    },
+    {
+      "id": "2612.25119",
+      "title": "Pareto Optimality for Distortion Risk Measures Beyond Risk Aversion",
+      "summary": "This paper studies Pareto-optimal risk sharing under distortion risk measures beyond universal risk aversion. In a general constrained framework, we identify conditions under which every Pareto-optimal allocation can be supported by weighted-sum optimization, covering both risk-averse and risk-seeking agents. For two agents, we develop an alternative formulation based on constrained optimization. Under homogeneous preferences, we show that convexity of the resulting frontier ensures that imposing equality of individual risk assessments does not increase the infimum of their sum. We identify settings in which convexity arises beyond conventional assumptions on risk preferences, with explicit characterizations for risk sharing with Value-at-Risk and for Bernoulli aggregate risks. We also provide an analytical counterexample showing that convexity may fail even when both agents use the same smooth and strictly increasing distortion function. Our results highlight the interplay between risk preferences, feasibility constraints and the distribution of the aggregate loss in shaping the Pareto frontier.",
+      "published": "2026-12-15T18:52:52Z",
+      "updated": "2026-12-15T18:52:52Z",
+      "authors": [
+        "Mario Ghossoub",
+        "Qinghua Ren",
+        "Ruodu Wang"
+      ],
+      "categories": [
+        "q-fin.RM",
+        "econ.TH"
+      ],
+      "primary": "q-fin.RM",
+      "comment": "",
+      "url": "https://arxiv.org/abs/2612.25119",
+      "score": 13.54,
+      "group": "Econ"
+    },
+    {
+      "id": "2612.23417",
+      "title": "LEXICON: Making Factors Talk with Language-Grounded Anchors in Stock Return Prediction",
+      "summary": "Modern neural architectures improve cross-sectional stock-return prediction, but their latent representations lack stable financial identities across stocks and dates. We propose LEXICON, an interpretable factor model in which prediction and explanation share one computation path. LEXICON comprises: (i) a frozen anchor dictionary of atomic financial concepts, expressed as natural-language propositions tied to market states observable at prediction time and embedded by a frozen language model; (ii) a temporal-cross-sectional encoder grounded using those observed states; and (iii) balanced Optimal Transport that composes anchors into factors. Each learned factor composition defines the factor's financial meaning and provides the weights used to compute stock-specific loadings. The systematic score thus decomposes exactly into factor- and anchor-level contributions, with a bounded idiosyncratic alpha reported separately. On CSI 300 and S&P 500, LEXICON attains the highest mean RankIC (0.0773 and 0.0128, respectively) among 11 baselines, as well as the highest gross annualized return and Sharpe ratio in both markets. Semantic audits show that anchor alignments agree with observed market states, and ablations and inference-time audits support the predictive roles of state grounding, balanced composition, and anchor identity.",
+      "published": "2026-12-14T22:54:28Z",
+      "updated": "2026-12-14T22:54:28Z",
+      "authors": [
+        "Namhyoung Kim",
+        "Jiwon Park",
+        "Yosep Na",
+        "Jae Wook Song"
+      ],
+      "categories": [
+        "cs.LG",
+        "q-fin.CP",
+        "q-fin.PM",
+        "q-fin.ST"
+      ],
+      "primary": "cs.LG",
+      "comment": "Extended version of the paper accepted at KDD 2027",
+      "url": "https://arxiv.org/abs/2612.23417",
+      "score": 11.87,
+      "group": "Econ"
+    },
+    {
+      "id": "2612.21695",
+      "title": "Probabilistic mid-price forecasting with relative order book representations",
+      "summary": "Probabilistic mid-price forecasting guides liquidity provision, yet differing price scales, depth, and static-quote rates complicate calibration across stocks. Existing workflows either leak unit mismatch or collapse spreads under adaptive scaling, while models entangle coordinates with bilateral history. To separate both effects, the Relative-state Limit Order Book predictor (RelaLOB) pairs relative coordinates with window attention and a bid-ask branch. Controlled ablations and score decompositions across six Shanghai panels show RelaLOB beats z-scores and individual benchmarks mostly by calibrating movement activity. Depth shares remain informative on static quotes, whereas branch gains favor training stocks and quieter sessions over 33 days. Contrasting NASDAQ regimes bound these mechanisms: static one-tick books favor linear logit, while wider spreads and slower clocks leave RelaLOB calibrating only activity. Forecasters should therefore match complexity to quote dynamics, separate movement from direction, and apply relative inputs to risk monitoring.",
+      "published": "2026-12-14T07:55:08Z",
+      "updated": "2026-12-14T07:55:08Z",
+      "authors": [
+        "Peiguang Zhang",
+        "Heping Fang",
+        "Peng Yang"
+      ],
+      "categories": [
+        "q-fin.TR"
+      ],
+      "primary": "q-fin.TR",
+      "comment": "89 pages, 11 figures, including the Online Supplement",
+      "url": "https://arxiv.org/abs/2612.21695",
+      "score": 9.12,
+      "group": "Econ"
+    },
+    {
+      "id": "2612.21344",
+      "title": "Implied Volatility Surface Forecasting Under Earnings-Driven Distribution Shift: Transfer from Ordinary Trading Days",
+      "summary": "Forecasting models work when test days look like training days. For the implied-volatility surface this usually holds, since the surface changes little from one day to the next. The exception arrives on a schedule. An earnings announcement is known in advance, yet the surface response to it is a discontinuous change in the joint distribution over strikes and maturities. We measure that shift, forecast the shifted surface, and judge the forecast where options trade, against the quoted bid and ask. On 1,395 earnings transitions across 63 names drawn from a 319-underlying option corpus, models that are strong on ordinary days degrade $6.0$ to $7.9\\times$ against matched non-event days of the same symbol and month. The model with the lowest ordinary-day error is the worst hit. Event-LoRA, a rank-8 adapter on a surface-sequence Transformer that is pretrained on pre-2022 market transitions and then frozen, comes in 22% under a linear regression fit on past earnings events, significant under two-way clustered tests and in each held-out year. It also beats a transfer-pretrained VAE+LSTM, the strongest deep comparator, with a margin that grows from 7% to 37% as event labels are cut tenfold. Tolerance to scarce labels comes from transfer, while the adapter matches full fine-tuning of the same backbone with $42\\times$ fewer trainable weights. Repricing 155,206 held-out contracts at the realized spot, Event-LoRA prices closer to the market than the benchmark in units of the quoted spread, and no model places more prices inside the spread. Under a controlled counterfactual with fills at the quoted bid and ask, it lowers the break-even directional hit rate of a stated policy by 0.42 percentage points.",
+      "published": "2026-12-14T02:13:39Z",
+      "updated": "2026-12-14T02:13:39Z",
+      "authors": [
+        "Hyunoh Yeo",
+        "Jaehoon Lee",
+        "Seunghan Lee",
+        "Jun Seo",
+        "Junhyeok Kang",
+        "Sungdong Yoo",
+        "Minjae Kim",
+        "Tae Yoon Lim",
+        "Sangjun Han",
+        "Dongwan Kang",
+        "Hwanil Choi",
+        "Soonyoung Lee",
+        "Wonbin Ahn"
+      ],
+      "categories": [
+        "cs.AI",
+        "q-fin.CP",
+        "q-fin.PR"
+      ],
+      "primary": "cs.AI",
+      "comment": "Accepted at the ICAIF 2026 Workshop on AI-Driven Market Microstructure",
+      "url": "https://arxiv.org/abs/2612.21344",
+      "score": 9.0,
+      "group": "Econ"
+    }
+  ]
+}
