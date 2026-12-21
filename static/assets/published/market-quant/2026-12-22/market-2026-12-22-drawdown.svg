@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 230" width="720" height="230" role="img">
+<defs>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+<path d="M40 0H0V40" fill="none" stroke="#1c2836" stroke-width=".7" opacity=".5"/>
+</pattern>
+<linearGradient id="area" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#4da3ff" stop-opacity=".22"/>
+<stop offset="1" stop-color="#4da3ff" stop-opacity="0"/>
+</linearGradient>
+</defs>
+<rect width="720" height="230" fill="#080d15"/>
+<rect width="720" height="230" fill="url(#grid)"/>
+<text x="62" y="28" font-family="Georgia, serif" font-size="17" fill="#e7eef8">近 60 日回撤</text>
+<text x="700" y="28" text-anchor="end" font-family="Consolas, monospace" font-size="8" letter-spacing="2" fill="#7f8d9f">DRAWDOWN</text>
+<line x1="62" y1="184.0" x2="700" y2="184.0" stroke="#1c2836" stroke-width=".7" opacity=".8"/>
+<text x="54" y="187.0" text-anchor="end" font-family="Consolas, monospace" font-size="8" fill="#4e5b6c">-0%</text>
+<line x1="62" y1="138.7" x2="700" y2="138.7" stroke="#1c2836" stroke-width=".7" opacity=".8"/>
+<text x="54" y="141.7" text-anchor="end" font-family="Consolas, monospace" font-size="8" fill="#4e5b6c">-5%</text>
+<line x1="62" y1="93.3" x2="700" y2="93.3" stroke="#1c2836" stroke-width=".7" opacity=".8"/>
+<text x="54" y="96.3" text-anchor="end" font-family="Consolas, monospace" font-size="8" fill="#4e5b6c">-11%</text>
+<line x1="62" y1="48.0" x2="700" y2="48.0" stroke="#1c2836" stroke-width=".7" opacity=".8"/>
+<text x="54" y="51.0" text-anchor="end" font-family="Consolas, monospace" font-size="8" fill="#4e5b6c">-16%</text>
+<path d="M62.0 184.0 L72.8 184.0 L83.6 178.9 L94.4 164.2 L105.3 145.7 L116.1 146.5 L126.9 148.9 L137.7 140.0 L148.5 141.3 L159.3 135.8 L170.1 133.5 L180.9 122.6 L191.8 112.9 L202.6 113.7 L213.4 114.5 L224.2 110.3 L235.0 102.7 L245.8 88.5 L256.6 101.5 L267.5 101.1 L278.3 91.0 L289.1 97.4 L299.9 89.5 L310.7 79.0 L321.5 84.9 L332.3 83.4 L343.2 100.7 L354.0 103.0 L364.8 91.9 L375.6 92.2 L386.4 92.8 L397.2 95.9 L408.0 89.9 L418.8 84.7 L429.7 77.9 L440.5 77.3 L451.3 78.6 L462.1 78.8 L472.9 73.2 L483.7 73.9 L494.5 74.9 L505.4 62.6 L516.2 63.0 L527.0 93.5 L537.8 103.2 L548.6 97.1 L559.4 96.0 L570.2 92.9 L581.1 82.8 L591.9 80.6 L602.7 84.3 L613.5 80.9 L624.3 84.9 L635.1 79.8 L645.9 81.4 L656.7 80.1 L667.6 80.8 L678.4 80.3 L689.2 79.9 L700.0 79.3" fill="none" stroke="#4da3ff" stroke-width="1.8" stroke-linejoin="round"/>
+<rect x="62" y="38" width="7" height="7" fill="#4da3ff"/>
+<text x="74" y="45" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#7f8d9f">沪深300</text>
+<path d="M62.0 184.0 L72.8 182.6 L83.6 180.4 L94.4 182.1 L105.3 184.0 L116.1 184.0 L126.9 184.0 L137.7 182.1 L148.5 178.2 L159.3 183.2 L170.1 182.7 L180.9 182.5 L191.8 173.1 L202.6 175.8 L213.4 166.6 L224.2 170.0 L235.0 172.4 L245.8 177.3 L256.6 167.0 L267.5 162.7 L278.3 168.5 L289.1 173.5 L299.9 175.8 L310.7 173.2 L321.5 157.9 L332.3 153.7 L343.2 156.7 L354.0 169.8 L364.8 133.2 L375.6 135.7 L386.4 154.6 L397.2 151.5 L408.0 162.2 L418.8 159.3 L429.7 155.9 L440.5 140.1 L451.3 131.8 L462.1 129.9 L472.9 113.8 L483.7 84.8 L494.5 120.5 L505.4 116.5 L516.2 114.5 L527.0 127.1 L537.8 132.2 L548.6 138.7 L559.4 138.4 L570.2 138.9 L581.1 127.0 L591.9 118.9 L602.7 122.6 L613.5 122.8 L624.3 99.7 L635.1 101.8 L645.9 92.9 L656.7 82.9 L667.6 91.7 L678.4 116.0 L689.2 127.5 L700.0 131.6" fill="none" stroke="#7cf5e0" stroke-width="1.8" stroke-linejoin="round"/>
+<rect x="212" y="38" width="7" height="7" fill="#7cf5e0"/>
+<text x="224" y="45" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#7f8d9f">标普500</text>
+</svg>
