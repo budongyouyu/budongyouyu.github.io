@@ -1,0 +1,864 @@
+{
+  "date": "2026-12-21",
+  "generatedAt": "2026-12-21T15:20:41",
+  "pool": 40,
+  "perGroup": 5,
+  "groups": {
+    "Math": [
+      {
+        "id": "2612.31321",
+        "title": "Diffuse approximation of the Willmore energy via the Allen-Cahn first variation",
+        "summary": "In this paper, we establish a compactness theorem for sequences of solutions to the inhomogeneous Allen-Cahn equation with uniform bounds on the energy and the first variation. We show subsequential convergence of the associated diffuse varifolds to an integral varifold with square-integrable generalized mean curvature. Our analysis applies in arbitrary space dimension. By extending the result of Röger-Schätzle in dimensions $n=2,3$ to higher dimensions, we answer a modified conjecture of De Giorgi",
+        "published": "2026-12-18T18:45:07Z",
+        "updated": "2026-12-18T18:45:07Z",
+        "authors": [
+          "Mattia Freguglia",
+          "Marco Inversi"
+        ],
+        "categories": [
+          "math.AP"
+        ],
+        "primary": "math.AP",
+        "comment": "35 pages. Comments are welcome!",
+        "url": "https://arxiv.org/abs/2612.31321",
+        "score": 12.95,
+        "group": "Math"
+      },
+      {
+        "id": "2612.31284",
+        "title": "Local geometry of large deviations near the origin of random walks in random environment",
+        "summary": "We consider random walks in uniformly elliptic i.i.d. random environments on $\\mathbb Z^d$, $d\\ge2$. We establish that conical singularities at the origin of the large deviation rate functions, in the sense that their subdifferential has nonempty interior, arise for broad classes of ballistic random walks. Specifically, both the quenched and annealed rate functions have a conical singularity at the origin for (i) all nestling or marginal nestling ballistic random walks; (ii) all flat non-nestling environments under a mild non-degeneracy hypothesis, where flat means that the one-site law is supported on a distinguished $(2d-2)$-dimensional hyperplane; and (iii) all non-flat non-nestling environments. In the last case, the singularity is conical affine: both rate functions are affine along every ray in a neighborhood of the origin. For flat non-nestling environments, we prove, under mild conditions, that the annealed rate function is affine along a $(d-1)$-parameter family of rays issuing from the origin; the quenched and annealed rate functions coincide and are affine along a nontrivial segment issuing from the origin in every dimension $d\\ge2$ and along a $(d-1)$-parameter family of rays when $d\\ge4$. In contrast, in dimension $d=2$, we prove that for every non-flat non-nestling environment $I_q(x)>I_a(x)$ throughout a punctured neighborhood of the origin. This distinction gives probabilistic significance to the flat--non-flat dichotomy. Finally, whenever a nondegenerate annealed central limit theorem with zero centering holds, both rate functions are differentiable at the origin. This includes isotropic uniformly elliptic i.i.d. environments at low disorder in dimension $d\\ge3$. The starting point for the non-nestling proofs is the identification of a trapping mechanism which dominates the large deviations at $0$.",
+        "published": "2026-12-18T18:24:25Z",
+        "updated": "2026-12-18T18:24:25Z",
+        "authors": [
+          "Alejandro F. Ramírez",
+          "Leonardo Rolla",
+          "Christophe Sabot",
+          "Weile Weng"
+        ],
+        "categories": [
+          "math.PR"
+        ],
+        "primary": "math.PR",
+        "comment": "67 pages, 1 figure",
+        "url": "https://arxiv.org/abs/2612.31284",
+        "score": 15.92,
+        "group": "Math"
+      },
+      {
+        "id": "2612.31224",
+        "title": "Brauer's Problem 41 and character conductors",
+        "summary": "Let $χ$ be an irreducible complex character of a finite group $G$, and let $p$, $q$ and $r$ be distinct primes. Suppose that $χ$ takes irrational values in at least two of the three fields $\\mathbb{Q}(\\sqrt{\\pm qr})$, $\\mathbb{Q}(\\sqrt{\\pm pr})$ and $\\mathbb{Q}(\\sqrt{\\pm pq})$, where the sign under each square root is fixed. Then $G$ has an element of order $pqr$. This gives a direct elementary proof of an affirmative answer to Brauer's Problem 41, a long-standing question posed in 1963. More generally, let $\\mathbb{Q}(χ)$ be the field of values of $χ$ and let $c(χ)$ be its conductor. If $K$ is a subfield of $\\mathbb{Q}(χ)$ and $[K:\\mathbb{Q}]$ is a power of a prime, then $G$ has an element whose order is the conductor of $K$. Every positive divisor of $c(χ)$ with at most six distinct prime divisors is also the order of an element of $G$. In particular, Feit's well-known conjecture of 1967 that $G$ has an element of order $c(χ)$ holds if $c(χ)$ has at most six distinct prime divisors. This paper also proves Feit's conjecture if the Galois group of $\\mathbb{Q}(χ)$ over $\\mathbb{Q}$ has at most one noncyclic Sylow subgroup.",
+        "published": "2026-12-18T17:50:24Z",
+        "updated": "2026-12-18T17:50:24Z",
+        "authors": [
+          "Baoyu Zhang"
+        ],
+        "categories": [
+          "math.GR",
+          "math.NT",
+          "math.RT"
+        ],
+        "primary": "math.GR",
+        "comment": "The manuscript presents a direct proof for Brauer's Problem 41 in less than one page",
+        "url": "https://arxiv.org/abs/2612.31224",
+        "score": 15.87,
+        "group": "Math"
+      },
+      {
+        "id": "2612.31211",
+        "title": "Topology of spatiotemporal trajectories",
+        "summary": "Persistent homology (PH) is a tool in topological data analysis which describes the shape of data sets at multiple scales. While PH has been hugely successful, its applications have typically focused on static spatial behavior of natural systems. For real world applicability, it is often essential for data analytic tools to capture, simultaneously, dynamic and spatial behavior. Here we leverage recent theoretical developments in computational algebra and topology to implement a 3-parameter extension to PH that provides a comprehensive fingerprint of spatiotemporal data sets. We develop a sparse representation of spatiotemporal persistence landscapes based on minimal presentations and Gröbner bases, and extend the framework to forest clouds to accommodate branching trajectories. We illustrate this fingerprint on a range of synthetic examples, showing that it distinguishes subtle temporal behaviors that remain invisible to static methods. We then show how the fingerprint can be used in a machine learning context, to infer parameters of simulated swarm data from an agent-based model, improving predictive performance compared to single-parameter PH. Finally, we demonstrate its utility on real-world data by capturing the emergence of a sphere-like void in cell-tracking data of C. elegans embryogenesis.",
+        "published": "2026-12-18T17:41:23Z",
+        "updated": "2026-12-18T17:41:23Z",
+        "authors": [
+          "Katherine Benjamin",
+          "Oliver Gäfvert",
+          "Hamid Rahkooy",
+          "Silviana Amethyst",
+          "Heather A. Harrington"
+        ],
+        "categories": [
+          "math.AT",
+          "math.AG",
+          "nlin.AO",
+          "q-bio.QM",
+          "stat.ML"
+        ],
+        "primary": "math.AT",
+        "comment": "32 pages, 6 figures, 2 tables",
+        "url": "https://arxiv.org/abs/2612.31211",
+        "score": 18.86,
+        "group": "Math"
+      },
+      {
+        "id": "2612.31164",
+        "title": "A sharp dimension bound for the space of Lipschitz harmonic functions on a vertex-transitive graph",
+        "summary": "Kleiner gave a new proof of Gromov's theorem on groups of polynomial growth by demonstrating directly that the space of Lipschitz harmonic functions on an infinite finitely generated group of polynomial growth contains nonconstant functions and is finite-dimensional. In this paper, adapting some ideas of Ozawa, we present a new and shorter proof of Kleiner's finite-dimensionality theorem. For a vertex-transitive graph $Γ$ of weakly polynomial growth of degree $d$, our proof gives the optimal bound $\\dim \\mathcal{H}_{\\operatorname{Lip}}(Γ) \\le d+1$, while Kleiner's original argument gives only an exponential bound.",
+        "published": "2026-12-18T17:09:30Z",
+        "updated": "2026-12-18T17:09:30Z",
+        "authors": [
+          "Sean Eberhard",
+          "Freddie Manners"
+        ],
+        "categories": [
+          "math.GR",
+          "math.CO",
+          "math.PR"
+        ],
+        "primary": "math.GR",
+        "comment": "11 pages",
+        "url": "https://arxiv.org/abs/2612.31164",
+        "score": 15.82,
+        "group": "Math"
+      }
+    ],
+    "Physics": [
+      {
+        "id": "2612.31354",
+        "title": "Bypassing slow metastable relaxation by shaping quantum fluctuations",
+        "summary": "Near first-order dissipative phase transitions, rare switching between metastable phases can severely slow relaxation. We show that shaping initial quantum fluctuations can make these phases form directly with their stationary populations, bypassing slow relaxation without changing the switching rates. In the unbalanced open Dicke model, the basins of competing phases alternate in the two-dimensional unstable plane of the fully inverted configuration. This geometry makes phase selection sensitive to the shape of the fluctuations without shifting the mean initial configuration. At a tuned counter-rotating coupling, the inverted preparation relaxes on the fast time scale, whereas the initially closer atomic ground-state preparation remains limited by slow switching, realizing a strong Mpemba effect. Squeezing the initial cavity vacuum also eliminates slow relaxation at fixed system parameters. Parity symmetry suppresses the response linear in coherent displacements, giving rise to a quantum advantage: at fixed atomic inversion, the minimum initial photon number required for a small correction of the slow-mode amplitude scales quadratically with the correction for quantum states but linearly for classical states.",
+        "published": "2026-12-18T18:57:54Z",
+        "updated": "2026-12-18T18:57:54Z",
+        "authors": [
+          "Kilian Seibold",
+          "Sayak Ray"
+        ],
+        "categories": [
+          "quant-ph",
+          "cond-mat.quant-gas",
+          "cond-mat.stat-mech"
+        ],
+        "primary": "quant-ph",
+        "comment": "9 pages, 4 figures",
+        "url": "https://arxiv.org/abs/2612.31354",
+        "score": 15.97,
+        "group": "Physics"
+      },
+      {
+        "id": "2612.31353",
+        "title": "The generalized Landau paradigm for quasi-local algebras",
+        "summary": "We give a formulation of the generalized Landau paradigm for fusion category symmetries in $(1+1)$ dimensions in terms of representations of the algebra of symmetric observables. We introduce condensation representations and say that two representations belong to the same universality class if they are unitarily equivalent up to a factorizable automorphism after stabilization. For a simple rational quasi-local algebra admitting at least one condensation representation, we prove that the condensation algebra gives a bijection between the universality classes of condensation representations and Lagrangian algebras in the DHR category. Furthermore, every class contains the GNS representation of a unique gapped ground state of a uniformly bounded finite-range interaction, which we construct explicitly using commuting projections with positive weights. The main step in our proof shows that a simple rational quasi-local algebra admits a condensation representation if and only if it is bounded-spread isomorphic to a stabilized fusion spin chain. This allows us to realize every fusion category symmetry of a quantum field theory which admits a condensation representation as a stabilized anyon chain symmetry, up to bounded spread isomorphism. For the real-space algebra $\\mathfrak N$ of a nontrivial completely rational chiral conformal net, we show that the folded vacuum is a condensation representation of $\\mathfrak{N}\\otimes\\mathfrak{N}^{op}$, hence the latter net of algebras is bounded spread isomorphic to a stabilized fusion spin chain. Thus its universality class contains a gapped representative, although for the square-root fold the vacuum itself cannot be a gapped ground state for any nontrivial dynamics satisfying an exponential Lieb-Robinson bound.",
+        "published": "2026-12-18T18:56:00Z",
+        "updated": "2026-12-18T18:56:00Z",
+        "authors": [
+          "Corey Jones"
+        ],
+        "categories": [
+          "math-ph",
+          "cond-mat.str-el",
+          "hep-th",
+          "math.OA",
+          "math.QA"
+        ],
+        "primary": "math-ph",
+        "comment": "",
+        "url": "https://arxiv.org/abs/2612.31353",
+        "score": 18.97,
+        "group": "Physics"
+      },
+      {
+        "id": "2612.31327",
+        "title": "Regular black holes as exact vacuum solutions in mixed scalar-$f(R)$ gravity",
+        "summary": "Regular black holes are useful models to explore how singularities may be avoided. Establishing a theoretical framework in which these geometries are admitted as exact solutions is an important step towards understanding their dynamical properties. When interpreted within General Relativity, they usually require matter sectors specifically designed to support the chosen geometry. It is therefore of interest to explore whether such geometries can be supported entirely by the gravitational sector in modified theories of gravity. In this work, we construct mixed scalar-$f(R)$ theories for which some prescribed regular black-hole geometries are exact vacuum solutions. We analyse under which conditions the reconstruction can be carried out for the Hayward and Simpson-Visser geometries. It is found that for certain choices of the scalar potential, these reconstructions can be carried out satisfactorily for these metrics.",
+        "published": "2026-12-18T18:47:31Z",
+        "updated": "2026-12-18T18:47:31Z",
+        "authors": [
+          "Álvaro García-Cutillas",
+          "Ernesto Contreras",
+          "Pedro Bargueño"
+        ],
+        "categories": [
+          "gr-qc"
+        ],
+        "primary": "gr-qc",
+        "comment": "9 pages, 4 figures",
+        "url": "https://arxiv.org/abs/2612.31327",
+        "score": 15.95,
+        "group": "Physics"
+      },
+      {
+        "id": "2612.31319",
+        "title": "Fisher Information, the Quantum Geometric Tensor, and the Geometry of Pure States",
+        "summary": "This paper offers a quick introduction to the geometry underlying quantum information. We begin with the classical Fisher information matrix and its role in parameter estimation, then explain how quantum measurements lead to the quantum Fisher information and the quantum Cramér--Rao bound. We next study the quantum geometric tensor for families of pure states, showing how its real part defines the quantum metric while its imaginary part is related to the Berry curvature. These ideas are illustrated by a spin-\\(\\tfrac12\\) particle in a magnetic field. Finally, we discuss the relation between the quantum geometric tensor, the Fubini--Study metric, and Kähler geometry. Our aim is to provide a self-contained account that connects the mathematical structures of quantum information geometry with their physical meaning in measurement and state distinguishability.",
+        "published": "2026-12-18T18:43:59Z",
+        "updated": "2026-12-18T18:43:59Z",
+        "authors": [
+          "V. Lenzotti",
+          "R. Fioresi"
+        ],
+        "categories": [
+          "quant-ph",
+          "math-ph",
+          "math.DG"
+        ],
+        "primary": "quant-ph",
+        "comment": "",
+        "url": "https://arxiv.org/abs/2612.31319",
+        "score": 15.95,
+        "group": "Physics"
+      },
+      {
+        "id": "2612.31200",
+        "title": "A characterization of quantum logics admitting simultaneous extensions of states",
+        "summary": "Let $L$ be a quantum logic (an orthomodular poset), let $A$ and $B$ be Boolean subalgebras of $L$, and let $s_1$ and $s_2$ be states on $A$ and $B$, respectively. A state $s$ on $L$ extending both $s_1$ and $s_2$ can only exist if the pair $s_1,s_2$ is \\emph{well conditioned}, i.e.\\ $s_1(a)\\le s_2(b)$ whenever $a\\in A$, $b\\in B$ and $a\\le b$. We prove that every well-conditioned pair of states admits a simultaneous extension over $L$ if and only if $L$ is \\emph{$0$--$1$ distinguishing}, that is, for any $u,v\\in L$ with $u\\not\\le v$ there is a state $s$ on $L$ with $s(u)=1$ and $s(v)=0$. This settles a conjecture from our earlier work, where the sufficiency was established only for logics with a rich supply of two-valued states (equivalently, for set-representable logics). The proof reduces the finite case to Gale's supply--demand theorem for bipartite graphs, in which Hall's condition turns out to be exactly the well-conditioning, and passes to the general case by compactness of the state space. As a by-product we obtain a new proof of the classical Boolean result on simultaneous extensions of finitely additive measures.",
+        "published": "2026-12-18T17:35:12Z",
+        "updated": "2026-12-18T17:35:12Z",
+        "authors": [
+          "Dominika Burešová",
+          "Jan Ševic"
+        ],
+        "categories": [
+          "quant-ph",
+          "math-ph",
+          "math.LO"
+        ],
+        "primary": "quant-ph",
+        "comment": "",
+        "url": "https://arxiv.org/abs/2612.31200",
+        "score": 21.85,
+        "group": "Physics"
+      }
+    ],
+    "Econ": [
+      {
+        "id": "2612.31148",
+        "title": "Beyond DeepLOB: Novel Deep Learning Architectures for Mid-Price Prediction of Limit Order Book",
+        "summary": "The prediction of short-term mid-price movements from the limit order book (LOB) data is a central problem in market microstructure. DeepLOB, a widely used reference architecture, processes LOB features through a shared convolutional pathway, without separate normalization of price and volume information, explicit conditioning on the instantaneous market state, or attention-based temporal aggregation. This paper investigates three novel architectures, each targeting one of these characteristics. Price volume separated LOB (PVSLOB) separates price, volume and derived features into independent streams with stream-specific normalization. Volatility gated LOB (VGLOB) conditions the learned representation on bid--ask spread and order book imbalance through feature-wise linear modulation. Sparse attention LOB (SAL) introduces sparse self-attention between the DeepLOB backbone and its recurrent layer. All models are evaluated on the FI-2010 dataset under a common protocol using seven training days, a three-day test set, prediction horizons of 10, 50 and 100 events, and three random seeds. We identify the models that perform the best across the three horizons. PVSLOB achieves the highest Macro-F1 of $92.41 \\pm 0.12$ at the 100-event horizon, compared with $89.18 \\pm 0.94$ for the baseline, while VGLOB achieves the largest improvement at the 10-event horizon.",
+        "published": "2026-12-18T16:56:19Z",
+        "updated": "2026-12-18T16:56:19Z",
+        "authors": [
+          "Sreraman Muralidharan"
+        ],
+        "categories": [
+          "cs.LG",
+          "q-fin.CP",
+          "q-fin.TR"
+        ],
+        "primary": "cs.LG",
+        "comment": "",
+        "url": "https://arxiv.org/abs/2612.31148",
+        "score": 12.8,
+        "group": "Econ"
+      },
+      {
+        "id": "2612.30728",
+        "title": "Building AI Agents for Nonstationary Environments in Finance and Beyond",
+        "summary": "Many systems that learn to make a sequence of decisions by trial and error are built on the assumption that the world they act in does not change over time. Real data, such as stock market prices, routinely break this assumption. A common view is that a learner facing a changing world should update its beliefs as quickly as possible. We show that this view is incomplete: the right choice depends on whether the changes alter which decision is best, or only how good each decision is. We study this question in two settings. In a small simulated maze where the amount of randomness drifts over time but the best route never changes, cautious learners that average over long histories make the fewest costly mistakes, while fast-adapting learners make the most. In about eight and a half years of daily prices of a widely traded fund that follows five hundred large American companies, where the best decision does appear to change over time, the cautious learners lose money and only the learners that keep adapting earn a positive return. One of these adaptive learners is a new method we propose. It summarizes the recent behavior of the environment with a compact matrix factorization, keeps that summary consistent from one day to the next so that it does not jump around, and adds a measure of how much the recent behavior departs from the summary. In the fund application, it gained about twenty-two percent and had the smallest peak-to-trough loss of all strategies tested, although simply buying and holding the fund earned more. The results suggest a simple question practitioners can ask before choosing a learning method: does the change in my data reverse which action is best?",
+        "published": "2026-12-18T13:26:32Z",
+        "updated": "2026-12-18T13:26:32Z",
+        "authors": [
+          "Irene Aldridge"
+        ],
+        "categories": [
+          "econ.EM",
+          "cs.GT",
+          "eess.SY",
+          "q-fin.PM"
+        ],
+        "primary": "econ.EM",
+        "comment": "17 pages",
+        "url": "https://arxiv.org/abs/2612.30728",
+        "score": 17.01,
+        "group": "Econ"
+      },
+      {
+        "id": "2612.30542",
+        "title": "FNUG: Factor-Neutral Update Gating for Anchored Option Hedging",
+        "summary": "Daily option chains contain rich cross-sectional information, but classical delta-vega hedges summarize the market through only a few local sensitivities. Neural policies can exploit the broader quote set, but unconstrained policies may overtrade and depart from classical delta-vega controls. We propose Factor-Neutral Update Gating (FNUG), which learns controlled hedge-set updates around a least-squares delta-vega hedge (LSDeltaVega) from irregular sets of observed option-chain quotes. The learned quote-set state enters only through a bounded adjustment, projected toward the delta-vega null space and scaled by a trust gate. The objective penalizes both tail loss and anchor-relative underperformance, keeping the learned update accountable to the classical hedge. We evaluate FNUG on daily S&P 500 Index (SPX) option data from 2018-2025, using observed marks, spreads, and transaction costs across three liability families, cost levels, and random seeds. In the primary at-the-money (ATM) call setting, FNUG reduces $\\mathrm{CVaR}_{95}$ relative to LSDeltaVega by 16.9%, a gain that remains significant under a paired moving-block bootstrap. The same bootstrap test supports improvement over the plain anchored-residual QiaoResidual-LS baseline. Across all 27 liability-cost-seed settings, FNUG has lower $\\mathrm{CVaR}_{95}$ than LSDeltaVega. Against the strongest fixed implied-volatility (IV) grid comparator, IVGrid-HedgeSet, FNUG has lower $\\mathrm{CVaR}_{95}$ in 22/27 matched evaluations, with an average $\\mathrm{CVaR}_{95}$ difference of -0.0064 across matched settings. In the primary setting, FNUG also has lower trading cost and turnover than IVGrid-HedgeSet. Overall, the results support factor-neutral gated updating as a way to reduce hedging tail risk without relaxing classical delta-vega control.",
+        "published": "2026-12-18T11:33:37Z",
+        "updated": "2026-12-18T11:33:37Z",
+        "authors": [
+          "Tenghan Zhong",
+          "Yuxuan Ouyang",
+          "Keyuan Wu"
+        ],
+        "categories": [
+          "q-fin.RM",
+          "q-fin.CP",
+          "stat.ML"
+        ],
+        "primary": "q-fin.RM",
+        "comment": "9 pages, 3 figures, 5 tables. Published in ACM ICAIF '26. Code available at https://github.com/TenghanZhong/Fnug_code",
+        "url": "https://arxiv.org/abs/2612.30542",
+        "score": 12.35,
+        "group": "Econ"
+      },
+      {
+        "id": "2612.30107",
+        "title": "When Shared Inputs Prevent Heavy Tails from Slowing Model Selection: A Minimax Separation",
+        "summary": "Selecting among models with similar performance can require many evaluations, especially when rare large losses affect their ranking. We study how evaluating models on common inputs changes the optimal rate of selection by Expected Shortfall (ES), the average loss over a fixed upper-tail fraction, and what remains achievable from independent evaluations. For $K$ candidates and one reference, we characterize model selection under synchronized evaluation on common inputs and independent evaluation, using the same marginal loss distributions and $n$ observations per model. The reference loss has a bounded $p$th moment, with $1<p<2$, while differences between candidate and reference losses on the same input have uniformly bounded $L^r$ norms, with $2\\le r\\le\\infty$. Over this class with fixed moment bounds, we establish matching minimax rates for expected simple regret, defined as the expected ES gap between the selected candidate and the best candidate. The rates are $\\sqrt{\\log K/n}$ under synchronized evaluation and $(\\log K/n)^{γ(p,r)}$ under independent evaluation, where $γ(p,r)=p(1-1/r)/(p+2-2p/r)<1/2$. The slower minimax rate under independent sampling persists with bounded loss differences, even when the reference distribution and all population quantiles at the ES level are known. In controlled experiments, we compare how many evaluations are needed to select the best model with the same accuracy. As models become closer in tail risk, this number grows faster with independent samples than with shared inputs. On held-out medical claims, synchronization raises correct-selection probability from $0.144$ to $0.831$ at equal cost. We also find gains on language model benchmarks and in selecting SPX option hedges. These results guide evaluation design: coordinating inputs across models can reduce the budget needed to achieve a given expected ES gap from the best candidate.",
+        "published": "2026-12-18T06:02:24Z",
+        "updated": "2026-12-18T06:02:24Z",
+        "authors": [
+          "Tenghan Zhong"
+        ],
+        "categories": [
+          "stat.ML",
+          "cs.LG",
+          "math.ST",
+          "q-fin.RM"
+        ],
+        "primary": "stat.ML",
+        "comment": "Accepted at ICLR 2027. 39 pages, 3 figures",
+        "url": "https://arxiv.org/abs/2612.30107",
+        "score": 16.39,
+        "group": "Econ"
+      },
+      {
+        "id": "2612.29770",
+        "title": "The Verified Limit Order Book: Formal Proofs, New-Zero Extraction Tax, and Asynchronous Shells for Market Simulation",
+        "summary": "Errors in limit order book reconstruction, such as stale queue positions or incorrect cached volumes, can distort simulated fills. We present the Verified Market Simulator (VMS), a formally verified engine that reconstructs the book and tracks the queue position of every resting order from historical order-by-order data. The engine is developed in Rocq and extracted to OCaml 5. We prove that its size-augmented AVL queues refine a functional list specification over whole message traces, with identical queue-position deltas. The proofs establish book-invariant preservation and price-level time priority. A verified runtime guard rejects invalid messages. The Rocq proofs are axiom-free. Extraction relies on trusted mappings to native OCaml primitives. On a full-depth AAPL trace of 5.58 million messages, the extracted tree engine produced bit-for-bit identical books and used 0.98 times the CPU time of a hand-written OCaml engine with the same design. Extraction added 6-8% to the list engine's CPU time, and the runtime guard added 29% to the extracted tree engine's CPU time. The unguarded extracted tree engine used 0.88 times the CPU time of the fastest correct hand-written list engine on the same trace. The results distinguish code-generation overhead from the costs of input validation and the gains from replacing linear queue scans with logarithmic tree operations.",
+        "published": "2026-12-17T23:07:53Z",
+        "updated": "2026-12-17T23:07:53Z",
+        "authors": [
+          "Alexander Litchev",
+          "Michael Okeke",
+          "Maksymilian Sieklinksi",
+          "Nick Firoozye",
+          "Philip Treleaven"
+        ],
+        "categories": [
+          "q-fin.TR",
+          "cs.CE",
+          "cs.LO"
+        ],
+        "primary": "q-fin.TR",
+        "comment": "54 pages, 8 figures, 11 tables. Includes a 31-page main paper and two supplements on systems architecture (13 pages) and formal proofs (10 pages)",
+        "url": "https://arxiv.org/abs/2612.29770",
+        "score": 11.32,
+        "group": "Econ"
+      },
+      {
+        "id": "2612.29093",
+        "title": "AFPA: Alternating FBSDE--PINN Algorithm for Structural Carbon Allowance Pricing",
+        "summary": "Structural models of emission trading systems determine the price of a carbon allowance based on market fundamentals, such as electricity demand, fuel prices, and cumulative emissions. Because the emission rate depends on the allowance price via the merit order of power generation, the allowance price is the solution to a fully coupled forward--backward stochastic differential equation (FBSDE). Equivalently, it solves a nonlinear, degenerate parabolic partial differential equation (PDE) in several state variables with a discontinuous terminal condition. Grid-based solvers suffer from the curse of dimensionality, and standard physics-informed neural networks (PINNs) tend to overshoot and undershoot near the terminal discontinuity. We propose an Alternating FBSDE--PINN Algorithm (AFPA) that uses two representations of the same pricing problem. The PINN enforces the local differential form of the PDE, and a deep FBSDE solver simulated by Monte Carlo provides pathwise estimates based on the probabilistic representation. These two neural networks are alternately trained and coupled through mutual consistency terms. In particular, the Monte Carlo estimates enter the PINN loss as a probabilistic consistency regularization, and we show that Monte Carlo noise in these estimates does not bias the minimizer of the expected regularization term. Collocation points concentrated near the discontinuity and an exact boundary condition at the emission cap complete the method. Numerical experiments on fully coupled benchmark FBSDEs with known solutions show that the Monte Carlo supervision reduces the PINN error at the initial state and along the trajectories by a factor of up to five, and that each coupling direction improves the receiving network when the emitting network is the more accurate one.",
+        "published": "2026-12-17T16:38:54Z",
+        "updated": "2026-12-17T16:38:54Z",
+        "authors": [
+          "Erwan Chartier",
+          "Matthias Ehrhardt"
+        ],
+        "categories": [
+          "q-fin.CP",
+          "q-fin.MF"
+        ],
+        "primary": "q-fin.CP",
+        "comment": "19 pages, 4 tables",
+        "url": "https://arxiv.org/abs/2612.29093",
+        "score": 12.28,
+        "group": "Econ"
+      },
+      {
+        "id": "2612.27852",
+        "title": "Beyond Numerical Accuracy: Assessing the Temporal Resolution of LLM Recall in Government Bond Yields",
+        "summary": "Large language models (LLMs) used for forecasting and backtesting on historical financial data may already contain the outcomes, creating look-ahead bias. Recall probes assess this risk by querying a model for past values and scoring numerical error. For slowly moving series, however, a small error does not show that the answers track short-term movements, because interpolation between weekly values is already accurate. We propose the Resolution-Calibrated Recall Test (RCRT). From a single set of daily answers, RCRT removes the variation explained by specified annual, monthly, or weekly reconstructions from both the answers and the reference series, then estimates the regression slope of the answer residuals on the reference residuals with a block-bootstrap interval. We apply RCRT to ten-year government bond yields from four countries across eight models. Claude Opus 4.5 achieves the same median absolute error on U.S. and Japanese yields (1.0 bp), yet its residual slope beyond weekly reconstructions is 0.65 [0.46, 0.80] for the United States versus -0.03 [-0.11, 0.05] for Japan. For each of the three closed models, this slope is largest for U.S. yields, even relative to German and French yields with comparable variation beyond weekly reconstructions. The five open-weight models reach only coarser tiers or show no detection, and the U.S.-Japan contrast replicates on disjoint dates for the two closed models tested. Numerical accuracy alone can therefore conceal how finely a model's answers track a series; backtests relying on daily movements should test recall at that scale separately for each series and model.",
+        "published": "2026-12-17T03:49:25Z",
+        "updated": "2026-12-17T03:49:25Z",
+        "authors": [
+          "Yuki Oda",
+          "Kiyoshi Izumi"
+        ],
+        "categories": [
+          "cs.CL",
+          "q-fin.GN"
+        ],
+        "primary": "cs.CL",
+        "comment": "52 pages, 6 figures, 40 tables. Includes supplementary information",
+        "url": "https://arxiv.org/abs/2612.27852",
+        "score": 11.21,
+        "group": "Econ"
+      },
+      {
+        "id": "2612.26143",
+        "title": "Sequential Admission and Predictive Participation of Symbolic Rules in Self-Evolving Agents under Delayed Feedback",
+        "summary": "When a self-evolving forecasting agent proposes a new symbolic rule, the holding-period return labels required to validate it have not yet settled. When should the rule be formally admitted, and how much may it participate during probation? We propose Martingale-CEGAR, decoupling reversible probationary weight from formal structural commitment. Candidates accumulate evidence across interleaved substreams matching the minimum causal settlement lag, latch daily, and commit at five-day decision boundaries. Absolute admission (CalAbs) tests cross-sectional ranking skill; same-stream joint admission (CalIUT) further requires paired rank gain over the parent on the same substream and step. Under explicit conditional-null assumptions on realized effective scores, we bound both online formal-promotion FDR (and time-uniform SupFDR) and the expected true-null shadow weight ratio at any pre-specified time and asset. In historical replays on CSI 300 and CSI 500 constituents, promotions occur in both pools under CalAbs, whereas all four BalancedIUT joint-gating paths record zero promotions. On CSI 500 under CalAbs, CART and LLM proposers promote 18 and 20 nodes over the full trajectory including warmup, achieving formal non-root participation in 393 and 357 of 432 evaluation epochs. The LLM proposer attains a five-day RankIC higher by 0.00092 and a full-sample Net Sharpe ratio lower by 0.0120. Across both pools and three historical windows, all six paired 95% confidence intervals for proposer Net Sharpe differences span zero, as do intervals comparing downstream deep-tail free-boundary exits against the matched no-risk baseline.",
+        "published": "2026-12-16T08:38:49Z",
+        "updated": "2026-12-16T08:38:49Z",
+        "authors": [
+          "Weiran Zhao",
+          "Ting Gao"
+        ],
+        "categories": [
+          "stat.AP",
+          "q-fin.CP",
+          "q-fin.ST",
+          "stat.ML"
+        ],
+        "primary": "stat.AP",
+        "comment": "41 pages, 5 figures, 25 tables (10 main, 15 appendix)",
+        "url": "https://arxiv.org/abs/2612.26143",
+        "score": 12.61,
+        "group": "Econ"
+      },
+      {
+        "id": "2612.26053",
+        "title": "Equilibrium Prices in Heterogeneous Financial Markets: A Free Energy Approach",
+        "summary": "We model a financial market as a population of agents heterogeneous in holdings, valuations, and types, coupled through a single market-clearing price. One free energy sets the trading utility against the entropy of the population and adds three pulls on valuations, chartist, fundamental and herd. Every market in the paper follows from it by freezing components of the population. Freezing the valuation law and the type law reduces it to the free energy of trading. Under the clearing price the dynamics descends this free energy without the cost of the holdings, and it can rest only at a unique statistical equilibrium, the Boltzmann law, in which the holdings spread around the optimal ones. With CARA--Gaussian utility the equilibrium price is the responsiveness-weighted average valuation, discounted by the supply. Freezing the valuation law alone lets the type law move as well, and the dynamics can then rest only at logit fixed points over types. We prove that these equilibria exist for every herd weight. The herd and chartist pulls can make the equilibrium multiple, and we show that in two camps, once they outweigh the responsiveness and the entropy, the market can have two stable equilibria, a bull and a bear.",
+        "published": "2026-12-16T07:25:58Z",
+        "updated": "2026-12-16T07:25:58Z",
+        "authors": [
+          "Carlos García-Azpeitia"
+        ],
+        "categories": [
+          "math.DS",
+          "math.AP",
+          "math.PR",
+          "q-fin.MF"
+        ],
+        "primary": "math.DS",
+        "comment": "",
+        "url": "https://arxiv.org/abs/2612.26053",
+        "score": 15.51,
+        "group": "Econ"
+      },
+      {
+        "id": "2612.25119",
+        "title": "Pareto Optimality for Distortion Risk Measures Beyond Risk Aversion",
+        "summary": "This paper studies Pareto-optimal risk sharing under distortion risk measures beyond universal risk aversion. In a general constrained framework, we identify conditions under which every Pareto-optimal allocation can be supported by weighted-sum optimization, covering both risk-averse and risk-seeking agents. For two agents, we develop an alternative formulation based on constrained optimization. Under homogeneous preferences, we show that convexity of the resulting frontier ensures that imposing equality of individual risk assessments does not increase the infimum of their sum. We identify settings in which convexity arises beyond conventional assumptions on risk preferences, with explicit characterizations for risk sharing with Value-at-Risk and for Bernoulli aggregate risks. We also provide an analytical counterexample showing that convexity may fail even when both agents use the same smooth and strictly increasing distortion function. Our results highlight the interplay between risk preferences, feasibility constraints and the distribution of the aggregate loss in shaping the Pareto frontier.",
+        "published": "2026-12-15T18:52:52Z",
+        "updated": "2026-12-15T18:52:52Z",
+        "authors": [
+          "Mario Ghossoub",
+          "Qinghua Ren",
+          "Ruodu Wang"
+        ],
+        "categories": [
+          "q-fin.RM",
+          "econ.TH"
+        ],
+        "primary": "q-fin.RM",
+        "comment": "",
+        "url": "https://arxiv.org/abs/2612.25119",
+        "score": 11.46,
+        "group": "Econ"
+      }
+    ]
+  },
+  "selected": [
+    {
+      "id": "2612.31354",
+      "title": "Bypassing slow metastable relaxation by shaping quantum fluctuations",
+      "summary": "Near first-order dissipative phase transitions, rare switching between metastable phases can severely slow relaxation. We show that shaping initial quantum fluctuations can make these phases form directly with their stationary populations, bypassing slow relaxation without changing the switching rates. In the unbalanced open Dicke model, the basins of competing phases alternate in the two-dimensional unstable plane of the fully inverted configuration. This geometry makes phase selection sensitive to the shape of the fluctuations without shifting the mean initial configuration. At a tuned counter-rotating coupling, the inverted preparation relaxes on the fast time scale, whereas the initially closer atomic ground-state preparation remains limited by slow switching, realizing a strong Mpemba effect. Squeezing the initial cavity vacuum also eliminates slow relaxation at fixed system parameters. Parity symmetry suppresses the response linear in coherent displacements, giving rise to a quantum advantage: at fixed atomic inversion, the minimum initial photon number required for a small correction of the slow-mode amplitude scales quadratically with the correction for quantum states but linearly for classical states.",
+      "published": "2026-12-18T18:57:54Z",
+      "updated": "2026-12-18T18:57:54Z",
+      "authors": [
+        "Kilian Seibold",
+        "Sayak Ray"
+      ],
+      "categories": [
+        "quant-ph",
+        "cond-mat.quant-gas",
+        "cond-mat.stat-mech"
+      ],
+      "primary": "quant-ph",
+      "comment": "9 pages, 4 figures",
+      "url": "https://arxiv.org/abs/2612.31354",
+      "score": 15.97,
+      "group": "Physics"
+    },
+    {
+      "id": "2612.31353",
+      "title": "The generalized Landau paradigm for quasi-local algebras",
+      "summary": "We give a formulation of the generalized Landau paradigm for fusion category symmetries in $(1+1)$ dimensions in terms of representations of the algebra of symmetric observables. We introduce condensation representations and say that two representations belong to the same universality class if they are unitarily equivalent up to a factorizable automorphism after stabilization. For a simple rational quasi-local algebra admitting at least one condensation representation, we prove that the condensation algebra gives a bijection between the universality classes of condensation representations and Lagrangian algebras in the DHR category. Furthermore, every class contains the GNS representation of a unique gapped ground state of a uniformly bounded finite-range interaction, which we construct explicitly using commuting projections with positive weights. The main step in our proof shows that a simple rational quasi-local algebra admits a condensation representation if and only if it is bounded-spread isomorphic to a stabilized fusion spin chain. This allows us to realize every fusion category symmetry of a quantum field theory which admits a condensation representation as a stabilized anyon chain symmetry, up to bounded spread isomorphism. For the real-space algebra $\\mathfrak N$ of a nontrivial completely rational chiral conformal net, we show that the folded vacuum is a condensation representation of $\\mathfrak{N}\\otimes\\mathfrak{N}^{op}$, hence the latter net of algebras is bounded spread isomorphic to a stabilized fusion spin chain. Thus its universality class contains a gapped representative, although for the square-root fold the vacuum itself cannot be a gapped ground state for any nontrivial dynamics satisfying an exponential Lieb-Robinson bound.",
+      "published": "2026-12-18T18:56:00Z",
+      "updated": "2026-12-18T18:56:00Z",
+      "authors": [
+        "Corey Jones"
+      ],
+      "categories": [
+        "math-ph",
+        "cond-mat.str-el",
+        "hep-th",
+        "math.OA",
+        "math.QA"
+      ],
+      "primary": "math-ph",
+      "comment": "",
+      "url": "https://arxiv.org/abs/2612.31353",
+      "score": 18.97,
+      "group": "Physics"
+    },
+    {
+      "id": "2612.31327",
+      "title": "Regular black holes as exact vacuum solutions in mixed scalar-$f(R)$ gravity",
+      "summary": "Regular black holes are useful models to explore how singularities may be avoided. Establishing a theoretical framework in which these geometries are admitted as exact solutions is an important step towards understanding their dynamical properties. When interpreted within General Relativity, they usually require matter sectors specifically designed to support the chosen geometry. It is therefore of interest to explore whether such geometries can be supported entirely by the gravitational sector in modified theories of gravity. In this work, we construct mixed scalar-$f(R)$ theories for which some prescribed regular black-hole geometries are exact vacuum solutions. We analyse under which conditions the reconstruction can be carried out for the Hayward and Simpson-Visser geometries. It is found that for certain choices of the scalar potential, these reconstructions can be carried out satisfactorily for these metrics.",
+      "published": "2026-12-18T18:47:31Z",
+      "updated": "2026-12-18T18:47:31Z",
+      "authors": [
+        "Álvaro García-Cutillas",
+        "Ernesto Contreras",
+        "Pedro Bargueño"
+      ],
+      "categories": [
+        "gr-qc"
+      ],
+      "primary": "gr-qc",
+      "comment": "9 pages, 4 figures",
+      "url": "https://arxiv.org/abs/2612.31327",
+      "score": 15.95,
+      "group": "Physics"
+    },
+    {
+      "id": "2612.31319",
+      "title": "Fisher Information, the Quantum Geometric Tensor, and the Geometry of Pure States",
+      "summary": "This paper offers a quick introduction to the geometry underlying quantum information. We begin with the classical Fisher information matrix and its role in parameter estimation, then explain how quantum measurements lead to the quantum Fisher information and the quantum Cramér--Rao bound. We next study the quantum geometric tensor for families of pure states, showing how its real part defines the quantum metric while its imaginary part is related to the Berry curvature. These ideas are illustrated by a spin-\\(\\tfrac12\\) particle in a magnetic field. Finally, we discuss the relation between the quantum geometric tensor, the Fubini--Study metric, and Kähler geometry. Our aim is to provide a self-contained account that connects the mathematical structures of quantum information geometry with their physical meaning in measurement and state distinguishability.",
+      "published": "2026-12-18T18:43:59Z",
+      "updated": "2026-12-18T18:43:59Z",
+      "authors": [
+        "V. Lenzotti",
+        "R. Fioresi"
+      ],
+      "categories": [
+        "quant-ph",
+        "math-ph",
+        "math.DG"
+      ],
+      "primary": "quant-ph",
+      "comment": "",
+      "url": "https://arxiv.org/abs/2612.31319",
+      "score": 15.95,
+      "group": "Physics"
+    },
+    {
+      "id": "2612.31200",
+      "title": "A characterization of quantum logics admitting simultaneous extensions of states",
+      "summary": "Let $L$ be a quantum logic (an orthomodular poset), let $A$ and $B$ be Boolean subalgebras of $L$, and let $s_1$ and $s_2$ be states on $A$ and $B$, respectively. A state $s$ on $L$ extending both $s_1$ and $s_2$ can only exist if the pair $s_1,s_2$ is \\emph{well conditioned}, i.e.\\ $s_1(a)\\le s_2(b)$ whenever $a\\in A$, $b\\in B$ and $a\\le b$. We prove that every well-conditioned pair of states admits a simultaneous extension over $L$ if and only if $L$ is \\emph{$0$--$1$ distinguishing}, that is, for any $u,v\\in L$ with $u\\not\\le v$ there is a state $s$ on $L$ with $s(u)=1$ and $s(v)=0$. This settles a conjecture from our earlier work, where the sufficiency was established only for logics with a rich supply of two-valued states (equivalently, for set-representable logics). The proof reduces the finite case to Gale's supply--demand theorem for bipartite graphs, in which Hall's condition turns out to be exactly the well-conditioning, and passes to the general case by compactness of the state space. As a by-product we obtain a new proof of the classical Boolean result on simultaneous extensions of finitely additive measures.",
+      "published": "2026-12-18T17:35:12Z",
+      "updated": "2026-12-18T17:35:12Z",
+      "authors": [
+        "Dominika Burešová",
+        "Jan Ševic"
+      ],
+      "categories": [
+        "quant-ph",
+        "math-ph",
+        "math.LO"
+      ],
+      "primary": "quant-ph",
+      "comment": "",
+      "url": "https://arxiv.org/abs/2612.31200",
+      "score": 21.85,
+      "group": "Physics"
+    },
+    {
+      "id": "2612.31321",
+      "title": "Diffuse approximation of the Willmore energy via the Allen-Cahn first variation",
+      "summary": "In this paper, we establish a compactness theorem for sequences of solutions to the inhomogeneous Allen-Cahn equation with uniform bounds on the energy and the first variation. We show subsequential convergence of the associated diffuse varifolds to an integral varifold with square-integrable generalized mean curvature. Our analysis applies in arbitrary space dimension. By extending the result of Röger-Schätzle in dimensions $n=2,3$ to higher dimensions, we answer a modified conjecture of De Giorgi",
+      "published": "2026-12-18T18:45:07Z",
+      "updated": "2026-12-18T18:45:07Z",
+      "authors": [
+        "Mattia Freguglia",
+        "Marco Inversi"
+      ],
+      "categories": [
+        "math.AP"
+      ],
+      "primary": "math.AP",
+      "comment": "35 pages. Comments are welcome!",
+      "url": "https://arxiv.org/abs/2612.31321",
+      "score": 12.95,
+      "group": "Math"
+    },
+    {
+      "id": "2612.31284",
+      "title": "Local geometry of large deviations near the origin of random walks in random environment",
+      "summary": "We consider random walks in uniformly elliptic i.i.d. random environments on $\\mathbb Z^d$, $d\\ge2$. We establish that conical singularities at the origin of the large deviation rate functions, in the sense that their subdifferential has nonempty interior, arise for broad classes of ballistic random walks. Specifically, both the quenched and annealed rate functions have a conical singularity at the origin for (i) all nestling or marginal nestling ballistic random walks; (ii) all flat non-nestling environments under a mild non-degeneracy hypothesis, where flat means that the one-site law is supported on a distinguished $(2d-2)$-dimensional hyperplane; and (iii) all non-flat non-nestling environments. In the last case, the singularity is conical affine: both rate functions are affine along every ray in a neighborhood of the origin. For flat non-nestling environments, we prove, under mild conditions, that the annealed rate function is affine along a $(d-1)$-parameter family of rays issuing from the origin; the quenched and annealed rate functions coincide and are affine along a nontrivial segment issuing from the origin in every dimension $d\\ge2$ and along a $(d-1)$-parameter family of rays when $d\\ge4$. In contrast, in dimension $d=2$, we prove that for every non-flat non-nestling environment $I_q(x)>I_a(x)$ throughout a punctured neighborhood of the origin. This distinction gives probabilistic significance to the flat--non-flat dichotomy. Finally, whenever a nondegenerate annealed central limit theorem with zero centering holds, both rate functions are differentiable at the origin. This includes isotropic uniformly elliptic i.i.d. environments at low disorder in dimension $d\\ge3$. The starting point for the non-nestling proofs is the identification of a trapping mechanism which dominates the large deviations at $0$.",
+      "published": "2026-12-18T18:24:25Z",
+      "updated": "2026-12-18T18:24:25Z",
+      "authors": [
+        "Alejandro F. Ramírez",
+        "Leonardo Rolla",
+        "Christophe Sabot",
+        "Weile Weng"
+      ],
+      "categories": [
+        "math.PR"
+      ],
+      "primary": "math.PR",
+      "comment": "67 pages, 1 figure",
+      "url": "https://arxiv.org/abs/2612.31284",
+      "score": 15.92,
+      "group": "Math"
+    },
+    {
+      "id": "2612.31224",
+      "title": "Brauer's Problem 41 and character conductors",
+      "summary": "Let $χ$ be an irreducible complex character of a finite group $G$, and let $p$, $q$ and $r$ be distinct primes. Suppose that $χ$ takes irrational values in at least two of the three fields $\\mathbb{Q}(\\sqrt{\\pm qr})$, $\\mathbb{Q}(\\sqrt{\\pm pr})$ and $\\mathbb{Q}(\\sqrt{\\pm pq})$, where the sign under each square root is fixed. Then $G$ has an element of order $pqr$. This gives a direct elementary proof of an affirmative answer to Brauer's Problem 41, a long-standing question posed in 1963. More generally, let $\\mathbb{Q}(χ)$ be the field of values of $χ$ and let $c(χ)$ be its conductor. If $K$ is a subfield of $\\mathbb{Q}(χ)$ and $[K:\\mathbb{Q}]$ is a power of a prime, then $G$ has an element whose order is the conductor of $K$. Every positive divisor of $c(χ)$ with at most six distinct prime divisors is also the order of an element of $G$. In particular, Feit's well-known conjecture of 1967 that $G$ has an element of order $c(χ)$ holds if $c(χ)$ has at most six distinct prime divisors. This paper also proves Feit's conjecture if the Galois group of $\\mathbb{Q}(χ)$ over $\\mathbb{Q}$ has at most one noncyclic Sylow subgroup.",
+      "published": "2026-12-18T17:50:24Z",
+      "updated": "2026-12-18T17:50:24Z",
+      "authors": [
+        "Baoyu Zhang"
+      ],
+      "categories": [
+        "math.GR",
+        "math.NT",
+        "math.RT"
+      ],
+      "primary": "math.GR",
+      "comment": "The manuscript presents a direct proof for Brauer's Problem 41 in less than one page",
+      "url": "https://arxiv.org/abs/2612.31224",
+      "score": 15.87,
+      "group": "Math"
+    },
+    {
+      "id": "2612.31211",
+      "title": "Topology of spatiotemporal trajectories",
+      "summary": "Persistent homology (PH) is a tool in topological data analysis which describes the shape of data sets at multiple scales. While PH has been hugely successful, its applications have typically focused on static spatial behavior of natural systems. For real world applicability, it is often essential for data analytic tools to capture, simultaneously, dynamic and spatial behavior. Here we leverage recent theoretical developments in computational algebra and topology to implement a 3-parameter extension to PH that provides a comprehensive fingerprint of spatiotemporal data sets. We develop a sparse representation of spatiotemporal persistence landscapes based on minimal presentations and Gröbner bases, and extend the framework to forest clouds to accommodate branching trajectories. We illustrate this fingerprint on a range of synthetic examples, showing that it distinguishes subtle temporal behaviors that remain invisible to static methods. We then show how the fingerprint can be used in a machine learning context, to infer parameters of simulated swarm data from an agent-based model, improving predictive performance compared to single-parameter PH. Finally, we demonstrate its utility on real-world data by capturing the emergence of a sphere-like void in cell-tracking data of C. elegans embryogenesis.",
+      "published": "2026-12-18T17:41:23Z",
+      "updated": "2026-12-18T17:41:23Z",
+      "authors": [
+        "Katherine Benjamin",
+        "Oliver Gäfvert",
+        "Hamid Rahkooy",
+        "Silviana Amethyst",
+        "Heather A. Harrington"
+      ],
+      "categories": [
+        "math.AT",
+        "math.AG",
+        "nlin.AO",
+        "q-bio.QM",
+        "stat.ML"
+      ],
+      "primary": "math.AT",
+      "comment": "32 pages, 6 figures, 2 tables",
+      "url": "https://arxiv.org/abs/2612.31211",
+      "score": 18.86,
+      "group": "Math"
+    },
+    {
+      "id": "2612.31164",
+      "title": "A sharp dimension bound for the space of Lipschitz harmonic functions on a vertex-transitive graph",
+      "summary": "Kleiner gave a new proof of Gromov's theorem on groups of polynomial growth by demonstrating directly that the space of Lipschitz harmonic functions on an infinite finitely generated group of polynomial growth contains nonconstant functions and is finite-dimensional. In this paper, adapting some ideas of Ozawa, we present a new and shorter proof of Kleiner's finite-dimensionality theorem. For a vertex-transitive graph $Γ$ of weakly polynomial growth of degree $d$, our proof gives the optimal bound $\\dim \\mathcal{H}_{\\operatorname{Lip}}(Γ) \\le d+1$, while Kleiner's original argument gives only an exponential bound.",
+      "published": "2026-12-18T17:09:30Z",
+      "updated": "2026-12-18T17:09:30Z",
+      "authors": [
+        "Sean Eberhard",
+        "Freddie Manners"
+      ],
+      "categories": [
+        "math.GR",
+        "math.CO",
+        "math.PR"
+      ],
+      "primary": "math.GR",
+      "comment": "11 pages",
+      "url": "https://arxiv.org/abs/2612.31164",
+      "score": 15.82,
+      "group": "Math"
+    },
+    {
+      "id": "2612.31148",
+      "title": "Beyond DeepLOB: Novel Deep Learning Architectures for Mid-Price Prediction of Limit Order Book",
+      "summary": "The prediction of short-term mid-price movements from the limit order book (LOB) data is a central problem in market microstructure. DeepLOB, a widely used reference architecture, processes LOB features through a shared convolutional pathway, without separate normalization of price and volume information, explicit conditioning on the instantaneous market state, or attention-based temporal aggregation. This paper investigates three novel architectures, each targeting one of these characteristics. Price volume separated LOB (PVSLOB) separates price, volume and derived features into independent streams with stream-specific normalization. Volatility gated LOB (VGLOB) conditions the learned representation on bid--ask spread and order book imbalance through feature-wise linear modulation. Sparse attention LOB (SAL) introduces sparse self-attention between the DeepLOB backbone and its recurrent layer. All models are evaluated on the FI-2010 dataset under a common protocol using seven training days, a three-day test set, prediction horizons of 10, 50 and 100 events, and three random seeds. We identify the models that perform the best across the three horizons. PVSLOB achieves the highest Macro-F1 of $92.41 \\pm 0.12$ at the 100-event horizon, compared with $89.18 \\pm 0.94$ for the baseline, while VGLOB achieves the largest improvement at the 10-event horizon.",
+      "published": "2026-12-18T16:56:19Z",
+      "updated": "2026-12-18T16:56:19Z",
+      "authors": [
+        "Sreraman Muralidharan"
+      ],
+      "categories": [
+        "cs.LG",
+        "q-fin.CP",
+        "q-fin.TR"
+      ],
+      "primary": "cs.LG",
+      "comment": "",
+      "url": "https://arxiv.org/abs/2612.31148",
+      "score": 12.8,
+      "group": "Econ"
+    },
+    {
+      "id": "2612.30728",
+      "title": "Building AI Agents for Nonstationary Environments in Finance and Beyond",
+      "summary": "Many systems that learn to make a sequence of decisions by trial and error are built on the assumption that the world they act in does not change over time. Real data, such as stock market prices, routinely break this assumption. A common view is that a learner facing a changing world should update its beliefs as quickly as possible. We show that this view is incomplete: the right choice depends on whether the changes alter which decision is best, or only how good each decision is. We study this question in two settings. In a small simulated maze where the amount of randomness drifts over time but the best route never changes, cautious learners that average over long histories make the fewest costly mistakes, while fast-adapting learners make the most. In about eight and a half years of daily prices of a widely traded fund that follows five hundred large American companies, where the best decision does appear to change over time, the cautious learners lose money and only the learners that keep adapting earn a positive return. One of these adaptive learners is a new method we propose. It summarizes the recent behavior of the environment with a compact matrix factorization, keeps that summary consistent from one day to the next so that it does not jump around, and adds a measure of how much the recent behavior departs from the summary. In the fund application, it gained about twenty-two percent and had the smallest peak-to-trough loss of all strategies tested, although simply buying and holding the fund earned more. The results suggest a simple question practitioners can ask before choosing a learning method: does the change in my data reverse which action is best?",
+      "published": "2026-12-18T13:26:32Z",
+      "updated": "2026-12-18T13:26:32Z",
+      "authors": [
+        "Irene Aldridge"
+      ],
+      "categories": [
+        "econ.EM",
+        "cs.GT",
+        "eess.SY",
+        "q-fin.PM"
+      ],
+      "primary": "econ.EM",
+      "comment": "17 pages",
+      "url": "https://arxiv.org/abs/2612.30728",
+      "score": 17.01,
+      "group": "Econ"
+    },
+    {
+      "id": "2612.30542",
+      "title": "FNUG: Factor-Neutral Update Gating for Anchored Option Hedging",
+      "summary": "Daily option chains contain rich cross-sectional information, but classical delta-vega hedges summarize the market through only a few local sensitivities. Neural policies can exploit the broader quote set, but unconstrained policies may overtrade and depart from classical delta-vega controls. We propose Factor-Neutral Update Gating (FNUG), which learns controlled hedge-set updates around a least-squares delta-vega hedge (LSDeltaVega) from irregular sets of observed option-chain quotes. The learned quote-set state enters only through a bounded adjustment, projected toward the delta-vega null space and scaled by a trust gate. The objective penalizes both tail loss and anchor-relative underperformance, keeping the learned update accountable to the classical hedge. We evaluate FNUG on daily S&P 500 Index (SPX) option data from 2018-2025, using observed marks, spreads, and transaction costs across three liability families, cost levels, and random seeds. In the primary at-the-money (ATM) call setting, FNUG reduces $\\mathrm{CVaR}_{95}$ relative to LSDeltaVega by 16.9%, a gain that remains significant under a paired moving-block bootstrap. The same bootstrap test supports improvement over the plain anchored-residual QiaoResidual-LS baseline. Across all 27 liability-cost-seed settings, FNUG has lower $\\mathrm{CVaR}_{95}$ than LSDeltaVega. Against the strongest fixed implied-volatility (IV) grid comparator, IVGrid-HedgeSet, FNUG has lower $\\mathrm{CVaR}_{95}$ in 22/27 matched evaluations, with an average $\\mathrm{CVaR}_{95}$ difference of -0.0064 across matched settings. In the primary setting, FNUG also has lower trading cost and turnover than IVGrid-HedgeSet. Overall, the results support factor-neutral gated updating as a way to reduce hedging tail risk without relaxing classical delta-vega control.",
+      "published": "2026-12-18T11:33:37Z",
+      "updated": "2026-12-18T11:33:37Z",
+      "authors": [
+        "Tenghan Zhong",
+        "Yuxuan Ouyang",
+        "Keyuan Wu"
+      ],
+      "categories": [
+        "q-fin.RM",
+        "q-fin.CP",
+        "stat.ML"
+      ],
+      "primary": "q-fin.RM",
+      "comment": "9 pages, 3 figures, 5 tables. Published in ACM ICAIF '26. Code available at https://github.com/TenghanZhong/Fnug_code",
+      "url": "https://arxiv.org/abs/2612.30542",
+      "score": 12.35,
+      "group": "Econ"
+    },
+    {
+      "id": "2612.30107",
+      "title": "When Shared Inputs Prevent Heavy Tails from Slowing Model Selection: A Minimax Separation",
+      "summary": "Selecting among models with similar performance can require many evaluations, especially when rare large losses affect their ranking. We study how evaluating models on common inputs changes the optimal rate of selection by Expected Shortfall (ES), the average loss over a fixed upper-tail fraction, and what remains achievable from independent evaluations. For $K$ candidates and one reference, we characterize model selection under synchronized evaluation on common inputs and independent evaluation, using the same marginal loss distributions and $n$ observations per model. The reference loss has a bounded $p$th moment, with $1<p<2$, while differences between candidate and reference losses on the same input have uniformly bounded $L^r$ norms, with $2\\le r\\le\\infty$. Over this class with fixed moment bounds, we establish matching minimax rates for expected simple regret, defined as the expected ES gap between the selected candidate and the best candidate. The rates are $\\sqrt{\\log K/n}$ under synchronized evaluation and $(\\log K/n)^{γ(p,r)}$ under independent evaluation, where $γ(p,r)=p(1-1/r)/(p+2-2p/r)<1/2$. The slower minimax rate under independent sampling persists with bounded loss differences, even when the reference distribution and all population quantiles at the ES level are known. In controlled experiments, we compare how many evaluations are needed to select the best model with the same accuracy. As models become closer in tail risk, this number grows faster with independent samples than with shared inputs. On held-out medical claims, synchronization raises correct-selection probability from $0.144$ to $0.831$ at equal cost. We also find gains on language model benchmarks and in selecting SPX option hedges. These results guide evaluation design: coordinating inputs across models can reduce the budget needed to achieve a given expected ES gap from the best candidate.",
+      "published": "2026-12-18T06:02:24Z",
+      "updated": "2026-12-18T06:02:24Z",
+      "authors": [
+        "Tenghan Zhong"
+      ],
+      "categories": [
+        "stat.ML",
+        "cs.LG",
+        "math.ST",
+        "q-fin.RM"
+      ],
+      "primary": "stat.ML",
+      "comment": "Accepted at ICLR 2027. 39 pages, 3 figures",
+      "url": "https://arxiv.org/abs/2612.30107",
+      "score": 16.39,
+      "group": "Econ"
+    },
+    {
+      "id": "2612.29770",
+      "title": "The Verified Limit Order Book: Formal Proofs, New-Zero Extraction Tax, and Asynchronous Shells for Market Simulation",
+      "summary": "Errors in limit order book reconstruction, such as stale queue positions or incorrect cached volumes, can distort simulated fills. We present the Verified Market Simulator (VMS), a formally verified engine that reconstructs the book and tracks the queue position of every resting order from historical order-by-order data. The engine is developed in Rocq and extracted to OCaml 5. We prove that its size-augmented AVL queues refine a functional list specification over whole message traces, with identical queue-position deltas. The proofs establish book-invariant preservation and price-level time priority. A verified runtime guard rejects invalid messages. The Rocq proofs are axiom-free. Extraction relies on trusted mappings to native OCaml primitives. On a full-depth AAPL trace of 5.58 million messages, the extracted tree engine produced bit-for-bit identical books and used 0.98 times the CPU time of a hand-written OCaml engine with the same design. Extraction added 6-8% to the list engine's CPU time, and the runtime guard added 29% to the extracted tree engine's CPU time. The unguarded extracted tree engine used 0.88 times the CPU time of the fastest correct hand-written list engine on the same trace. The results distinguish code-generation overhead from the costs of input validation and the gains from replacing linear queue scans with logarithmic tree operations.",
+      "published": "2026-12-17T23:07:53Z",
+      "updated": "2026-12-17T23:07:53Z",
+      "authors": [
+        "Alexander Litchev",
+        "Michael Okeke",
+        "Maksymilian Sieklinksi",
+        "Nick Firoozye",
+        "Philip Treleaven"
+      ],
+      "categories": [
+        "q-fin.TR",
+        "cs.CE",
+        "cs.LO"
+      ],
+      "primary": "q-fin.TR",
+      "comment": "54 pages, 8 figures, 11 tables. Includes a 31-page main paper and two supplements on systems architecture (13 pages) and formal proofs (10 pages)",
+      "url": "https://arxiv.org/abs/2612.29770",
+      "score": 11.32,
+      "group": "Econ"
+    },
+    {
+      "id": "2612.29093",
+      "title": "AFPA: Alternating FBSDE--PINN Algorithm for Structural Carbon Allowance Pricing",
+      "summary": "Structural models of emission trading systems determine the price of a carbon allowance based on market fundamentals, such as electricity demand, fuel prices, and cumulative emissions. Because the emission rate depends on the allowance price via the merit order of power generation, the allowance price is the solution to a fully coupled forward--backward stochastic differential equation (FBSDE). Equivalently, it solves a nonlinear, degenerate parabolic partial differential equation (PDE) in several state variables with a discontinuous terminal condition. Grid-based solvers suffer from the curse of dimensionality, and standard physics-informed neural networks (PINNs) tend to overshoot and undershoot near the terminal discontinuity. We propose an Alternating FBSDE--PINN Algorithm (AFPA) that uses two representations of the same pricing problem. The PINN enforces the local differential form of the PDE, and a deep FBSDE solver simulated by Monte Carlo provides pathwise estimates based on the probabilistic representation. These two neural networks are alternately trained and coupled through mutual consistency terms. In particular, the Monte Carlo estimates enter the PINN loss as a probabilistic consistency regularization, and we show that Monte Carlo noise in these estimates does not bias the minimizer of the expected regularization term. Collocation points concentrated near the discontinuity and an exact boundary condition at the emission cap complete the method. Numerical experiments on fully coupled benchmark FBSDEs with known solutions show that the Monte Carlo supervision reduces the PINN error at the initial state and along the trajectories by a factor of up to five, and that each coupling direction improves the receiving network when the emitting network is the more accurate one.",
+      "published": "2026-12-17T16:38:54Z",
+      "updated": "2026-12-17T16:38:54Z",
+      "authors": [
+        "Erwan Chartier",
+        "Matthias Ehrhardt"
+      ],
+      "categories": [
+        "q-fin.CP",
+        "q-fin.MF"
+      ],
+      "primary": "q-fin.CP",
+      "comment": "19 pages, 4 tables",
+      "url": "https://arxiv.org/abs/2612.29093",
+      "score": 12.28,
+      "group": "Econ"
+    },
+    {
+      "id": "2612.27852",
+      "title": "Beyond Numerical Accuracy: Assessing the Temporal Resolution of LLM Recall in Government Bond Yields",
+      "summary": "Large language models (LLMs) used for forecasting and backtesting on historical financial data may already contain the outcomes, creating look-ahead bias. Recall probes assess this risk by querying a model for past values and scoring numerical error. For slowly moving series, however, a small error does not show that the answers track short-term movements, because interpolation between weekly values is already accurate. We propose the Resolution-Calibrated Recall Test (RCRT). From a single set of daily answers, RCRT removes the variation explained by specified annual, monthly, or weekly reconstructions from both the answers and the reference series, then estimates the regression slope of the answer residuals on the reference residuals with a block-bootstrap interval. We apply RCRT to ten-year government bond yields from four countries across eight models. Claude Opus 4.5 achieves the same median absolute error on U.S. and Japanese yields (1.0 bp), yet its residual slope beyond weekly reconstructions is 0.65 [0.46, 0.80] for the United States versus -0.03 [-0.11, 0.05] for Japan. For each of the three closed models, this slope is largest for U.S. yields, even relative to German and French yields with comparable variation beyond weekly reconstructions. The five open-weight models reach only coarser tiers or show no detection, and the U.S.-Japan contrast replicates on disjoint dates for the two closed models tested. Numerical accuracy alone can therefore conceal how finely a model's answers track a series; backtests relying on daily movements should test recall at that scale separately for each series and model.",
+      "published": "2026-12-17T03:49:25Z",
+      "updated": "2026-12-17T03:49:25Z",
+      "authors": [
+        "Yuki Oda",
+        "Kiyoshi Izumi"
+      ],
+      "categories": [
+        "cs.CL",
+        "q-fin.GN"
+      ],
+      "primary": "cs.CL",
+      "comment": "52 pages, 6 figures, 40 tables. Includes supplementary information",
+      "url": "https://arxiv.org/abs/2612.27852",
+      "score": 11.21,
+      "group": "Econ"
+    },
+    {
+      "id": "2612.26143",
+      "title": "Sequential Admission and Predictive Participation of Symbolic Rules in Self-Evolving Agents under Delayed Feedback",
+      "summary": "When a self-evolving forecasting agent proposes a new symbolic rule, the holding-period return labels required to validate it have not yet settled. When should the rule be formally admitted, and how much may it participate during probation? We propose Martingale-CEGAR, decoupling reversible probationary weight from formal structural commitment. Candidates accumulate evidence across interleaved substreams matching the minimum causal settlement lag, latch daily, and commit at five-day decision boundaries. Absolute admission (CalAbs) tests cross-sectional ranking skill; same-stream joint admission (CalIUT) further requires paired rank gain over the parent on the same substream and step. Under explicit conditional-null assumptions on realized effective scores, we bound both online formal-promotion FDR (and time-uniform SupFDR) and the expected true-null shadow weight ratio at any pre-specified time and asset. In historical replays on CSI 300 and CSI 500 constituents, promotions occur in both pools under CalAbs, whereas all four BalancedIUT joint-gating paths record zero promotions. On CSI 500 under CalAbs, CART and LLM proposers promote 18 and 20 nodes over the full trajectory including warmup, achieving formal non-root participation in 393 and 357 of 432 evaluation epochs. The LLM proposer attains a five-day RankIC higher by 0.00092 and a full-sample Net Sharpe ratio lower by 0.0120. Across both pools and three historical windows, all six paired 95% confidence intervals for proposer Net Sharpe differences span zero, as do intervals comparing downstream deep-tail free-boundary exits against the matched no-risk baseline.",
+      "published": "2026-12-16T08:38:49Z",
+      "updated": "2026-12-16T08:38:49Z",
+      "authors": [
+        "Weiran Zhao",
+        "Ting Gao"
+      ],
+      "categories": [
+        "stat.AP",
+        "q-fin.CP",
+        "q-fin.ST",
+        "stat.ML"
+      ],
+      "primary": "stat.AP",
+      "comment": "41 pages, 5 figures, 25 tables (10 main, 15 appendix)",
+      "url": "https://arxiv.org/abs/2612.26143",
+      "score": 12.61,
+      "group": "Econ"
+    },
+    {
+      "id": "2612.26053",
+      "title": "Equilibrium Prices in Heterogeneous Financial Markets: A Free Energy Approach",
+      "summary": "We model a financial market as a population of agents heterogeneous in holdings, valuations, and types, coupled through a single market-clearing price. One free energy sets the trading utility against the entropy of the population and adds three pulls on valuations, chartist, fundamental and herd. Every market in the paper follows from it by freezing components of the population. Freezing the valuation law and the type law reduces it to the free energy of trading. Under the clearing price the dynamics descends this free energy without the cost of the holdings, and it can rest only at a unique statistical equilibrium, the Boltzmann law, in which the holdings spread around the optimal ones. With CARA--Gaussian utility the equilibrium price is the responsiveness-weighted average valuation, discounted by the supply. Freezing the valuation law alone lets the type law move as well, and the dynamics can then rest only at logit fixed points over types. We prove that these equilibria exist for every herd weight. The herd and chartist pulls can make the equilibrium multiple, and we show that in two camps, once they outweigh the responsiveness and the entropy, the market can have two stable equilibria, a bull and a bear.",
+      "published": "2026-12-16T07:25:58Z",
+      "updated": "2026-12-16T07:25:58Z",
+      "authors": [
+        "Carlos García-Azpeitia"
+      ],
+      "categories": [
+        "math.DS",
+        "math.AP",
+        "math.PR",
+        "q-fin.MF"
+      ],
+      "primary": "math.DS",
+      "comment": "",
+      "url": "https://arxiv.org/abs/2612.26053",
+      "score": 15.51,
+      "group": "Econ"
+    },
+    {
+      "id": "2612.25119",
+      "title": "Pareto Optimality for Distortion Risk Measures Beyond Risk Aversion",
+      "summary": "This paper studies Pareto-optimal risk sharing under distortion risk measures beyond universal risk aversion. In a general constrained framework, we identify conditions under which every Pareto-optimal allocation can be supported by weighted-sum optimization, covering both risk-averse and risk-seeking agents. For two agents, we develop an alternative formulation based on constrained optimization. Under homogeneous preferences, we show that convexity of the resulting frontier ensures that imposing equality of individual risk assessments does not increase the infimum of their sum. We identify settings in which convexity arises beyond conventional assumptions on risk preferences, with explicit characterizations for risk sharing with Value-at-Risk and for Bernoulli aggregate risks. We also provide an analytical counterexample showing that convexity may fail even when both agents use the same smooth and strictly increasing distortion function. Our results highlight the interplay between risk preferences, feasibility constraints and the distribution of the aggregate loss in shaping the Pareto frontier.",
+      "published": "2026-12-15T18:52:52Z",
+      "updated": "2026-12-15T18:52:52Z",
+      "authors": [
+        "Mario Ghossoub",
+        "Qinghua Ren",
+        "Ruodu Wang"
+      ],
+      "categories": [
+        "q-fin.RM",
+        "econ.TH"
+      ],
+      "primary": "q-fin.RM",
+      "comment": "",
+      "url": "https://arxiv.org/abs/2612.25119",
+      "score": 11.46,
+      "group": "Econ"
+    }
+  ]
+}

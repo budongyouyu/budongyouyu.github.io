@@ -3,6 +3,28 @@
   "publications": [
     {
       "workflow": "arxiv-daily",
+      "runId": "20261221_152105",
+      "slug": "arxiv-2026-12-21",
+      "category": "arxiv",
+      "date": "2026-12-21",
+      "file": "arxiv/2026-12-21.md",
+      "title": "2026-12-21 arXiv 研究热度与论文导读｜今日 arXiv：量子涨落、随机几何与金融 AI 新进展",
+      "cover": "/assets/published/arxiv-daily/2026-12-21/cover.svg",
+      "publishedAt": "2026-12-21T07:21:05.341Z",
+      "bundle": "plugins/workflows/arxiv/outbox/20261221_152105",
+      "checks": {
+        "papers": 20,
+        "groups": {
+          "Math": 5,
+          "Physics": 5,
+          "Econ": 10
+        },
+        "heatNode": "2026-12-18",
+        "heatFields": 7
+      }
+    },
+    {
+      "workflow": "arxiv-daily",
       "runId": "20261220_142553",
       "slug": "arxiv-2026-12-20",
       "category": "arxiv",
@@ -124,5 +146,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-20T06:25:53.900Z"
+  "updatedAt": "2026-12-21T07:21:05.342Z"
 }
