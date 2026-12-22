@@ -2,6 +2,25 @@
   "schemaVersion": 1,
   "publications": [
     {
+      "workflow": "market-quant",
+      "runId": "20261222_235059",
+      "slug": "market-2026-12-22",
+      "category": "market",
+      "date": "2026-12-22",
+      "file": "market/2026-12-22.md",
+      "title": "2026-12-22 市场量化日报｜指数收跌但广度尚可，市场仍在寻找方向",
+      "cover": "/assets/published/market-quant/2026-12-22/cover.svg",
+      "publishedAt": "2026-12-22T15:50:59.240Z",
+      "bundle": "plugins/workflows/market-quant/outbox/20261222_235059",
+      "checks": {
+        "dataDate": "2026-12-22",
+        "sources": 3,
+        "symbols": 14,
+        "regime": "中性偏强",
+        "score": 61.2
+      }
+    },
+    {
       "workflow": "arxiv-daily",
       "runId": "20261222_153832",
       "slug": "arxiv-2026-12-22",
@@ -21,25 +40,6 @@
         },
         "heatNode": "2026-12-21",
         "heatFields": 7
-      }
-    },
-    {
-      "workflow": "market-quant",
-      "runId": "20261222_015302",
-      "slug": "market-2026-12-22",
-      "category": "market",
-      "date": "2026-12-22",
-      "file": "market/2026-12-22.md",
-      "title": "2026-12-22 市场量化日报｜指数窄幅整理，结构分化延续",
-      "cover": "/assets/published/market-quant/2026-12-22/cover.svg",
-      "publishedAt": "2026-12-21T17:53:02.864Z",
-      "bundle": "plugins/workflows/market-quant/outbox/20261222_015302",
-      "checks": {
-        "dataDate": "2026-12-21",
-        "sources": 3,
-        "symbols": 14,
-        "regime": "中性偏强",
-        "score": 64
       }
     },
     {
@@ -187,5 +187,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-22T07:38:32.529Z"
+  "updatedAt": "2026-12-22T15:50:59.241Z"
 }
