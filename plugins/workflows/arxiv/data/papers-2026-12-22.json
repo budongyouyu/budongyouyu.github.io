@@ -1,0 +1,860 @@
+{
+  "date": "2026-12-22",
+  "generatedAt": "2026-12-22T15:38:14",
+  "pool": 40,
+  "perGroup": 5,
+  "groups": {
+    "Math": [
+      {
+        "id": "2612.34790",
+        "title": "Topological Realization, Ray-Knight Compactification, and Branch-Point Obstructions for Pseudofinite Reversible Markov Chains",
+        "summary": "Aldous conjectured that the measure-theoretic limits of sequences of finite reversible Markov chains without $L^2$-cutoff, constructed by Towsner (Electron. J. Probab., 2015), admit a natural complete separable metrization -- such as the time-weighted $L^2$ transition-density metric $d(x_1,x_2) = (\\int_0^\\infty \\int (\\hat{p}_t(x_1,y)-\\hat{p}_t(x_2,y))^2 e^{-t}\\,dπ(y)\\,dt)^{1/2}$ -- making the limiting Markov process Feller. We give a complete structural resolution of this conjecture. First, we prove the spectral identity $d(x_1,x_2)^2 = \\sum_{i\\in I} (ν_i(x_1)-ν_i(x_2))^2/(1-2\\lnλ_i)$ and show that $\\mathbb{E}[d^2]=\\infty$ for all admissible log-power spectra $λ_i = e^{-A(\\ln(i+1))^p}$ ($p>1$), realized by explicit irreducible finite reversible chains with uniform stationary distributions. No chain-independent measurable weight $w(t)>0$ yields $\\sum_{i\\in I} c_i < \\infty$ universally, whereas $w^*(t) = e^{-t}\\min(1, G(2t)^{-2})$ succeeds universally with the sharp bound $\\sum_{i\\in I} c_i \\le 1/4$. Second, without $L^\\infty$ eigenfunction bounds, we construct an unconditional Ray-Knight compactification $(K,d_K,μ)$ via Gelfand duality on a separable resolvent-invariant commutative $C^*$-algebra, yielding a Ray semigroup $(P_t)_{t\\ge 0}$ on $K$ whose non-branching set $K_0$ is a $G_δ$ Polish space of full $μ$-measure carrying a Borel right process. Third, the literal Feller conjecture fails in general: an explicit reversible two-hub weighted star exhibits a Ray branch point $z \\in K\\setminus K_0$ and admits no locally compact Hausdorff $C_0$-Feller realization. We establish exact necessary and sufficient criteria for $C(K)$-Feller continuity, prove a strict regularity hierarchy, and compare $d_{w^*}$, bounded rescalings $d_ψ$, and $d_K$.",
+        "published": "2026-12-21T13:38:03Z",
+        "updated": "2026-12-21T13:38:03Z",
+        "authors": [
+          "Jianrui Zhang"
+        ],
+        "categories": [
+          "math.PR",
+          "math.FA"
+        ],
+        "primary": "math.PR",
+        "comment": "33 pages, 6 figures. Companion Lean 4.36.0 formalization (7 modules, 134 theorems, zero sorry, standard axioms only) and figure-generation code available at https://github.com/JianruiZhang/aldous-markov-chain-compactification. Developed with substantial AI assistance; released as an open preprint and formal artifact with no plans for traditional journal submission",
+        "url": "https://arxiv.org/abs/2612.34790",
+        "score": 18.0,
+        "group": "Math"
+      },
+      {
+        "id": "2612.34768",
+        "title": "The planar Michie-King evolution below critical mass",
+        "summary": "We extend the global existence result announced by Bors and Stańczy for the classical Michie-King evolution (Commun. Math. Phys. 382 (2021), 1243-1262, Theorem 7.1). On a smooth bounded planar domain we impose a Dirichlet gravitational potential and zero normal particle flux. For bounded nonnegative initial data of mass $M<8πθ$, where $θ$ is the temperature, we give a complete existence proof for $N=1$ and extend the result to the coefficient $N=P'(n/θ)$ proposed in the same paper. In each case we obtain a uniform bound in time and prove uniqueness among bounded weak solutions whose density gradients are square-integrable on every finite time interval. The two equations share a free energy, but their diffusivities vanish at different rates at vacuum. A second entropy controls the unweighted density gradient. We derive an exact dissipation identity and prove strong convergence of a parabolic relaxation as the two regularization parameters vanish independently. Every trajectory is relatively compact in $L^2$, and each limit point at large times has zero flux.",
+        "published": "2026-12-21T13:27:43Z",
+        "updated": "2026-12-21T13:27:43Z",
+        "authors": [
+          "Robert Stańczy",
+          "Dorota Bors"
+        ],
+        "categories": [
+          "math.AP",
+          "math-ph"
+        ],
+        "primary": "math.AP",
+        "comment": "",
+        "url": "https://arxiv.org/abs/2612.34768",
+        "score": 20.99,
+        "group": "Math"
+      },
+      {
+        "id": "2612.34641",
+        "title": "Non-Reconstruction for Every Common Boolean Gate on the Noisy Two-Dimensional Grid",
+        "summary": "An unbiased bit is broadcast through the directed two-dimensional triangular grid, where every edge is an independent binary symmetric channel with crossover probability $δ\\in(0,1/2)$, every interior vertex applies one common deterministic two-input Boolean rule, and the complete row at depth $k$ is observed. Makur, Mossel, and Polyanskiy conjectured non-reconstruction for every common rule at every positive noise level and settled AND and XOR. Bresler, Guo, and Polyanskiy proved non-reconstruction for all common rules at sufficiently small positive noise, leaving the full interval $0<δ<1/2$ open because local channel degradation does not automatically induce noise monotonicity in nonlinear gate networks. This paper resolves the conjecture across $0<δ<1/2$ and establishes explicit quadratic-in-$δ$ exponential complete-row total-variation decay for the remaining nonlinear classes (implication and NAND/NOR). Conceptually, algebraic normal form partitions nonlinear common gates into homogeneous, spatial, and temporal monotone phases, unifying the proofs via dissipation modulo local transport. Constructively, we bypass noise monotonicity by proving contraction directly at every $δ\\in(0,1/2)$. An orientation-sensitive interface metric with two-bit boundary resets yields rate $1-2δ^2$ for implication, while a linear-in-$δ$ rank-three integer energy paired with one quadratic coboundary and sequential three-stage boundary coupling yields rate $1-δ^2$ for NAND and NOR. Finally, exact cyclic-word obstructions prove that rank three, linear noise dependence, and $O(δ^2)$ coercive drift are sharp within the class of uniformly bounded $u$-only cyclic Lyapunov potentials.",
+        "published": "2026-12-21T12:18:28Z",
+        "updated": "2026-12-21T12:18:28Z",
+        "authors": [
+          "Rick Fritschek",
+          "Rafael F. Schaefer"
+        ],
+        "categories": [
+          "cs.IT",
+          "math.PR"
+        ],
+        "primary": "cs.IT",
+        "comment": "22 pages, 3 figures, 9 tables",
+        "url": "https://arxiv.org/abs/2612.34641",
+        "score": 17.89,
+        "group": "Math"
+      },
+      {
+        "id": "2612.34627",
+        "title": "Topology of the moduli spaces $M_{\\ell}(S^n)$ and $\\overline{M}_{\\ell}(S^n)$",
+        "summary": "Let $M_\\ell(S^n)$ be the space of $\\ell$ distinct labeled points on $S^n$ modulo the full Möbius group. For $n\\le\\ell-2$ it is a rank-truncated slice of the positive semidefinite (PSD) cone minus a union of exposed faces, hence contractible in the stable range $n\\ge\\ell-2$; for $n=\\ell-3$ its rational $H^*_c$ is $Q^{(\\ell-2)!}$ in degree $\\ell-3$ and $Q$ in top degree. For the $S_\\ell$-action we build a symmetric Deligne--Mumford-type quartet compactification $\\overline{M}_\\ell(S^n)$ from four-point Möbius invariants, contractible in the stable range, with boundary covered by products of smaller ones and the nerve of the space of phylogenetic trees; so the middle group is the sign-twisted Whitehouse module. Balanced configurations give Euler characteristics of all permutation-fixed loci; we also find those of constant-span strata and the cohomology for $n=\\ell-4$, without Poincaré duality (no rational fundamental class need exist). For $n<\\ell-2$, $H^*(\\overline{M}_\\ell(S^n);Q)$ is governed by the spaces $K_{n,d}$ of trace-one PSD forms of rank $\\le n$, whose cohomology rings and $O(d)$-action we find. For $n\\equiv2,3\\pmod4$ we find it for all $\\ell$ as an $S_{\\ell-1}$-module via rooted forests decorated by Gram classes of $K_{n,d}$; an implicit exponential generating function gives all Betti numbers; each degree is a free FI-module, finitely generated iff $n$ is odd. For $n\\equiv3\\pmod4$ the Gram classes are exactly those vanishing on the boundary and span a square-zero ideal. For $n\\equiv0\\pmod4$ the same series gives the Betti numbers; for even $n$ forgetful pullbacks of Gram classes generate the ring. For $n\\equiv1\\pmod4$ we reduce to an injectivity claim verified in a range. For $n=3$ we find the ring for $\\ell\\le13$, prove rational formality, and compute $H^*_c(M_8(S^3);Q)$ as an $S_8$-module.",
+        "published": "2026-12-21T12:11:04Z",
+        "updated": "2026-12-21T12:11:04Z",
+        "authors": [
+          "Boris Botvinnik",
+          "Alexander I. Suciu"
+        ],
+        "categories": [
+          "math.AT",
+          "math.AG",
+          "math.CO",
+          "math.DG"
+        ],
+        "primary": "math.AT",
+        "comment": "91pages",
+        "url": "https://arxiv.org/abs/2612.34627",
+        "score": 17.88,
+        "group": "Math"
+      },
+      {
+        "id": "2612.34609",
+        "title": "Pure privacy for structured problems in polynomial time",
+        "summary": "We study pure differentially private (DP) estimation and optimization problems with low-rank or sparse structure. Information-theoretically, the privacy cost of these problems scales with the small intrinsic dimension of the underlying structure. Existing algorithms face a tension: higher-dimensional convex relaxations enable efficient computation but incur privacy costs scaling with the larger ambient dimension, whereas working directly in the intrinsic dimension loses convexity. We resolve this tension with polynomial-time algorithms whose privacy cost scales with the intrinsic dimension, obtaining the following results. (1) For the two-community stochastic block model, we achieve $\\varepsilon$-edge-DP weak recovery for every fixed $\\varepsilon>0$ above the Kesten-Stigum threshold, and strong recovery when the signal-to-noise ratio diverges. (2) For MaxCut on $m$-edge graphs of $τ$-threshold rank at most $r$, we achieve additive error $O(τm)$ under $\\varepsilon$-edge-DP in time $n^{O(r/τ^2)}$ when the average degree $d$ satisfies $\\varepsilon d\\geΩ(r/τ^3)$. (3) For estimating a $k$-sparse Gaussian mean of norm at most $R$, we achieve error $α$ under $\\varepsilon$-DP with $\\widetilde{O}(k^2/α^2+k/(α\\varepsilon)+k\\log R/\\varepsilon)$ samples. (4) For list-decodable mean estimation in $\\mathbb{R}^d$ with inlier fraction $α<1/2$ and mean norm at most $R$, we output $O(1/α)$ candidates under $\\varepsilon$-DP with optimal error using $\\widetilde{O}(d/α+d\\log R/(\\varepsilonα^5))$ samples for bounded covariance. The key ingredient behind all our results is a sketch-and-decode framework that runs the exponential mechanism over low-dimensional linear sketches of a convex relaxation and applies a public decoder using restricted isometry. It also recovers optimal pure-DP guarantees for query release, including two-way marginals.",
+        "published": "2026-12-21T11:58:22Z",
+        "updated": "2026-12-21T11:58:22Z",
+        "authors": [
+          "Hongjie Chen",
+          "Deepak Narayanan Sridharan",
+          "David Steurer"
+        ],
+        "categories": [
+          "cs.DS",
+          "cs.LG",
+          "math.ST",
+          "stat.ML"
+        ],
+        "primary": "cs.DS",
+        "comment": "Abstract shortened to meet arXiv requirements",
+        "url": "https://arxiv.org/abs/2612.34609",
+        "score": 20.86,
+        "group": "Math"
+      }
+    ],
+    "Physics": [
+      {
+        "id": "2612.34759",
+        "title": "Brickwork circuits are approximate unitary 2-designs in logarithmic depth",
+        "summary": "The convergence of random quantum circuits to the Haar measure has been studied extensively in quantum information theory. In particular, there has been growing interest in constructing approximate unitary $t$-designs in sublinear depth with relative error guarantees. For standard random circuit architectures such as brickwork circuits, it has remained open whether sublinear depth suffices. Bounds for weaker notions of design error, together with numerical evidence, have motivated the conjecture that brickwork circuits form approximate $t$-designs in logarithmic depth. We prove this conjecture for $t=2$, showing that brickwork circuits on $n$ qudits form approximate unitary $2$-designs with relative error $\\varepsilon$ in depth $O(\\log(n/\\varepsilon))$, and we provide a Lean 4 formalization of the result using the \\texttt{\\textbf{lean-haar}} library. Our proof relies on representing the second-moment channel in the cumulative parities basis, which allows us to track the loss of input information layer by layer and bound the relative design error. We expect this approach to be of independent interest.",
+        "published": "2026-12-21T13:24:52Z",
+        "updated": "2026-12-21T13:24:52Z",
+        "authors": [
+          "Slimane Thabet",
+          "Yanting Teng",
+          "Ricard Puig",
+          "Zoë Holmes",
+          "Armando Angrisani"
+        ],
+        "categories": [
+          "quant-ph"
+        ],
+        "primary": "quant-ph",
+        "comment": "",
+        "url": "https://arxiv.org/abs/2612.34759",
+        "score": 19.48,
+        "group": "Physics"
+      },
+      {
+        "id": "2612.34743",
+        "title": "Entanglement Harvesting with a Minimum Observable Length",
+        "summary": "Many approaches to quantum gravity suggest that nature has a smallest resolvable length. We study how such a length affects entanglement harvesting, the extraction of vacuum entanglement by two local probes. The minimal length enters through a quartic correction to the dispersion relation of a massless scalar field, built on a curved momentum space so that Lorentz invariance survives in deformed form, and the field is probed by two Unruh--DeWitt detectors in uniform antiparallel acceleration. To first order in the deformation, the minimal length multiplies each frequency component of the local noise and of the nonlocal correlations by the same factor, while leaving the thermal character of the Unruh effect intact. As a result, the boundary of the harvesting region is unaffected, whereas the amount of harvested entanglement increases for superluminal deformations and decreases for subluminal ones. The disjoint harvesting regions that appear for strongly subluminal deformations arise only where the perturbative description breaks down.",
+        "published": "2026-12-21T13:15:17Z",
+        "updated": "2026-12-21T13:15:17Z",
+        "authors": [
+          "Oliver Ferguson",
+          "Fabio Biancalana"
+        ],
+        "categories": [
+          "quant-ph",
+          "gr-qc",
+          "hep-th"
+        ],
+        "primary": "quant-ph",
+        "comment": "",
+        "url": "https://arxiv.org/abs/2612.34743",
+        "score": 19.47,
+        "group": "Physics"
+      },
+      {
+        "id": "2612.34722",
+        "title": "Covariant quantum mechanics in curved spacetimes: From black hole horizons to minisuperspace cosmology",
+        "summary": "We write the dynamics of a relativistic particle in terms of velocity components along a set of translation one-forms \\(ξ^{a}{}_μ\\), so that each term of the Euler--Lagrange equations is separately covariant, and derive the associated Poisson structure; classically this is Hamel's formulation in quasi-velocities. The translation fields define a quantization prescription: the momenta are represented by the vector fields \\(-iξ_{a}\\), and requiring these operators to be symmetric fixes the inner-product measure. In time-independent gravitational backgrounds this yields Schrödinger equations, with a gravitomagnetic potential in the stationary case, that differ from the minimally coupled Klein--Gordon equation by a single potential of order \\(\\hbar^{2}\\) determined by the translation fields. The prescription does not remove the ordering ambiguity of curved-space quantum mechanics, but ties it to the choice of translation fields, which we fix by four requirements that apply to test particles and minisuperspaces alike. As consistency checks, near-horizon dynamics in Schwarzschild and slowly rotating Kerr backgrounds reproduces thermal tunnelling at the Hawking temperature \\(T_{H}=1/(8π\\mathscr{G}\\mathrm{M})\\), including the superradiant shift, and FLRW minisuperspace yields a Wheeler--DeWitt equation with a definite ordering and an internal-time Schrödinger evolution that is unitary without a boundary condition at zero scale factor. In anisotropic Bianchi~I and \\(SU(2)\\)-field minisuperspaces the requirements fix the translation fields completely; in the latter the momenta close on \\(\\mathfrak{su}(2)\\) with structure constants set by the geometry, and the stiff-matter term of the Friedmann equation is quantized.",
+        "published": "2026-12-21T13:03:06Z",
+        "updated": "2026-12-21T13:03:06Z",
+        "authors": [
+          "L Horoto",
+          "FG Scholtz"
+        ],
+        "categories": [
+          "gr-qc",
+          "hep-th"
+        ],
+        "primary": "gr-qc",
+        "comment": "",
+        "url": "https://arxiv.org/abs/2612.34722",
+        "score": 20.95,
+        "group": "Physics"
+      },
+      {
+        "id": "2612.34612",
+        "title": "Quantum Epistasis Model: Learning Higher-Order Protein Fitness Dependencies from Pairwise Quantum Interactions",
+        "summary": "Reconstructing protein fitness landscapes from limited experimental measurements is challenging due to the combinatorial growth of genotype space and higher-order epistatic interactions. Walsh expansions provide an established framework for modeling these dependencies, but explicitly incorporating higher-order interactions increases the number of candidate features. We introduce the Quantum Epistasis Model (QEM), a supervised variational quantum framework that represents genotype-to-fitness relationships through computational-basis probabilities. QEM combines a parameterized epistatic phase Hamiltonian with continuous-time quantum-walk evolution on the genotype hypercube, allowing nonlinear fitness dependencies to emerge from pairwise phase interactions. Using progressive layerwise optimization, we evaluate QEM on the experimentally characterized mTagBFP2-mKate2 landscape of $2^{13}=8192$ genotypes. QEM achieves a test $R^2$ of 0.9384 using 106 variational parameters, outperforming pairwise Walsh regression and achieving accuracy comparable to third-order Walsh models. The nonlinear MoCHI benchmark achieves higher predictive accuracy with more parameters in the investigated pairwise configuration. Progressive layerwise optimization achieves approximately 26-fold lower training mean squared error than direct full-circuit optimization at depth $L=15$ in the investigated comparison. Walsh spectral analysis reveals higher-order components in the learned fitness representation despite the pairwise phase Hamiltonian. Removing these components increases test RMSE by 43.7\\%, demonstrating their contribution to predictive accuracy. These findings establish QEM as a structured quantum approach to epistatic fitness prediction, capable of generating useful higher-order dependencies without explicitly parameterizing higher-order phase interactions.",
+        "published": "2026-12-21T11:59:46Z",
+        "updated": "2026-12-21T11:59:46Z",
+        "authors": [
+          "Muhammad Daud",
+          "Cedric Damour",
+          "Du Huynh",
+          "Jingbo Wang",
+          "Frederic Cadet"
+        ],
+        "categories": [
+          "quant-ph",
+          "q-bio.QM"
+        ],
+        "primary": "quant-ph",
+        "comment": "26 pages, 6 figures, poster presented at QIP 2027",
+        "url": "https://arxiv.org/abs/2612.34612",
+        "score": 20.86,
+        "group": "Physics"
+      },
+      {
+        "id": "2612.34430",
+        "title": "Syndrome-Verified Neural Pre-Decoding for Quantum Error Correction",
+        "summary": "Practical fault-tolerant quantum computing requires decoders that combine high logical accuracy with low per-shot overhead under realistic circuit-level noise. However, classical algorithmic decoders repeatedly run costly iterative inference or algebraic search even on recurring local fault patterns, whereas standalone neural decoders rely on large models and massive training budgets while producing logical predictions that cannot be verified against the observed syndrome. Here we present a syndrome-verified, backend-agnostic neural pre-decoding framework operating directly on the circuit-level detector error model (DEM). Using a compact message-passing network ($\\sim 1.7\\times10^5$ parameters) restricted to $K$-hop active subgraphs around fired detectors, the pre-decoder estimates mechanism-level fault posteriors at a computational cost that scales with active syndrome volume rather than full decoding-graph size. Through a commit-or-defer routing rule (CoD), thresholded candidates are committed without invoking the backend (either directly or after lightweight posterior-guided local repair) only when they yield zero syndrome residual on the full DEM, while unresolved rare shots are deferred to a classical decoder guided by the same soft posteriors. Across 20 circuit-level benchmark configurations spanning bivariate bicycle (BB), random quantum Tanner, rotated surface, and triangular colour codes paired with BP-OSD, Relay-BP, and MWPM, CoD lowers the mean logical error rate (LER) in all 20 settings at $p=0.002$ (by up to 48.5%) while removing 90.4%-99.8% of backend calls. In our circuit-level comparisons with transformer decoders, CoD achieves lower observed LER with substantially fewer training samples. Trained on roughly $3\\times10^6$ shots per model, it outperforms full-graph neural message passing on BB72 and BB144 under code-capacity noise with 42-56x fewer neural inference FLOPs.",
+        "published": "2026-12-21T09:58:36Z",
+        "updated": "2026-12-21T09:58:36Z",
+        "authors": [
+          "Tianyi Bao",
+          "Mabiao Long",
+          "Zichao He",
+          "Yehui Tang",
+          "Junchi Yan"
+        ],
+        "categories": [
+          "quant-ph"
+        ],
+        "primary": "quant-ph",
+        "comment": "24 pages, 11 figures",
+        "url": "https://arxiv.org/abs/2612.34430",
+        "score": 22.2,
+        "group": "Physics"
+      }
+    ],
+    "Econ": [
+      {
+        "id": "2612.34446",
+        "title": "Boundary Layer Limits for Markovian Approximations of the Volterra Square-Root Process",
+        "summary": "We study regularized Volterra square-root processes as $C_n=k_n(0)$, the value of the approximating kernel at the origin, diverges. The normalized logarithmic depth $\\log(1/X_T^n)/C_n$ converges in distribution to a non-degenerate limit with an atom of mass $1-p_0(T)$ at zero. Conditional on positive logarithmic depth, the limiting law is an exponential mixture governed by the memory-dependent Feller immigration rate. At two times separated by $e^{-κC_n+o(C_n)}$, the probability that both depths exceed their respective thresholds $θ_1,θ_2>0$ converges to the one-time probability at depth $\\max\\{θ_1,θ_2,θ_1+θ_2-κ\\}$. On this time scale the cumulative occupation fraction converges to a random linear function, whereas the logarithmic depth clipped to $[0,L]$ with $L>κ$ fails to be tight in the Skorokhod $J_1$ topology. We characterize the Laplace transform of the mixing measure through a fractional Riccati equation with forcing generated by concentration of mass in the initial layer, thereby resolving the internal structure of the zero atom in the rough limit. Shallow boundary asymptotics are governed by an indicial root defined through the beta function. A logarithmic-time transformation yields a discrete spectral representation of the renewal potential density, with an explicit first nonzero spectral rate and, in the absence of mean reversion, a second-order expansion whose second coefficient vanishes at $β_*=1/2$. For geometric exponential-sum approximations, we also identify a joint local limit for the state and immigration in polynomial windows below the regularization state scale, including mean reversion.",
+        "published": "2026-12-21T10:07:34Z",
+        "updated": "2026-12-21T10:07:34Z",
+        "authors": [
+          "Akihiro Tanaka"
+        ],
+        "categories": [
+          "math.PR",
+          "q-fin.MF"
+        ],
+        "primary": "math.PR",
+        "comment": "52 pages",
+        "url": "https://arxiv.org/abs/2612.34446",
+        "score": 14.71,
+        "group": "Econ"
+      },
+      {
+        "id": "2612.33978",
+        "title": "Building Reliable Enterprise AI Systems: Retrieval, Tool Use and Agentic Decisions in Financial Reports",
+        "summary": "When should a document answering system retrieve more evidence? We evaluate hybrid retrieval on 2,150 table-only or prose-only questions from FinQA and TAT-QA. We then compare fixed and model-directed retrieval with a frozen Qwen3.5-4B. On 32 FinQA questions, direct answers matched two references, tool-assisted answers matched 11 and adding a second page matched 13. The agent never requested more evidence and matched 11. Reversing action labels changed 30 of 32 decisions. On a separate subset of 200 questions, checking for missing terms retained all 11 additional complete evidence sets found by fixed expansion while skipping 55 second pages. This result concerns evidence coverage. On 16 of those questions, a verification-triggered retry doubled token use and left strict agreement unchanged at 8 of 16. The experiments distinguish what the retriever finds, what the model sees and what the calculation establishes.",
+        "published": "2026-12-21T04:14:58Z",
+        "updated": "2026-12-21T04:14:58Z",
+        "authors": [
+          "Alina Khaybullina"
+        ],
+        "categories": [
+          "cs.LG",
+          "cs.AI",
+          "cs.CE",
+          "cs.IR",
+          "q-fin.GN"
+        ],
+        "primary": "cs.LG",
+        "comment": "",
+        "url": "https://arxiv.org/abs/2612.33978",
+        "score": 18.72,
+        "group": "Econ"
+      },
+      {
+        "id": "2612.33918",
+        "title": "Optimal Variance Swaps",
+        "summary": "This paper develops a nonparametric estimator of the generalized variance swap with maximal Sharpe ratio. A single convex contract function sets both the weights of the replicating option strip and the delta hedge in the forward, so that the data determine where variance exposure accrues. The investment problem is a projection of the unit payoff onto the closed convex cone of attainable swap payoffs. We estimate the contract function in a reproducing kernel Hilbert space and derive finite-sample bounds under temporal dependence. The estimated payoff and its Sharpe ratio are consistent, even if no contract function attains the optimum and convexity is imposed on a finite grid. In S&P 500 index options from 1997 to 2023, the gains accrue to the buyer of variance, and the monthly long contract earns an annualized out-of-sample Sharpe ratio of 0.81, against -0.41 for the VIX contract.",
+        "published": "2026-12-21T03:22:09Z",
+        "updated": "2026-12-21T03:22:09Z",
+        "authors": [
+          "Emanuele Luzzi",
+          "Paul Schneider",
+          "Rohan Sen"
+        ],
+        "categories": [
+          "stat.ML",
+          "cs.LG",
+          "econ.EM",
+          "q-fin.PR"
+        ],
+        "primary": "stat.ML",
+        "comment": "",
+        "url": "https://arxiv.org/abs/2612.33918",
+        "score": 14.14,
+        "group": "Econ"
+      },
+      {
+        "id": "2612.33680",
+        "title": "Choquet quantiles: minimal axioms, worst-case representations and risk sharing",
+        "summary": "A Choquet quantile is a Choquet integral with respect to a binary capacity. Liu, Mao and Wang characterised them by ordinality, showed that every worst-case Value-at-Risk (VaR) is one, and that an inf-convolution of Choquet quantiles is one or $-\\infty$. We study three questions raised by their results. First, a functional on the bounded measurable functions over any algebra is a Choquet quantile if and only if it commutes with translations and with the clamps $X\\mapsto X\\vee c$ and $X\\mapsto X\\wedge c$; no monotonicity or continuity is assumed. Second, with $α$ the tail probability of the VaR, on a finite space the levels at which a Choquet quantile is a worst-case VaR form an interval $(α^*,1)$ or $[α^*,1)$, with $α^*$ and the endpoint given by linear programmes; the least number of priors need not be monotone in $α$. On general spaces, closedness from below is necessary but not sufficient, and we give a per-set criterion for finitely additive priors. Third, the inf-convolution of worst-case VaRs at levels $α_i$ need not be one at level $\\sum_i α_i$, even with one prior per agent; on finite spaces we give the exact level set, and on infinite spaces it can be a worst-case VaR at no level.",
+        "published": "2026-12-20T21:42:37Z",
+        "updated": "2026-12-20T21:42:37Z",
+        "authors": [
+          "Hirbod Assa"
+        ],
+        "categories": [
+          "q-fin.RM"
+        ],
+        "primary": "q-fin.RM",
+        "comment": "37 pages, 1 figure, 1 table; includes online supplement",
+        "url": "https://arxiv.org/abs/2612.33680",
+        "score": 12.17,
+        "group": "Econ"
+      },
+      {
+        "id": "2612.33234",
+        "title": "The price of solidarity in transferable-utility games",
+        "summary": "When people or firms create value together, a set of rules often prescribes how they share the benefits and the costs. These rules are typically simple, transparent, and based on fairness considerations; examples include uniform/proportional pricing and discrimination-free pricing in insurance. However, a given set of rules might generate welfare allocations that are coalitionally unstable: a group of members may receive less than it could obtain by leaving and cooperating on its own, in which case the arrangement shrinks or dissolves. This paper analyzes the most efficient way to make a given allocation coalitionally stable. We consider three approaches: subsidies, relaxing the prescribed division of benefits and costs, or a mixed approach. To do so, we introduce the novel notion of the implementation frontier, which gives the smallest deviation from the prescribed division that keeps every group in the arrangement for a given level of subsidy. We prove that committing a subsidy to the whole arrangement never costs more than topping up individual members after they agree on a division, and that it can cost less. Motivated by insurance, we apply the framework to risk-sharing pools where the regulator prescribes fair premiums. For a pool of employers, we compare the implementation frontiers of actuarially fair, unawareness and discrimination-free pricing rules and determine the subsidy needed to prevent the pool from breaking up. Using this framework, regulators and sponsors can assess whether a fair pricing rule keeps the pool viable for the protected group and how much external subsidy is needed to retain all members.",
+        "published": "2026-12-20T13:10:53Z",
+        "updated": "2026-12-20T13:10:53Z",
+        "authors": [
+          "Christopher Blier-Wong",
+          "Jean-Gabriel Lauzier",
+          "Andreas Tsanakas"
+        ],
+        "categories": [
+          "econ.TH",
+          "math.OC",
+          "q-fin.RM"
+        ],
+        "primary": "econ.TH",
+        "comment": "",
+        "url": "https://arxiv.org/abs/2612.33234",
+        "score": 11.46,
+        "group": "Econ"
+      },
+      {
+        "id": "2612.32551",
+        "title": "Learning to Filter and Control: A Deep FBSDE Approach to Partial Information",
+        "summary": "Stochastic control problems with latent factors arise naturally in many applications involving decision-making under uncertainty, yet they often do not admit closed-form optimal strategies. Moreover, when the state space is high-dimensional, or when the filter has no closed form, approximating optimal controls often proves challenging. Here, we propose a deep learning method that scales well with dimension and can handle settings where no closed-form filters are available. In our approach, a recurrent neural network first learns the filter from simulated paths of the latent factor and the observations. We then use a deep Picard iteration to solve the forward-backward stochastic differential equation that characterizes the optimal control, with the learned filter in place of the exact one. We test the method on two classes of control problems with latent information: multi-asset optimal execution, with both linear and nonlinear filters, and portfolio selection. Through extensive numerical experiments with up to $50$ assets, we demonstrate that the learned policies are close to optimal, with mean relative control errors below 2.5\\% and estimated mean relative value losses below 0.05\\%.",
+        "published": "2026-12-19T20:08:34Z",
+        "updated": "2026-12-19T20:08:34Z",
+        "authors": [
+          "Bilal Saleh Husain",
+          "Sebastian Jaimungal"
+        ],
+        "categories": [
+          "q-fin.MF",
+          "cs.LG",
+          "math.OC",
+          "math.PR"
+        ],
+        "primary": "q-fin.MF",
+        "comment": "22 pages, 9 Figures, 8 Tables",
+        "url": "https://arxiv.org/abs/2612.32551",
+        "score": 14.54,
+        "group": "Econ"
+      },
+      {
+        "id": "2612.31148",
+        "title": "Beyond DeepLOB: Novel Deep Learning Architectures for Mid-Price Prediction of Limit Order Book",
+        "summary": "The prediction of short-term mid-price movements from the limit order book (LOB) data is a central problem in market microstructure. DeepLOB, a widely used reference architecture, processes LOB features through a shared convolutional pathway, without separate normalization of price and volume information, explicit conditioning on the instantaneous market state, or attention-based temporal aggregation. This paper investigates three novel architectures, each targeting one of these characteristics. Price volume separated LOB (PVSLOB) separates price, volume and derived features into independent streams with stream-specific normalization. Volatility gated LOB (VGLOB) conditions the learned representation on bid--ask spread and order book imbalance through feature-wise linear modulation. Sparse attention LOB (SAL) introduces sparse self-attention between the DeepLOB backbone and its recurrent layer. All models are evaluated on the FI-2010 dataset under a common protocol using seven training days, a three-day test set, prediction horizons of 10, 50 and 100 events, and three random seeds. We identify the models that perform the best across the three horizons. PVSLOB achieves the highest Macro-F1 of $92.41 \\pm 0.12$ at the 100-event horizon, compared with $89.18 \\pm 0.94$ for the baseline, while VGLOB achieves the largest improvement at the 10-event horizon.",
+        "published": "2026-12-18T16:56:19Z",
+        "updated": "2026-12-18T16:56:19Z",
+        "authors": [
+          "Sreraman Muralidharan"
+        ],
+        "categories": [
+          "cs.LG",
+          "q-fin.CP",
+          "q-fin.TR"
+        ],
+        "primary": "cs.LG",
+        "comment": "",
+        "url": "https://arxiv.org/abs/2612.31148",
+        "score": 10.78,
+        "group": "Econ"
+      },
+      {
+        "id": "2612.30728",
+        "title": "Building AI Agents for Nonstationary Environments in Finance and Beyond",
+        "summary": "Many systems that learn to make a sequence of decisions by trial and error are built on the assumption that the world they act in does not change over time. Real data, such as stock market prices, routinely break this assumption. A common view is that a learner facing a changing world should update its beliefs as quickly as possible. We show that this view is incomplete: the right choice depends on whether the changes alter which decision is best, or only how good each decision is. We study this question in two settings. In a small simulated maze where the amount of randomness drifts over time but the best route never changes, cautious learners that average over long histories make the fewest costly mistakes, while fast-adapting learners make the most. In about eight and a half years of daily prices of a widely traded fund that follows five hundred large American companies, where the best decision does appear to change over time, the cautious learners lose money and only the learners that keep adapting earn a positive return. One of these adaptive learners is a new method we propose. It summarizes the recent behavior of the environment with a compact matrix factorization, keeps that summary consistent from one day to the next so that it does not jump around, and adds a measure of how much the recent behavior departs from the summary. In the fund application, it gained about twenty-two percent and had the smallest peak-to-trough loss of all strategies tested, although simply buying and holding the fund earned more. The results suggest a simple question practitioners can ask before choosing a learning method: does the change in my data reverse which action is best?",
+        "published": "2026-12-18T13:26:32Z",
+        "updated": "2026-12-18T13:26:32Z",
+        "authors": [
+          "Irene Aldridge"
+        ],
+        "categories": [
+          "econ.EM",
+          "cs.GT",
+          "eess.SY",
+          "q-fin.PM"
+        ],
+        "primary": "econ.EM",
+        "comment": "17 pages",
+        "url": "https://arxiv.org/abs/2612.30728",
+        "score": 14.98,
+        "group": "Econ"
+      },
+      {
+        "id": "2612.30107",
+        "title": "When Shared Inputs Prevent Heavy Tails from Slowing Model Selection: A Minimax Separation",
+        "summary": "Selecting among models with similar performance can require many evaluations, especially when rare large losses affect their ranking. We study how evaluating models on common inputs changes the optimal rate of selection by Expected Shortfall (ES), the average loss over a fixed upper-tail fraction, and what remains achievable from independent evaluations. For $K$ candidates and one reference, we characterize model selection under synchronized evaluation on common inputs and independent evaluation, using the same marginal loss distributions and $n$ observations per model. The reference loss has a bounded $p$th moment, with $1<p<2$, while differences between candidate and reference losses on the same input have uniformly bounded $L^r$ norms, with $2\\le r\\le\\infty$. Over this class with fixed moment bounds, we establish matching minimax rates for expected simple regret, defined as the expected ES gap between the selected candidate and the best candidate. The rates are $\\sqrt{\\log K/n}$ under synchronized evaluation and $(\\log K/n)^{γ(p,r)}$ under independent evaluation, where $γ(p,r)=p(1-1/r)/(p+2-2p/r)<1/2$. The slower minimax rate under independent sampling persists with bounded loss differences, even when the reference distribution and all population quantiles at the ES level are known. In controlled experiments, we compare how many evaluations are needed to select the best model with the same accuracy. As models become closer in tail risk, this number grows faster with independent samples than with shared inputs. On held-out medical claims, synchronization raises correct-selection probability from $0.144$ to $0.831$ at equal cost. We also find gains on language model benchmarks and in selecting SPX option hedges. These results guide evaluation design: coordinating inputs across models can reduce the budget needed to achieve a given expected ES gap from the best candidate.",
+        "published": "2026-12-18T06:02:24Z",
+        "updated": "2026-12-18T06:02:24Z",
+        "authors": [
+          "Tenghan Zhong"
+        ],
+        "categories": [
+          "stat.ML",
+          "cs.LG",
+          "math.ST",
+          "q-fin.RM"
+        ],
+        "primary": "stat.ML",
+        "comment": "Accepted at ICLR 2027. 39 pages, 3 figures",
+        "url": "https://arxiv.org/abs/2612.30107",
+        "score": 14.37,
+        "group": "Econ"
+      },
+      {
+        "id": "2612.26143",
+        "title": "Sequential Admission and Predictive Participation of Symbolic Rules in Self-Evolving Agents under Delayed Feedback",
+        "summary": "When a self-evolving forecasting agent proposes a new symbolic rule, the holding-period return labels required to validate it have not yet settled. When should the rule be formally admitted, and how much may it participate during probation? We propose Martingale-CEGAR, decoupling reversible probationary weight from formal structural commitment. Candidates accumulate evidence across interleaved substreams matching the minimum causal settlement lag, latch daily, and commit at five-day decision boundaries. Absolute admission (CalAbs) tests cross-sectional ranking skill; same-stream joint admission (CalIUT) further requires paired rank gain over the parent on the same substream and step. Under explicit conditional-null assumptions on realized effective scores, we bound both online formal-promotion FDR (and time-uniform SupFDR) and the expected true-null shadow weight ratio at any pre-specified time and asset. In historical replays on CSI 300 and CSI 500 constituents, promotions occur in both pools under CalAbs, whereas all four BalancedIUT joint-gating paths record zero promotions. On CSI 500 under CalAbs, CART and LLM proposers promote 18 and 20 nodes over the full trajectory including warmup, achieving formal non-root participation in 393 and 357 of 432 evaluation epochs. The LLM proposer attains a five-day RankIC higher by 0.00092 and a full-sample Net Sharpe ratio lower by 0.0120. Across both pools and three historical windows, all six paired 95% confidence intervals for proposer Net Sharpe differences span zero, as do intervals comparing downstream deep-tail free-boundary exits against the matched no-risk baseline.",
+        "published": "2026-12-16T08:38:49Z",
+        "updated": "2026-12-16T08:38:49Z",
+        "authors": [
+          "Weiran Zhao",
+          "Ting Gao"
+        ],
+        "categories": [
+          "stat.AP",
+          "q-fin.CP",
+          "q-fin.ST",
+          "stat.ML"
+        ],
+        "primary": "stat.AP",
+        "comment": "41 pages, 5 figures, 25 tables (10 main, 15 appendix)",
+        "url": "https://arxiv.org/abs/2612.26143",
+        "score": 10.58,
+        "group": "Econ"
+      }
+    ]
+  },
+  "selected": [
+    {
+      "id": "2612.34759",
+      "title": "Brickwork circuits are approximate unitary 2-designs in logarithmic depth",
+      "summary": "The convergence of random quantum circuits to the Haar measure has been studied extensively in quantum information theory. In particular, there has been growing interest in constructing approximate unitary $t$-designs in sublinear depth with relative error guarantees. For standard random circuit architectures such as brickwork circuits, it has remained open whether sublinear depth suffices. Bounds for weaker notions of design error, together with numerical evidence, have motivated the conjecture that brickwork circuits form approximate $t$-designs in logarithmic depth. We prove this conjecture for $t=2$, showing that brickwork circuits on $n$ qudits form approximate unitary $2$-designs with relative error $\\varepsilon$ in depth $O(\\log(n/\\varepsilon))$, and we provide a Lean 4 formalization of the result using the \\texttt{\\textbf{lean-haar}} library. Our proof relies on representing the second-moment channel in the cumulative parities basis, which allows us to track the loss of input information layer by layer and bound the relative design error. We expect this approach to be of independent interest.",
+      "published": "2026-12-21T13:24:52Z",
+      "updated": "2026-12-21T13:24:52Z",
+      "authors": [
+        "Slimane Thabet",
+        "Yanting Teng",
+        "Ricard Puig",
+        "Zoë Holmes",
+        "Armando Angrisani"
+      ],
+      "categories": [
+        "quant-ph"
+      ],
+      "primary": "quant-ph",
+      "comment": "",
+      "url": "https://arxiv.org/abs/2612.34759",
+      "score": 19.48,
+      "group": "Physics"
+    },
+    {
+      "id": "2612.34743",
+      "title": "Entanglement Harvesting with a Minimum Observable Length",
+      "summary": "Many approaches to quantum gravity suggest that nature has a smallest resolvable length. We study how such a length affects entanglement harvesting, the extraction of vacuum entanglement by two local probes. The minimal length enters through a quartic correction to the dispersion relation of a massless scalar field, built on a curved momentum space so that Lorentz invariance survives in deformed form, and the field is probed by two Unruh--DeWitt detectors in uniform antiparallel acceleration. To first order in the deformation, the minimal length multiplies each frequency component of the local noise and of the nonlocal correlations by the same factor, while leaving the thermal character of the Unruh effect intact. As a result, the boundary of the harvesting region is unaffected, whereas the amount of harvested entanglement increases for superluminal deformations and decreases for subluminal ones. The disjoint harvesting regions that appear for strongly subluminal deformations arise only where the perturbative description breaks down.",
+      "published": "2026-12-21T13:15:17Z",
+      "updated": "2026-12-21T13:15:17Z",
+      "authors": [
+        "Oliver Ferguson",
+        "Fabio Biancalana"
+      ],
+      "categories": [
+        "quant-ph",
+        "gr-qc",
+        "hep-th"
+      ],
+      "primary": "quant-ph",
+      "comment": "",
+      "url": "https://arxiv.org/abs/2612.34743",
+      "score": 19.47,
+      "group": "Physics"
+    },
+    {
+      "id": "2612.34722",
+      "title": "Covariant quantum mechanics in curved spacetimes: From black hole horizons to minisuperspace cosmology",
+      "summary": "We write the dynamics of a relativistic particle in terms of velocity components along a set of translation one-forms \\(ξ^{a}{}_μ\\), so that each term of the Euler--Lagrange equations is separately covariant, and derive the associated Poisson structure; classically this is Hamel's formulation in quasi-velocities. The translation fields define a quantization prescription: the momenta are represented by the vector fields \\(-iξ_{a}\\), and requiring these operators to be symmetric fixes the inner-product measure. In time-independent gravitational backgrounds this yields Schrödinger equations, with a gravitomagnetic potential in the stationary case, that differ from the minimally coupled Klein--Gordon equation by a single potential of order \\(\\hbar^{2}\\) determined by the translation fields. The prescription does not remove the ordering ambiguity of curved-space quantum mechanics, but ties it to the choice of translation fields, which we fix by four requirements that apply to test particles and minisuperspaces alike. As consistency checks, near-horizon dynamics in Schwarzschild and slowly rotating Kerr backgrounds reproduces thermal tunnelling at the Hawking temperature \\(T_{H}=1/(8π\\mathscr{G}\\mathrm{M})\\), including the superradiant shift, and FLRW minisuperspace yields a Wheeler--DeWitt equation with a definite ordering and an internal-time Schrödinger evolution that is unitary without a boundary condition at zero scale factor. In anisotropic Bianchi~I and \\(SU(2)\\)-field minisuperspaces the requirements fix the translation fields completely; in the latter the momenta close on \\(\\mathfrak{su}(2)\\) with structure constants set by the geometry, and the stiff-matter term of the Friedmann equation is quantized.",
+      "published": "2026-12-21T13:03:06Z",
+      "updated": "2026-12-21T13:03:06Z",
+      "authors": [
+        "L Horoto",
+        "FG Scholtz"
+      ],
+      "categories": [
+        "gr-qc",
+        "hep-th"
+      ],
+      "primary": "gr-qc",
+      "comment": "",
+      "url": "https://arxiv.org/abs/2612.34722",
+      "score": 20.95,
+      "group": "Physics"
+    },
+    {
+      "id": "2612.34612",
+      "title": "Quantum Epistasis Model: Learning Higher-Order Protein Fitness Dependencies from Pairwise Quantum Interactions",
+      "summary": "Reconstructing protein fitness landscapes from limited experimental measurements is challenging due to the combinatorial growth of genotype space and higher-order epistatic interactions. Walsh expansions provide an established framework for modeling these dependencies, but explicitly incorporating higher-order interactions increases the number of candidate features. We introduce the Quantum Epistasis Model (QEM), a supervised variational quantum framework that represents genotype-to-fitness relationships through computational-basis probabilities. QEM combines a parameterized epistatic phase Hamiltonian with continuous-time quantum-walk evolution on the genotype hypercube, allowing nonlinear fitness dependencies to emerge from pairwise phase interactions. Using progressive layerwise optimization, we evaluate QEM on the experimentally characterized mTagBFP2-mKate2 landscape of $2^{13}=8192$ genotypes. QEM achieves a test $R^2$ of 0.9384 using 106 variational parameters, outperforming pairwise Walsh regression and achieving accuracy comparable to third-order Walsh models. The nonlinear MoCHI benchmark achieves higher predictive accuracy with more parameters in the investigated pairwise configuration. Progressive layerwise optimization achieves approximately 26-fold lower training mean squared error than direct full-circuit optimization at depth $L=15$ in the investigated comparison. Walsh spectral analysis reveals higher-order components in the learned fitness representation despite the pairwise phase Hamiltonian. Removing these components increases test RMSE by 43.7\\%, demonstrating their contribution to predictive accuracy. These findings establish QEM as a structured quantum approach to epistatic fitness prediction, capable of generating useful higher-order dependencies without explicitly parameterizing higher-order phase interactions.",
+      "published": "2026-12-21T11:59:46Z",
+      "updated": "2026-12-21T11:59:46Z",
+      "authors": [
+        "Muhammad Daud",
+        "Cedric Damour",
+        "Du Huynh",
+        "Jingbo Wang",
+        "Frederic Cadet"
+      ],
+      "categories": [
+        "quant-ph",
+        "q-bio.QM"
+      ],
+      "primary": "quant-ph",
+      "comment": "26 pages, 6 figures, poster presented at QIP 2027",
+      "url": "https://arxiv.org/abs/2612.34612",
+      "score": 20.86,
+      "group": "Physics"
+    },
+    {
+      "id": "2612.34430",
+      "title": "Syndrome-Verified Neural Pre-Decoding for Quantum Error Correction",
+      "summary": "Practical fault-tolerant quantum computing requires decoders that combine high logical accuracy with low per-shot overhead under realistic circuit-level noise. However, classical algorithmic decoders repeatedly run costly iterative inference or algebraic search even on recurring local fault patterns, whereas standalone neural decoders rely on large models and massive training budgets while producing logical predictions that cannot be verified against the observed syndrome. Here we present a syndrome-verified, backend-agnostic neural pre-decoding framework operating directly on the circuit-level detector error model (DEM). Using a compact message-passing network ($\\sim 1.7\\times10^5$ parameters) restricted to $K$-hop active subgraphs around fired detectors, the pre-decoder estimates mechanism-level fault posteriors at a computational cost that scales with active syndrome volume rather than full decoding-graph size. Through a commit-or-defer routing rule (CoD), thresholded candidates are committed without invoking the backend (either directly or after lightweight posterior-guided local repair) only when they yield zero syndrome residual on the full DEM, while unresolved rare shots are deferred to a classical decoder guided by the same soft posteriors. Across 20 circuit-level benchmark configurations spanning bivariate bicycle (BB), random quantum Tanner, rotated surface, and triangular colour codes paired with BP-OSD, Relay-BP, and MWPM, CoD lowers the mean logical error rate (LER) in all 20 settings at $p=0.002$ (by up to 48.5%) while removing 90.4%-99.8% of backend calls. In our circuit-level comparisons with transformer decoders, CoD achieves lower observed LER with substantially fewer training samples. Trained on roughly $3\\times10^6$ shots per model, it outperforms full-graph neural message passing on BB72 and BB144 under code-capacity noise with 42-56x fewer neural inference FLOPs.",
+      "published": "2026-12-21T09:58:36Z",
+      "updated": "2026-12-21T09:58:36Z",
+      "authors": [
+        "Tianyi Bao",
+        "Mabiao Long",
+        "Zichao He",
+        "Yehui Tang",
+        "Junchi Yan"
+      ],
+      "categories": [
+        "quant-ph"
+      ],
+      "primary": "quant-ph",
+      "comment": "24 pages, 11 figures",
+      "url": "https://arxiv.org/abs/2612.34430",
+      "score": 22.2,
+      "group": "Physics"
+    },
+    {
+      "id": "2612.34790",
+      "title": "Topological Realization, Ray-Knight Compactification, and Branch-Point Obstructions for Pseudofinite Reversible Markov Chains",
+      "summary": "Aldous conjectured that the measure-theoretic limits of sequences of finite reversible Markov chains without $L^2$-cutoff, constructed by Towsner (Electron. J. Probab., 2015), admit a natural complete separable metrization -- such as the time-weighted $L^2$ transition-density metric $d(x_1,x_2) = (\\int_0^\\infty \\int (\\hat{p}_t(x_1,y)-\\hat{p}_t(x_2,y))^2 e^{-t}\\,dπ(y)\\,dt)^{1/2}$ -- making the limiting Markov process Feller. We give a complete structural resolution of this conjecture. First, we prove the spectral identity $d(x_1,x_2)^2 = \\sum_{i\\in I} (ν_i(x_1)-ν_i(x_2))^2/(1-2\\lnλ_i)$ and show that $\\mathbb{E}[d^2]=\\infty$ for all admissible log-power spectra $λ_i = e^{-A(\\ln(i+1))^p}$ ($p>1$), realized by explicit irreducible finite reversible chains with uniform stationary distributions. No chain-independent measurable weight $w(t)>0$ yields $\\sum_{i\\in I} c_i < \\infty$ universally, whereas $w^*(t) = e^{-t}\\min(1, G(2t)^{-2})$ succeeds universally with the sharp bound $\\sum_{i\\in I} c_i \\le 1/4$. Second, without $L^\\infty$ eigenfunction bounds, we construct an unconditional Ray-Knight compactification $(K,d_K,μ)$ via Gelfand duality on a separable resolvent-invariant commutative $C^*$-algebra, yielding a Ray semigroup $(P_t)_{t\\ge 0}$ on $K$ whose non-branching set $K_0$ is a $G_δ$ Polish space of full $μ$-measure carrying a Borel right process. Third, the literal Feller conjecture fails in general: an explicit reversible two-hub weighted star exhibits a Ray branch point $z \\in K\\setminus K_0$ and admits no locally compact Hausdorff $C_0$-Feller realization. We establish exact necessary and sufficient criteria for $C(K)$-Feller continuity, prove a strict regularity hierarchy, and compare $d_{w^*}$, bounded rescalings $d_ψ$, and $d_K$.",
+      "published": "2026-12-21T13:38:03Z",
+      "updated": "2026-12-21T13:38:03Z",
+      "authors": [
+        "Jianrui Zhang"
+      ],
+      "categories": [
+        "math.PR",
+        "math.FA"
+      ],
+      "primary": "math.PR",
+      "comment": "33 pages, 6 figures. Companion Lean 4.36.0 formalization (7 modules, 134 theorems, zero sorry, standard axioms only) and figure-generation code available at https://github.com/JianruiZhang/aldous-markov-chain-compactification. Developed with substantial AI assistance; released as an open preprint and formal artifact with no plans for traditional journal submission",
+      "url": "https://arxiv.org/abs/2612.34790",
+      "score": 18.0,
+      "group": "Math"
+    },
+    {
+      "id": "2612.34768",
+      "title": "The planar Michie-King evolution below critical mass",
+      "summary": "We extend the global existence result announced by Bors and Stańczy for the classical Michie-King evolution (Commun. Math. Phys. 382 (2021), 1243-1262, Theorem 7.1). On a smooth bounded planar domain we impose a Dirichlet gravitational potential and zero normal particle flux. For bounded nonnegative initial data of mass $M<8πθ$, where $θ$ is the temperature, we give a complete existence proof for $N=1$ and extend the result to the coefficient $N=P'(n/θ)$ proposed in the same paper. In each case we obtain a uniform bound in time and prove uniqueness among bounded weak solutions whose density gradients are square-integrable on every finite time interval. The two equations share a free energy, but their diffusivities vanish at different rates at vacuum. A second entropy controls the unweighted density gradient. We derive an exact dissipation identity and prove strong convergence of a parabolic relaxation as the two regularization parameters vanish independently. Every trajectory is relatively compact in $L^2$, and each limit point at large times has zero flux.",
+      "published": "2026-12-21T13:27:43Z",
+      "updated": "2026-12-21T13:27:43Z",
+      "authors": [
+        "Robert Stańczy",
+        "Dorota Bors"
+      ],
+      "categories": [
+        "math.AP",
+        "math-ph"
+      ],
+      "primary": "math.AP",
+      "comment": "",
+      "url": "https://arxiv.org/abs/2612.34768",
+      "score": 20.99,
+      "group": "Math"
+    },
+    {
+      "id": "2612.34641",
+      "title": "Non-Reconstruction for Every Common Boolean Gate on the Noisy Two-Dimensional Grid",
+      "summary": "An unbiased bit is broadcast through the directed two-dimensional triangular grid, where every edge is an independent binary symmetric channel with crossover probability $δ\\in(0,1/2)$, every interior vertex applies one common deterministic two-input Boolean rule, and the complete row at depth $k$ is observed. Makur, Mossel, and Polyanskiy conjectured non-reconstruction for every common rule at every positive noise level and settled AND and XOR. Bresler, Guo, and Polyanskiy proved non-reconstruction for all common rules at sufficiently small positive noise, leaving the full interval $0<δ<1/2$ open because local channel degradation does not automatically induce noise monotonicity in nonlinear gate networks. This paper resolves the conjecture across $0<δ<1/2$ and establishes explicit quadratic-in-$δ$ exponential complete-row total-variation decay for the remaining nonlinear classes (implication and NAND/NOR). Conceptually, algebraic normal form partitions nonlinear common gates into homogeneous, spatial, and temporal monotone phases, unifying the proofs via dissipation modulo local transport. Constructively, we bypass noise monotonicity by proving contraction directly at every $δ\\in(0,1/2)$. An orientation-sensitive interface metric with two-bit boundary resets yields rate $1-2δ^2$ for implication, while a linear-in-$δ$ rank-three integer energy paired with one quadratic coboundary and sequential three-stage boundary coupling yields rate $1-δ^2$ for NAND and NOR. Finally, exact cyclic-word obstructions prove that rank three, linear noise dependence, and $O(δ^2)$ coercive drift are sharp within the class of uniformly bounded $u$-only cyclic Lyapunov potentials.",
+      "published": "2026-12-21T12:18:28Z",
+      "updated": "2026-12-21T12:18:28Z",
+      "authors": [
+        "Rick Fritschek",
+        "Rafael F. Schaefer"
+      ],
+      "categories": [
+        "cs.IT",
+        "math.PR"
+      ],
+      "primary": "cs.IT",
+      "comment": "22 pages, 3 figures, 9 tables",
+      "url": "https://arxiv.org/abs/2612.34641",
+      "score": 17.89,
+      "group": "Math"
+    },
+    {
+      "id": "2612.34627",
+      "title": "Topology of the moduli spaces $M_{\\ell}(S^n)$ and $\\overline{M}_{\\ell}(S^n)$",
+      "summary": "Let $M_\\ell(S^n)$ be the space of $\\ell$ distinct labeled points on $S^n$ modulo the full Möbius group. For $n\\le\\ell-2$ it is a rank-truncated slice of the positive semidefinite (PSD) cone minus a union of exposed faces, hence contractible in the stable range $n\\ge\\ell-2$; for $n=\\ell-3$ its rational $H^*_c$ is $Q^{(\\ell-2)!}$ in degree $\\ell-3$ and $Q$ in top degree. For the $S_\\ell$-action we build a symmetric Deligne--Mumford-type quartet compactification $\\overline{M}_\\ell(S^n)$ from four-point Möbius invariants, contractible in the stable range, with boundary covered by products of smaller ones and the nerve of the space of phylogenetic trees; so the middle group is the sign-twisted Whitehouse module. Balanced configurations give Euler characteristics of all permutation-fixed loci; we also find those of constant-span strata and the cohomology for $n=\\ell-4$, without Poincaré duality (no rational fundamental class need exist). For $n<\\ell-2$, $H^*(\\overline{M}_\\ell(S^n);Q)$ is governed by the spaces $K_{n,d}$ of trace-one PSD forms of rank $\\le n$, whose cohomology rings and $O(d)$-action we find. For $n\\equiv2,3\\pmod4$ we find it for all $\\ell$ as an $S_{\\ell-1}$-module via rooted forests decorated by Gram classes of $K_{n,d}$; an implicit exponential generating function gives all Betti numbers; each degree is a free FI-module, finitely generated iff $n$ is odd. For $n\\equiv3\\pmod4$ the Gram classes are exactly those vanishing on the boundary and span a square-zero ideal. For $n\\equiv0\\pmod4$ the same series gives the Betti numbers; for even $n$ forgetful pullbacks of Gram classes generate the ring. For $n\\equiv1\\pmod4$ we reduce to an injectivity claim verified in a range. For $n=3$ we find the ring for $\\ell\\le13$, prove rational formality, and compute $H^*_c(M_8(S^3);Q)$ as an $S_8$-module.",
+      "published": "2026-12-21T12:11:04Z",
+      "updated": "2026-12-21T12:11:04Z",
+      "authors": [
+        "Boris Botvinnik",
+        "Alexander I. Suciu"
+      ],
+      "categories": [
+        "math.AT",
+        "math.AG",
+        "math.CO",
+        "math.DG"
+      ],
+      "primary": "math.AT",
+      "comment": "91pages",
+      "url": "https://arxiv.org/abs/2612.34627",
+      "score": 17.88,
+      "group": "Math"
+    },
+    {
+      "id": "2612.34609",
+      "title": "Pure privacy for structured problems in polynomial time",
+      "summary": "We study pure differentially private (DP) estimation and optimization problems with low-rank or sparse structure. Information-theoretically, the privacy cost of these problems scales with the small intrinsic dimension of the underlying structure. Existing algorithms face a tension: higher-dimensional convex relaxations enable efficient computation but incur privacy costs scaling with the larger ambient dimension, whereas working directly in the intrinsic dimension loses convexity. We resolve this tension with polynomial-time algorithms whose privacy cost scales with the intrinsic dimension, obtaining the following results. (1) For the two-community stochastic block model, we achieve $\\varepsilon$-edge-DP weak recovery for every fixed $\\varepsilon>0$ above the Kesten-Stigum threshold, and strong recovery when the signal-to-noise ratio diverges. (2) For MaxCut on $m$-edge graphs of $τ$-threshold rank at most $r$, we achieve additive error $O(τm)$ under $\\varepsilon$-edge-DP in time $n^{O(r/τ^2)}$ when the average degree $d$ satisfies $\\varepsilon d\\geΩ(r/τ^3)$. (3) For estimating a $k$-sparse Gaussian mean of norm at most $R$, we achieve error $α$ under $\\varepsilon$-DP with $\\widetilde{O}(k^2/α^2+k/(α\\varepsilon)+k\\log R/\\varepsilon)$ samples. (4) For list-decodable mean estimation in $\\mathbb{R}^d$ with inlier fraction $α<1/2$ and mean norm at most $R$, we output $O(1/α)$ candidates under $\\varepsilon$-DP with optimal error using $\\widetilde{O}(d/α+d\\log R/(\\varepsilonα^5))$ samples for bounded covariance. The key ingredient behind all our results is a sketch-and-decode framework that runs the exponential mechanism over low-dimensional linear sketches of a convex relaxation and applies a public decoder using restricted isometry. It also recovers optimal pure-DP guarantees for query release, including two-way marginals.",
+      "published": "2026-12-21T11:58:22Z",
+      "updated": "2026-12-21T11:58:22Z",
+      "authors": [
+        "Hongjie Chen",
+        "Deepak Narayanan Sridharan",
+        "David Steurer"
+      ],
+      "categories": [
+        "cs.DS",
+        "cs.LG",
+        "math.ST",
+        "stat.ML"
+      ],
+      "primary": "cs.DS",
+      "comment": "Abstract shortened to meet arXiv requirements",
+      "url": "https://arxiv.org/abs/2612.34609",
+      "score": 20.86,
+      "group": "Math"
+    },
+    {
+      "id": "2612.34446",
+      "title": "Boundary Layer Limits for Markovian Approximations of the Volterra Square-Root Process",
+      "summary": "We study regularized Volterra square-root processes as $C_n=k_n(0)$, the value of the approximating kernel at the origin, diverges. The normalized logarithmic depth $\\log(1/X_T^n)/C_n$ converges in distribution to a non-degenerate limit with an atom of mass $1-p_0(T)$ at zero. Conditional on positive logarithmic depth, the limiting law is an exponential mixture governed by the memory-dependent Feller immigration rate. At two times separated by $e^{-κC_n+o(C_n)}$, the probability that both depths exceed their respective thresholds $θ_1,θ_2>0$ converges to the one-time probability at depth $\\max\\{θ_1,θ_2,θ_1+θ_2-κ\\}$. On this time scale the cumulative occupation fraction converges to a random linear function, whereas the logarithmic depth clipped to $[0,L]$ with $L>κ$ fails to be tight in the Skorokhod $J_1$ topology. We characterize the Laplace transform of the mixing measure through a fractional Riccati equation with forcing generated by concentration of mass in the initial layer, thereby resolving the internal structure of the zero atom in the rough limit. Shallow boundary asymptotics are governed by an indicial root defined through the beta function. A logarithmic-time transformation yields a discrete spectral representation of the renewal potential density, with an explicit first nonzero spectral rate and, in the absence of mean reversion, a second-order expansion whose second coefficient vanishes at $β_*=1/2$. For geometric exponential-sum approximations, we also identify a joint local limit for the state and immigration in polynomial windows below the regularization state scale, including mean reversion.",
+      "published": "2026-12-21T10:07:34Z",
+      "updated": "2026-12-21T10:07:34Z",
+      "authors": [
+        "Akihiro Tanaka"
+      ],
+      "categories": [
+        "math.PR",
+        "q-fin.MF"
+      ],
+      "primary": "math.PR",
+      "comment": "52 pages",
+      "url": "https://arxiv.org/abs/2612.34446",
+      "score": 14.71,
+      "group": "Econ"
+    },
+    {
+      "id": "2612.33978",
+      "title": "Building Reliable Enterprise AI Systems: Retrieval, Tool Use and Agentic Decisions in Financial Reports",
+      "summary": "When should a document answering system retrieve more evidence? We evaluate hybrid retrieval on 2,150 table-only or prose-only questions from FinQA and TAT-QA. We then compare fixed and model-directed retrieval with a frozen Qwen3.5-4B. On 32 FinQA questions, direct answers matched two references, tool-assisted answers matched 11 and adding a second page matched 13. The agent never requested more evidence and matched 11. Reversing action labels changed 30 of 32 decisions. On a separate subset of 200 questions, checking for missing terms retained all 11 additional complete evidence sets found by fixed expansion while skipping 55 second pages. This result concerns evidence coverage. On 16 of those questions, a verification-triggered retry doubled token use and left strict agreement unchanged at 8 of 16. The experiments distinguish what the retriever finds, what the model sees and what the calculation establishes.",
+      "published": "2026-12-21T04:14:58Z",
+      "updated": "2026-12-21T04:14:58Z",
+      "authors": [
+        "Alina Khaybullina"
+      ],
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CE",
+        "cs.IR",
+        "q-fin.GN"
+      ],
+      "primary": "cs.LG",
+      "comment": "",
+      "url": "https://arxiv.org/abs/2612.33978",
+      "score": 18.72,
+      "group": "Econ"
+    },
+    {
+      "id": "2612.33918",
+      "title": "Optimal Variance Swaps",
+      "summary": "This paper develops a nonparametric estimator of the generalized variance swap with maximal Sharpe ratio. A single convex contract function sets both the weights of the replicating option strip and the delta hedge in the forward, so that the data determine where variance exposure accrues. The investment problem is a projection of the unit payoff onto the closed convex cone of attainable swap payoffs. We estimate the contract function in a reproducing kernel Hilbert space and derive finite-sample bounds under temporal dependence. The estimated payoff and its Sharpe ratio are consistent, even if no contract function attains the optimum and convexity is imposed on a finite grid. In S&P 500 index options from 1997 to 2023, the gains accrue to the buyer of variance, and the monthly long contract earns an annualized out-of-sample Sharpe ratio of 0.81, against -0.41 for the VIX contract.",
+      "published": "2026-12-21T03:22:09Z",
+      "updated": "2026-12-21T03:22:09Z",
+      "authors": [
+        "Emanuele Luzzi",
+        "Paul Schneider",
+        "Rohan Sen"
+      ],
+      "categories": [
+        "stat.ML",
+        "cs.LG",
+        "econ.EM",
+        "q-fin.PR"
+      ],
+      "primary": "stat.ML",
+      "comment": "",
+      "url": "https://arxiv.org/abs/2612.33918",
+      "score": 14.14,
+      "group": "Econ"
+    },
+    {
+      "id": "2612.33680",
+      "title": "Choquet quantiles: minimal axioms, worst-case representations and risk sharing",
+      "summary": "A Choquet quantile is a Choquet integral with respect to a binary capacity. Liu, Mao and Wang characterised them by ordinality, showed that every worst-case Value-at-Risk (VaR) is one, and that an inf-convolution of Choquet quantiles is one or $-\\infty$. We study three questions raised by their results. First, a functional on the bounded measurable functions over any algebra is a Choquet quantile if and only if it commutes with translations and with the clamps $X\\mapsto X\\vee c$ and $X\\mapsto X\\wedge c$; no monotonicity or continuity is assumed. Second, with $α$ the tail probability of the VaR, on a finite space the levels at which a Choquet quantile is a worst-case VaR form an interval $(α^*,1)$ or $[α^*,1)$, with $α^*$ and the endpoint given by linear programmes; the least number of priors need not be monotone in $α$. On general spaces, closedness from below is necessary but not sufficient, and we give a per-set criterion for finitely additive priors. Third, the inf-convolution of worst-case VaRs at levels $α_i$ need not be one at level $\\sum_i α_i$, even with one prior per agent; on finite spaces we give the exact level set, and on infinite spaces it can be a worst-case VaR at no level.",
+      "published": "2026-12-20T21:42:37Z",
+      "updated": "2026-12-20T21:42:37Z",
+      "authors": [
+        "Hirbod Assa"
+      ],
+      "categories": [
+        "q-fin.RM"
+      ],
+      "primary": "q-fin.RM",
+      "comment": "37 pages, 1 figure, 1 table; includes online supplement",
+      "url": "https://arxiv.org/abs/2612.33680",
+      "score": 12.17,
+      "group": "Econ"
+    },
+    {
+      "id": "2612.33234",
+      "title": "The price of solidarity in transferable-utility games",
+      "summary": "When people or firms create value together, a set of rules often prescribes how they share the benefits and the costs. These rules are typically simple, transparent, and based on fairness considerations; examples include uniform/proportional pricing and discrimination-free pricing in insurance. However, a given set of rules might generate welfare allocations that are coalitionally unstable: a group of members may receive less than it could obtain by leaving and cooperating on its own, in which case the arrangement shrinks or dissolves. This paper analyzes the most efficient way to make a given allocation coalitionally stable. We consider three approaches: subsidies, relaxing the prescribed division of benefits and costs, or a mixed approach. To do so, we introduce the novel notion of the implementation frontier, which gives the smallest deviation from the prescribed division that keeps every group in the arrangement for a given level of subsidy. We prove that committing a subsidy to the whole arrangement never costs more than topping up individual members after they agree on a division, and that it can cost less. Motivated by insurance, we apply the framework to risk-sharing pools where the regulator prescribes fair premiums. For a pool of employers, we compare the implementation frontiers of actuarially fair, unawareness and discrimination-free pricing rules and determine the subsidy needed to prevent the pool from breaking up. Using this framework, regulators and sponsors can assess whether a fair pricing rule keeps the pool viable for the protected group and how much external subsidy is needed to retain all members.",
+      "published": "2026-12-20T13:10:53Z",
+      "updated": "2026-12-20T13:10:53Z",
+      "authors": [
+        "Christopher Blier-Wong",
+        "Jean-Gabriel Lauzier",
+        "Andreas Tsanakas"
+      ],
+      "categories": [
+        "econ.TH",
+        "math.OC",
+        "q-fin.RM"
+      ],
+      "primary": "econ.TH",
+      "comment": "",
+      "url": "https://arxiv.org/abs/2612.33234",
+      "score": 11.46,
+      "group": "Econ"
+    },
+    {
+      "id": "2612.32551",
+      "title": "Learning to Filter and Control: A Deep FBSDE Approach to Partial Information",
+      "summary": "Stochastic control problems with latent factors arise naturally in many applications involving decision-making under uncertainty, yet they often do not admit closed-form optimal strategies. Moreover, when the state space is high-dimensional, or when the filter has no closed form, approximating optimal controls often proves challenging. Here, we propose a deep learning method that scales well with dimension and can handle settings where no closed-form filters are available. In our approach, a recurrent neural network first learns the filter from simulated paths of the latent factor and the observations. We then use a deep Picard iteration to solve the forward-backward stochastic differential equation that characterizes the optimal control, with the learned filter in place of the exact one. We test the method on two classes of control problems with latent information: multi-asset optimal execution, with both linear and nonlinear filters, and portfolio selection. Through extensive numerical experiments with up to $50$ assets, we demonstrate that the learned policies are close to optimal, with mean relative control errors below 2.5\\% and estimated mean relative value losses below 0.05\\%.",
+      "published": "2026-12-19T20:08:34Z",
+      "updated": "2026-12-19T20:08:34Z",
+      "authors": [
+        "Bilal Saleh Husain",
+        "Sebastian Jaimungal"
+      ],
+      "categories": [
+        "q-fin.MF",
+        "cs.LG",
+        "math.OC",
+        "math.PR"
+      ],
+      "primary": "q-fin.MF",
+      "comment": "22 pages, 9 Figures, 8 Tables",
+      "url": "https://arxiv.org/abs/2612.32551",
+      "score": 14.54,
+      "group": "Econ"
+    },
+    {
+      "id": "2612.31148",
+      "title": "Beyond DeepLOB: Novel Deep Learning Architectures for Mid-Price Prediction of Limit Order Book",
+      "summary": "The prediction of short-term mid-price movements from the limit order book (LOB) data is a central problem in market microstructure. DeepLOB, a widely used reference architecture, processes LOB features through a shared convolutional pathway, without separate normalization of price and volume information, explicit conditioning on the instantaneous market state, or attention-based temporal aggregation. This paper investigates three novel architectures, each targeting one of these characteristics. Price volume separated LOB (PVSLOB) separates price, volume and derived features into independent streams with stream-specific normalization. Volatility gated LOB (VGLOB) conditions the learned representation on bid--ask spread and order book imbalance through feature-wise linear modulation. Sparse attention LOB (SAL) introduces sparse self-attention between the DeepLOB backbone and its recurrent layer. All models are evaluated on the FI-2010 dataset under a common protocol using seven training days, a three-day test set, prediction horizons of 10, 50 and 100 events, and three random seeds. We identify the models that perform the best across the three horizons. PVSLOB achieves the highest Macro-F1 of $92.41 \\pm 0.12$ at the 100-event horizon, compared with $89.18 \\pm 0.94$ for the baseline, while VGLOB achieves the largest improvement at the 10-event horizon.",
+      "published": "2026-12-18T16:56:19Z",
+      "updated": "2026-12-18T16:56:19Z",
+      "authors": [
+        "Sreraman Muralidharan"
+      ],
+      "categories": [
+        "cs.LG",
+        "q-fin.CP",
+        "q-fin.TR"
+      ],
+      "primary": "cs.LG",
+      "comment": "",
+      "url": "https://arxiv.org/abs/2612.31148",
+      "score": 10.78,
+      "group": "Econ"
+    },
+    {
+      "id": "2612.30728",
+      "title": "Building AI Agents for Nonstationary Environments in Finance and Beyond",
+      "summary": "Many systems that learn to make a sequence of decisions by trial and error are built on the assumption that the world they act in does not change over time. Real data, such as stock market prices, routinely break this assumption. A common view is that a learner facing a changing world should update its beliefs as quickly as possible. We show that this view is incomplete: the right choice depends on whether the changes alter which decision is best, or only how good each decision is. We study this question in two settings. In a small simulated maze where the amount of randomness drifts over time but the best route never changes, cautious learners that average over long histories make the fewest costly mistakes, while fast-adapting learners make the most. In about eight and a half years of daily prices of a widely traded fund that follows five hundred large American companies, where the best decision does appear to change over time, the cautious learners lose money and only the learners that keep adapting earn a positive return. One of these adaptive learners is a new method we propose. It summarizes the recent behavior of the environment with a compact matrix factorization, keeps that summary consistent from one day to the next so that it does not jump around, and adds a measure of how much the recent behavior departs from the summary. In the fund application, it gained about twenty-two percent and had the smallest peak-to-trough loss of all strategies tested, although simply buying and holding the fund earned more. The results suggest a simple question practitioners can ask before choosing a learning method: does the change in my data reverse which action is best?",
+      "published": "2026-12-18T13:26:32Z",
+      "updated": "2026-12-18T13:26:32Z",
+      "authors": [
+        "Irene Aldridge"
+      ],
+      "categories": [
+        "econ.EM",
+        "cs.GT",
+        "eess.SY",
+        "q-fin.PM"
+      ],
+      "primary": "econ.EM",
+      "comment": "17 pages",
+      "url": "https://arxiv.org/abs/2612.30728",
+      "score": 14.98,
+      "group": "Econ"
+    },
+    {
+      "id": "2612.30107",
+      "title": "When Shared Inputs Prevent Heavy Tails from Slowing Model Selection: A Minimax Separation",
+      "summary": "Selecting among models with similar performance can require many evaluations, especially when rare large losses affect their ranking. We study how evaluating models on common inputs changes the optimal rate of selection by Expected Shortfall (ES), the average loss over a fixed upper-tail fraction, and what remains achievable from independent evaluations. For $K$ candidates and one reference, we characterize model selection under synchronized evaluation on common inputs and independent evaluation, using the same marginal loss distributions and $n$ observations per model. The reference loss has a bounded $p$th moment, with $1<p<2$, while differences between candidate and reference losses on the same input have uniformly bounded $L^r$ norms, with $2\\le r\\le\\infty$. Over this class with fixed moment bounds, we establish matching minimax rates for expected simple regret, defined as the expected ES gap between the selected candidate and the best candidate. The rates are $\\sqrt{\\log K/n}$ under synchronized evaluation and $(\\log K/n)^{γ(p,r)}$ under independent evaluation, where $γ(p,r)=p(1-1/r)/(p+2-2p/r)<1/2$. The slower minimax rate under independent sampling persists with bounded loss differences, even when the reference distribution and all population quantiles at the ES level are known. In controlled experiments, we compare how many evaluations are needed to select the best model with the same accuracy. As models become closer in tail risk, this number grows faster with independent samples than with shared inputs. On held-out medical claims, synchronization raises correct-selection probability from $0.144$ to $0.831$ at equal cost. We also find gains on language model benchmarks and in selecting SPX option hedges. These results guide evaluation design: coordinating inputs across models can reduce the budget needed to achieve a given expected ES gap from the best candidate.",
+      "published": "2026-12-18T06:02:24Z",
+      "updated": "2026-12-18T06:02:24Z",
+      "authors": [
+        "Tenghan Zhong"
+      ],
+      "categories": [
+        "stat.ML",
+        "cs.LG",
+        "math.ST",
+        "q-fin.RM"
+      ],
+      "primary": "stat.ML",
+      "comment": "Accepted at ICLR 2027. 39 pages, 3 figures",
+      "url": "https://arxiv.org/abs/2612.30107",
+      "score": 14.37,
+      "group": "Econ"
+    },
+    {
+      "id": "2612.26143",
+      "title": "Sequential Admission and Predictive Participation of Symbolic Rules in Self-Evolving Agents under Delayed Feedback",
+      "summary": "When a self-evolving forecasting agent proposes a new symbolic rule, the holding-period return labels required to validate it have not yet settled. When should the rule be formally admitted, and how much may it participate during probation? We propose Martingale-CEGAR, decoupling reversible probationary weight from formal structural commitment. Candidates accumulate evidence across interleaved substreams matching the minimum causal settlement lag, latch daily, and commit at five-day decision boundaries. Absolute admission (CalAbs) tests cross-sectional ranking skill; same-stream joint admission (CalIUT) further requires paired rank gain over the parent on the same substream and step. Under explicit conditional-null assumptions on realized effective scores, we bound both online formal-promotion FDR (and time-uniform SupFDR) and the expected true-null shadow weight ratio at any pre-specified time and asset. In historical replays on CSI 300 and CSI 500 constituents, promotions occur in both pools under CalAbs, whereas all four BalancedIUT joint-gating paths record zero promotions. On CSI 500 under CalAbs, CART and LLM proposers promote 18 and 20 nodes over the full trajectory including warmup, achieving formal non-root participation in 393 and 357 of 432 evaluation epochs. The LLM proposer attains a five-day RankIC higher by 0.00092 and a full-sample Net Sharpe ratio lower by 0.0120. Across both pools and three historical windows, all six paired 95% confidence intervals for proposer Net Sharpe differences span zero, as do intervals comparing downstream deep-tail free-boundary exits against the matched no-risk baseline.",
+      "published": "2026-12-16T08:38:49Z",
+      "updated": "2026-12-16T08:38:49Z",
+      "authors": [
+        "Weiran Zhao",
+        "Ting Gao"
+      ],
+      "categories": [
+        "stat.AP",
+        "q-fin.CP",
+        "q-fin.ST",
+        "stat.ML"
+      ],
+      "primary": "stat.AP",
+      "comment": "41 pages, 5 figures, 25 tables (10 main, 15 appendix)",
+      "url": "https://arxiv.org/abs/2612.26143",
+      "score": 10.58,
+      "group": "Econ"
+    }
+  ]
+}

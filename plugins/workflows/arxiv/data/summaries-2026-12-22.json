@@ -1,0 +1,252 @@
+{
+  "auto": true,
+  "autoReason": "模型调用失败: Invalid \\escape: line 15 column 31 (char 654)",
+  "headline": "arXiv 今日精选：自动摘要模式",
+  "overview": "今天选出 20 篇数学、理论物理与量化经济新投稿。中文精读模型本次未成功调用（模型调用失败: Invalid \\escape: line 15 column 31 (char 654)），这里仅保留原文标题与摘要要点，供快速浏览。",
+  "observations": [
+    "本篇为自动兜底版本，未经过模型润色；可稍后重新运行生成完整中文精读。"
+  ],
+  "papers": {
+    "2612.34759": {
+      "titleZh": "Brickwork circuits are approximate unitary 2-designs in logarithmic depth",
+      "why": "The convergence of random quantum circuits to the Haar measure has been studied extensively in quantum information theory.",
+      "points": [
+        "The convergence of random quantum circuits to the Haar measure has been studied extensively in quantum information theory.",
+        "In particular, there has been growing interest in constructing approximate unitary $t$-designs in sublinear depth with relative error guarantees.",
+        "For standard random circuit architectures such as brickwork circuits, it has remained open whether sublinear depth suffices."
+      ],
+      "keywords": [
+        "quant-ph"
+      ]
+    },
+    "2612.34743": {
+      "titleZh": "Entanglement Harvesting with a Minimum Observable Length",
+      "why": "Many approaches to quantum gravity suggest that nature has a smallest resolvable length.",
+      "points": [
+        "Many approaches to quantum gravity suggest that nature has a smallest resolvable length.",
+        "We study how such a length affects entanglement harvesting, the extraction of vacuum entanglement by two local probes.",
+        "The minimal length enters through a quartic correction to the dispersion relation of a massless scalar field, built on a curved momentum space so that Lorentz invariance survives in deformed form, and the field is probed by two Unruh--DeWitt detectors in uniform antiparallel acceleration."
+      ],
+      "keywords": [
+        "quant-ph"
+      ]
+    },
+    "2612.34722": {
+      "titleZh": "Covariant quantum mechanics in curved spacetimes: From black hole horizons to minisuperspace cosmology",
+      "why": "We write the dynamics of a relativistic particle in terms of velocity components along a set of translation one-forms \\(ξ^{a}{}_μ\\), so that each term of the Euler--Lagrange equations is separately covariant, and derive the associated Poisson structure; classically this is Hamel's formulation in quasi-velocities.",
+      "points": [
+        "We write the dynamics of a relativistic particle in terms of velocity components along a set of translation one-forms \\(ξ^{a}{}_μ\\), so that each term of the Euler--Lagrange equations is separately covariant, and derive the associated Poisson structure; classically this is Hamel's formulation in quasi-velocities.",
+        "The translation fields define a quantization prescription: the momenta are represented by the vector fields \\(-iξ_{a}\\), and requiring these operators to be symmetric fixes the inner-product measure.",
+        "In time-independent gravitational backgrounds this yields Schrödinger equations, with a gravitomagnetic potential in the stationary case, that differ from the minimally coupled Klein--Gordon equation by a single potential of order \\(\\hbar^{2}\\) determined by the translation fields."
+      ],
+      "keywords": [
+        "gr-qc"
+      ]
+    },
+    "2612.34612": {
+      "titleZh": "Quantum Epistasis Model: Learning Higher-Order Protein Fitness Dependencies from Pairwise Quantum Interactions",
+      "why": "Reconstructing protein fitness landscapes from limited experimental measurements is challenging due to the combinatorial growth of genotype space and higher-order epistatic interactions.",
+      "points": [
+        "Reconstructing protein fitness landscapes from limited experimental measurements is challenging due to the combinatorial growth of genotype space and higher-order epistatic interactions.",
+        "Walsh expansions provide an established framework for modeling these dependencies, but explicitly incorporating higher-order interactions increases the number of candidate features.",
+        "We introduce the Quantum Epistasis Model (QEM), a supervised variational quantum framework that represents genotype-to-fitness relationships through computational-basis probabilities."
+      ],
+      "keywords": [
+        "quant-ph"
+      ]
+    },
+    "2612.34430": {
+      "titleZh": "Syndrome-Verified Neural Pre-Decoding for Quantum Error Correction",
+      "why": "Practical fault-tolerant quantum computing requires decoders that combine high logical accuracy with low per-shot overhead under realistic circuit-level noise.",
+      "points": [
+        "Practical fault-tolerant quantum computing requires decoders that combine high logical accuracy with low per-shot overhead under realistic circuit-level noise.",
+        "However, classical algorithmic decoders repeatedly run costly iterative inference or algebraic search even on recurring local fault patterns, whereas standalone neural decoders rely on large models and massive training budgets while producing logical predictions that cannot be verified against the observed syndrome.",
+        "Here we present a syndrome-verified, backend-agnostic neural pre-decoding framework operating directly on the circuit-level detector error model (DEM)."
+      ],
+      "keywords": [
+        "quant-ph"
+      ]
+    },
+    "2612.34790": {
+      "titleZh": "Topological Realization, Ray-Knight Compactification, and Branch-Point Obstructions for Pseudofinite Reversible Markov Chains",
+      "why": "Aldous conjectured that the measure-theoretic limits of sequences of finite reversible Markov chains without $L^2$-cutoff, constructed by Towsner (Electron.",
+      "points": [
+        "Aldous conjectured that the measure-theoretic limits of sequences of finite reversible Markov chains without $L^2$-cutoff, constructed by Towsner (Electron.",
+        "J.",
+        "Probab., 2015), admit a natural complete separable metrization -- such as the time-weighted $L^2$ transition-density metric $d(x_1,x_2) = (\\int_0^\\infty \\int (\\hat{p}_t(x_1,y)-\\hat{p}_t(x_2,y))^2 e^{-t}\\,dπ(y)\\,dt)^{1/2}$ -- making the limiting Markov process Feller."
+      ],
+      "keywords": [
+        "math.PR"
+      ]
+    },
+    "2612.34768": {
+      "titleZh": "The planar Michie-King evolution below critical mass",
+      "why": "We extend the global existence result announced by Bors and Stańczy for the classical Michie-King evolution (Commun.",
+      "points": [
+        "We extend the global existence result announced by Bors and Stańczy for the classical Michie-King evolution (Commun.",
+        "Math.",
+        "Phys."
+      ],
+      "keywords": [
+        "math.AP"
+      ]
+    },
+    "2612.34641": {
+      "titleZh": "Non-Reconstruction for Every Common Boolean Gate on the Noisy Two-Dimensional Grid",
+      "why": "An unbiased bit is broadcast through the directed two-dimensional triangular grid, where every edge is an independent binary symmetric channel with crossover probability $δ\\in(0,1/2)$, every interior vertex applies one common deterministic two-input Boolean rule, and the complete row at depth $k$ is observed.",
+      "points": [
+        "An unbiased bit is broadcast through the directed two-dimensional triangular grid, where every edge is an independent binary symmetric channel with crossover probability $δ\\in(0,1/2)$, every interior vertex applies one common deterministic two-input Boolean rule, and the complete row at depth $k$ is observed.",
+        "Makur, Mossel, and Polyanskiy conjectured non-reconstruction for every common rule at every positive noise level and settled AND and XOR.",
+        "Bresler, Guo, and Polyanskiy proved non-reconstruction for all common rules at sufficiently small positive noise, leaving the full interval $0<δ<1/2$ open because local channel degradation does not automatically induce noise monotonicity in nonlinear gate networks."
+      ],
+      "keywords": [
+        "cs.IT"
+      ]
+    },
+    "2612.34627": {
+      "titleZh": "Topology of the moduli spaces $M_{\\ell}(S^n)$ and $\\overline{M}_{\\ell}(S^n)$",
+      "why": "Let $M_\\ell(S^n)$ be the space of $\\ell$ distinct labeled points on $S^n$ modulo the full Möbius group.",
+      "points": [
+        "Let $M_\\ell(S^n)$ be the space of $\\ell$ distinct labeled points on $S^n$ modulo the full Möbius group.",
+        "For $n\\le\\ell-2$ it is a rank-truncated slice of the positive semidefinite (PSD) cone minus a union of exposed faces, hence contractible in the stable range $n\\ge\\ell-2$; for $n=\\ell-3$ its rational $H^*_c$ is $Q^{(\\ell-2)!}$ in degree $\\ell-3$ and $Q$ in top degree.",
+        "For the $S_\\ell$-action we build a symmetric Deligne--Mumford-type quartet compactification $\\overline{M}_\\ell(S^n)$ from four-point Möbius invariants, contractible in the stable range, with boundary covered by products of smaller ones and the nerve of the space of phylogenetic trees; so the middle group is the sign-twisted Whitehouse module."
+      ],
+      "keywords": [
+        "math.AT"
+      ]
+    },
+    "2612.34609": {
+      "titleZh": "Pure privacy for structured problems in polynomial time",
+      "why": "We study pure differentially private (DP) estimation and optimization problems with low-rank or sparse structure.",
+      "points": [
+        "We study pure differentially private (DP) estimation and optimization problems with low-rank or sparse structure.",
+        "Information-theoretically, the privacy cost of these problems scales with the small intrinsic dimension of the underlying structure.",
+        "Existing algorithms face a tension: higher-dimensional convex relaxations enable efficient computation but incur privacy costs scaling with the larger ambient dimension, whereas working directly in the intrinsic dimension loses convexity."
+      ],
+      "keywords": [
+        "cs.DS"
+      ]
+    },
+    "2612.34446": {
+      "titleZh": "Boundary Layer Limits for Markovian Approximations of the Volterra Square-Root Process",
+      "why": "We study regularized Volterra square-root processes as $C_n=k_n(0)$, the value of the approximating kernel at the origin, diverges.",
+      "points": [
+        "We study regularized Volterra square-root processes as $C_n=k_n(0)$, the value of the approximating kernel at the origin, diverges.",
+        "The normalized logarithmic depth $\\log(1/X_T^n)/C_n$ converges in distribution to a non-degenerate limit with an atom of mass $1-p_0(T)$ at zero.",
+        "Conditional on positive logarithmic depth, the limiting law is an exponential mixture governed by the memory-dependent Feller immigration rate."
+      ],
+      "keywords": [
+        "math.PR"
+      ]
+    },
+    "2612.33978": {
+      "titleZh": "Building Reliable Enterprise AI Systems: Retrieval, Tool Use and Agentic Decisions in Financial Reports",
+      "why": "When should a document answering system retrieve more evidence?",
+      "points": [
+        "When should a document answering system retrieve more evidence?",
+        "We evaluate hybrid retrieval on 2,150 table-only or prose-only questions from FinQA and TAT-QA.",
+        "We then compare fixed and model-directed retrieval with a frozen Qwen3.5-4B."
+      ],
+      "keywords": [
+        "cs.LG"
+      ]
+    },
+    "2612.33918": {
+      "titleZh": "Optimal Variance Swaps",
+      "why": "This paper develops a nonparametric estimator of the generalized variance swap with maximal Sharpe ratio.",
+      "points": [
+        "This paper develops a nonparametric estimator of the generalized variance swap with maximal Sharpe ratio.",
+        "A single convex contract function sets both the weights of the replicating option strip and the delta hedge in the forward, so that the data determine where variance exposure accrues.",
+        "The investment problem is a projection of the unit payoff onto the closed convex cone of attainable swap payoffs."
+      ],
+      "keywords": [
+        "stat.ML"
+      ]
+    },
+    "2612.33680": {
+      "titleZh": "Choquet quantiles: minimal axioms, worst-case representations and risk sharing",
+      "why": "A Choquet quantile is a Choquet integral with respect to a binary capacity.",
+      "points": [
+        "A Choquet quantile is a Choquet integral with respect to a binary capacity.",
+        "Liu, Mao and Wang characterised them by ordinality, showed that every worst-case Value-at-Risk (VaR) is one, and that an inf-convolution of Choquet quantiles is one or $-\\infty$.",
+        "We study three questions raised by their results."
+      ],
+      "keywords": [
+        "q-fin.RM"
+      ]
+    },
+    "2612.33234": {
+      "titleZh": "The price of solidarity in transferable-utility games",
+      "why": "When people or firms create value together, a set of rules often prescribes how they share the benefits and the costs.",
+      "points": [
+        "When people or firms create value together, a set of rules often prescribes how they share the benefits and the costs.",
+        "These rules are typically simple, transparent, and based on fairness considerations; examples include uniform/proportional pricing and discrimination-free pricing in insurance.",
+        "However, a given set of rules might generate welfare allocations that are coalitionally unstable: a group of members may receive less than it could obtain by leaving and cooperating on its own, in which case the arrangement shrinks or dissolves."
+      ],
+      "keywords": [
+        "econ.TH"
+      ]
+    },
+    "2612.32551": {
+      "titleZh": "Learning to Filter and Control: A Deep FBSDE Approach to Partial Information",
+      "why": "Stochastic control problems with latent factors arise naturally in many applications involving decision-making under uncertainty, yet they often do not admit closed-form optimal strategies.",
+      "points": [
+        "Stochastic control problems with latent factors arise naturally in many applications involving decision-making under uncertainty, yet they often do not admit closed-form optimal strategies.",
+        "Moreover, when the state space is high-dimensional, or when the filter has no closed form, approximating optimal controls often proves challenging.",
+        "Here, we propose a deep learning method that scales well with dimension and can handle settings where no closed-form filters are available."
+      ],
+      "keywords": [
+        "q-fin.MF"
+      ]
+    },
+    "2612.31148": {
+      "titleZh": "Beyond DeepLOB: Novel Deep Learning Architectures for Mid-Price Prediction of Limit Order Book",
+      "why": "The prediction of short-term mid-price movements from the limit order book (LOB) data is a central problem in market microstructure.",
+      "points": [
+        "The prediction of short-term mid-price movements from the limit order book (LOB) data is a central problem in market microstructure.",
+        "DeepLOB, a widely used reference architecture, processes LOB features through a shared convolutional pathway, without separate normalization of price and volume information, explicit conditioning on the instantaneous market state, or attention-based temporal aggregation.",
+        "This paper investigates three novel architectures, each targeting one of these characteristics."
+      ],
+      "keywords": [
+        "cs.LG"
+      ]
+    },
+    "2612.30728": {
+      "titleZh": "Building AI Agents for Nonstationary Environments in Finance and Beyond",
+      "why": "Many systems that learn to make a sequence of decisions by trial and error are built on the assumption that the world they act in does not change over time.",
+      "points": [
+        "Many systems that learn to make a sequence of decisions by trial and error are built on the assumption that the world they act in does not change over time.",
+        "Real data, such as stock market prices, routinely break this assumption.",
+        "A common view is that a learner facing a changing world should update its beliefs as quickly as possible."
+      ],
+      "keywords": [
+        "econ.EM"
+      ]
+    },
+    "2612.30107": {
+      "titleZh": "When Shared Inputs Prevent Heavy Tails from Slowing Model Selection: A Minimax Separation",
+      "why": "Selecting among models with similar performance can require many evaluations, especially when rare large losses affect their ranking.",
+      "points": [
+        "Selecting among models with similar performance can require many evaluations, especially when rare large losses affect their ranking.",
+        "We study how evaluating models on common inputs changes the optimal rate of selection by Expected Shortfall (ES), the average loss over a fixed upper-tail fraction, and what remains achievable from independent evaluations.",
+        "For $K$ candidates and one reference, we characterize model selection under synchronized evaluation on common inputs and independent evaluation, using the same marginal loss distributions and $n$ observations per model."
+      ],
+      "keywords": [
+        "stat.ML"
+      ]
+    },
+    "2612.26143": {
+      "titleZh": "Sequential Admission and Predictive Participation of Symbolic Rules in Self-Evolving Agents under Delayed Feedback",
+      "why": "When a self-evolving forecasting agent proposes a new symbolic rule, the holding-period return labels required to validate it have not yet settled.",
+      "points": [
+        "When a self-evolving forecasting agent proposes a new symbolic rule, the holding-period return labels required to validate it have not yet settled.",
+        "When should the rule be formally admitted, and how much may it participate during probation?",
+        "We propose Martingale-CEGAR, decoupling reversible probationary weight from formal structural commitment."
+      ],
+      "keywords": [
+        "stat.AP"
+      ]
+    }
+  },
+  "date": "2026-12-22"
+}
