@@ -1,0 +1,850 @@
+{
+  "date": "2026-12-23",
+  "generatedAt": "2026-12-23T15:29:38",
+  "pool": 40,
+  "perGroup": 5,
+  "groups": {
+    "Math": [
+      {
+        "id": "2612.37724",
+        "title": "Sharp Lieb-Thirring inequalities via compensated dimensional lifting",
+        "summary": "We extend the range of sharp Lieb-Thirring inequalities below $γ=3/2$ by compensating for the loss of lowering the exponent $γ$ with an additional term when raising the dimension $d$. Since we lower $γ$ uniformly in $d\\geq3$, we reach $γ=1$ in finitely many steps. Together with earlier results of Helffer and Robert and of Frank, Gontier, and Lewin, this settles the Lieb-Thirring conjecture in large dimensions. As a further consequence, in the considered range of parameters, we provide a new characterization of the sharp Lieb-Thirring deficits through a two-term distance that describes the cost of smoothing the potential and obtain sharp Lieb-Thirring inequalities in the kinetic energy form with an asymptotically optimal gradient correction.",
+        "published": "2026-12-22T18:55:39Z",
+        "updated": "2026-12-22T18:55:39Z",
+        "authors": [
+          "Jonas W. Peteranderl"
+        ],
+        "categories": [
+          "math.AP",
+          "math-ph",
+          "math.FA"
+        ],
+        "primary": "math.AP",
+        "comment": "45 pages",
+        "url": "https://arxiv.org/abs/2612.37724",
+        "score": 16.95,
+        "group": "Math"
+      },
+      {
+        "id": "2612.37713",
+        "title": "A proof of the Hakimi-Schmeichel-Thomassen Conjecture on Hamiltonian cycles",
+        "summary": "We prove that every 4-connected planar triangulation on $n$ vertices has at least $2(n-2)(n-4)$ Hamiltonian cycles, with equality if and only if it is a double wheel. This settles a conjecture of Hakimi, Schmeichel, and Thomassen [J. Graph Theory, 1979].",
+        "published": "2026-12-22T18:52:44Z",
+        "updated": "2026-12-22T18:52:44Z",
+        "authors": [
+          "Xiaonan Liu",
+          "Zhiyu Wang",
+          "Xingxing Yu"
+        ],
+        "categories": [
+          "math.CO"
+        ],
+        "primary": "math.CO",
+        "comment": "A Lean formalization of the proofs is available upon request",
+        "url": "https://arxiv.org/abs/2612.37713",
+        "score": 16.95,
+        "group": "Math"
+      },
+      {
+        "id": "2612.37665",
+        "title": "Independent sets in hypergraphs with forbidden intersections and degree bounds",
+        "summary": "If every edge of an $n$-vertex hypergraph has size $k$ and no two edges meet in exactly $\\ell$ vertices, how large an independent set must it contain? We determine the exponent of $n$ for every $1\\le\\ell<k$. For $k=6$ and $\\ell=2$ the sharp order is $n^{5/7}(\\log n)^{2/7}$. For odd $\\ell\\ge3$ and $k=2\\ell$ we disprove a conjecture of Bohman, Liu and Mubayi by attaining order $n^{\\ell/(2\\ell-1)}$. When the forbidden sizes form an interval, the exponent is given by an optimization over binary subspaces, and relaxing to polymatroids leaves the value unchanged. For every interval of at least two sizes we determine the order up to constants, including the logarithmic factor. An entropy formula covers arbitrary lists, simultaneous degree bounds and forbidden sunflower kernels. Without degree bounds, every list containing two but not one gives a logarithmic gain over the power bound. Two examples on thirteen positions separate the three optima. One disproves a conjecture of Kupavskii and Terekhov on the number of edges. With only a maximum $j$-degree bound $D$, the sharp order is $(y\\log(\\mathrm e y))^{1/(k-1)}$ for $y=n^{k-j}/D$, $2\\le j<k$ and $1\\le D\\le n^{k-j}$. We also show that the normalized minimum $j$-degree threshold for partitioning the vertices into $q$-cliques is $1-Θ_k((\\log q)/q^{k-1})$ as $q\\to\\infty$.",
+        "published": "2026-12-22T18:31:14Z",
+        "updated": "2026-12-22T18:31:14Z",
+        "authors": [
+          "Nikita Lebedev"
+        ],
+        "categories": [
+          "math.CO"
+        ],
+        "primary": "math.CO",
+        "comment": "62 pages. Lean 4 formal proofs and finite verification programs included as ancillary files",
+        "url": "https://arxiv.org/abs/2612.37665",
+        "score": 19.92,
+        "group": "Math"
+      },
+      {
+        "id": "2612.37601",
+        "title": "Approximate Covering and Packing in Polymatroids",
+        "summary": "Let $\\mathcal{M}_1=(E,\\mathcal{I}_1), \\ldots, \\mathcal{M}_d=(E,\\mathcal{I}_d)$ be $d$ matroids over $E$. Aharoni, Berger, Guo, and Kotlar showed that $E$ can be covered with $(2d-1)\\cdot \\max_{i=1}^d χ(\\mathcal{M}_i)$ common independent sets via a non-constructive topological argument; here $χ(\\mathcal{M}_i)$ is the covering number for $\\mathcal{M}_i$ and can be computed efficiently. Very recently, Arndt, Moseley, Pruhs, Swamy, and Zlatin obtained a polynomial-time algorithm that covers $E$ with at most $d(d-1)\\cdot \\max_i χ(\\mathcal{M}_i)$ common independent sets. In this paper, we consider a strict generalization of this problem to covering the ground set $E$ of a $d$-polymatroid $f$ by independent sets of $f$. We give a constructive proof to find a cover with $(2d-1)\\cdotχ^\\circ(f)$ independent sets via an exponential-time local search algorithm, where $χ^\\circ(f)$ is a lower bound on the covering number that we introduce. Further, we give a polynomial-time push-relabel algorithm that yields a covering with $(4d-2)\\cdotχ^\\circ(f)$ independent sets. For packing in a $d$-polymatroid, we give a polynomial-time algorithm that outputs $\\lfloor κ^\\circ(f)/d\\rfloor$ generators, where $κ^\\circ(f)$ is an upper bound on the number of disjoint generators. This is the first approximation guarantee for this problem whose factor depends only on the largest singleton value, rather than on the rank of the polymatroid.",
+        "published": "2026-12-22T17:58:48Z",
+        "updated": "2026-12-22T17:58:48Z",
+        "authors": [
+          "Kristóf Bérczi",
+          "Karthekeyan Chandrasekaran",
+          "Chandra Chekuri",
+          "Siyue Liu",
+          "R. Ravi"
+        ],
+        "categories": [
+          "cs.DS",
+          "math.CO"
+        ],
+        "primary": "cs.DS",
+        "comment": "",
+        "url": "https://arxiv.org/abs/2612.37601",
+        "score": 18.37,
+        "group": "Math"
+      },
+      {
+        "id": "2612.37556",
+        "title": "A Note on CscK Metrics from Uniform K-Stability",
+        "summary": "Let $(X, L)$ be a polarized projective manifold. For each sufficiently large and divisible $k$ and each prescribed length $S_k>0$, we construct a finite list of test configurations from weighted flags. Given any suitably invariant Kähler potential $y$ with vanishing Monge--Ampère energy, Mabuchi $K$-energy $\\mathbf{K}(y)\\le 0$ and $R=\\sup_X y\\gg 0$, the Hilbert norm of $y$ on $H^0(X,kL)$ and $R$ select a test configuration from this list. To construct each test configuration in the list, we shift the flag polarization towards the product polarization before adding the log discrepancy term. The finite generation theorem for log canonical rings then yields an ample model. We show that the normalized weak geodesic ray determined by the selected test configuration stays $O(s/\\sqrt{k})$-close to the geodesic segment $γ_s$ from $0$ to $y$ in the $d_1$-distance for $s\\le S_k$. Moreover, the non-Archimedean $K$-energy of this test configuration is at most $\\mathbf{K}(y)/R+O(k^{-1/2})$, while its reduced $J$-norm is at least the reduced supremum of $y$ divided by $R$, minus $O(k^{-1/2})$. Applied to the Chen--Cheng continuity path and the pseudo-Calabi flow, this gives alternative proofs that reduced uniform $K$-stability implies the existence of a constant scalar curvature Kähler (cscK) metric. The proofs avoid passing to a limiting geodesic ray and then approximating it by test configurations.",
+        "published": "2026-12-22T17:37:19Z",
+        "updated": "2026-12-22T17:37:19Z",
+        "authors": [
+          "Shaosai Huang"
+        ],
+        "categories": [
+          "math.DG",
+          "math.AG"
+        ],
+        "primary": "math.DG",
+        "comment": "32 pages, 2 figures",
+        "url": "https://arxiv.org/abs/2612.37556",
+        "score": 18.34,
+        "group": "Math"
+      }
+    ],
+    "Physics": [
+      {
+        "id": "2612.37701",
+        "title": "Two-Loop Power Spectrum, One-Loop Bispectrum, and One-Loop Trispectrum of Galaxies in Redshift Space",
+        "summary": "We present a joint computation of the two-loop power spectrum, one-loop bispectrum and one-loop trispectrum of galaxies in redshift space, within effective field theory. We pay particular attention to the consistent treatment of the dark matter sector and the breaking of degeneracies present in lower-order calculations. We derive all deterministic counterterms and stochastic contributions required by renormalization and power counting. We show that all spatially non-local ultraviolet (UV) divergences are renormalized automatically by the dark matter stress-tensor counterterms, and do not introduce any new renormalization conditions for galaxies. The remaining UV divergences of the galaxy statistics are renormalized by local operators only. We also renormalize the same statistics of dark matter, including their stochastic sectors. We show that the mixed stochastic-deterministic bias operators arise from the response of the noise correlators to long-wavelength deterministic fields, which admits its own bias expansion. This reproduces all lower-order perturbative results and generalizes them to higher orders. Unlike the mixed bias operators, the stochastic stress of dark matter produces non-trivial mixed loop corrections to the two-loop galaxy power spectrum. Finally, we present fit-ready models for the two-loop power spectrum alone, with the bispectrum, and with the trispectrum. For a fixed time dependence of the dark matter stress tensor, they have the minimal numbers of free parameters consistent with physical constraints: 51, 66 and 148. Our two-loop power spectrum model accurately describes the galaxy power spectrum of the PT Challenge simulation at $z=0.61$ up to $k_{\\rm max}=0.39$ $h{\\rm Mpc}^{-1}$, although this does not significantly improve the constraint on $σ_8$. Our models can be readily applied to data from galaxy redshift surveys.",
+        "published": "2026-12-22T18:45:35Z",
+        "updated": "2026-12-22T18:45:35Z",
+        "authors": [
+          "Mikhail M. Ivanov",
+          "Oliver H. E. Philcox"
+        ],
+        "categories": [
+          "astro-ph.CO",
+          "gr-qc",
+          "hep-ph",
+          "hep-th"
+        ],
+        "primary": "astro-ph.CO",
+        "comment": "62+22 pages, 2 figures, 51+15+82 parameters",
+        "url": "https://arxiv.org/abs/2612.37701",
+        "score": 18.44,
+        "group": "Physics"
+      },
+      {
+        "id": "2612.37652",
+        "title": "Isentropic doping as a cooling resource for Fermi-Hubbard quantum simulators",
+        "summary": "Ultracold fermions in optical lattices realise the Hubbard model with microscopic control, yet accessing temperatures relevant to stripes and superconductivity remains a challenge. Because these systems are isolated, adiabatic manipulation conserves entropy rather than temperature. Here we show that isentropic doping itself provides a powerful cooling resource for Fermi-Hubbard quantum simulators. Using thermal tensor networks, we compute the entropy landscape of the doped Hubbard model, establishing a quantitative framework for predicting and optimising state preparation. At fixed temperature, entropy rises steeply upon doping. At fixed entropy, temperature therefore drops rapidly, reaching a minimum near $1/8$ doping. Stripe correlations there emerge at roughly the same entropy scale as strong antiferromagnetic correlations at half filling, which is already accessible experimentally. This doping-induced cooling persists across a broad range of interactions and next-nearest-neighbour hopping. We validate the isentropic picture experimentally using a lithium quantum gas microscope. The measured spin correlations across doping are described by a common entropy per particle, but not by a common temperature. Guided by this landscape, we implement a system--reservoir protocol that conserves particle number and entropy, which cools the system to $T/t\\approx0.1$ around $1/8$ doping, advancing access to the regime where stripe order and superconductivity may compete.",
+        "published": "2026-12-22T18:22:45Z",
+        "updated": "2026-12-22T18:22:45Z",
+        "authors": [
+          "Dai-Wei Qu",
+          "Liyang Qiu",
+          "Luca Muscarella",
+          "Sayantan Roy",
+          "Robin Groth",
+          "Andreas von Haaren",
+          "Titus Franz",
+          "Philipp M. Preiss",
+          "Immanuel Bloch",
+          "Jan von Delft"
+        ],
+        "categories": [
+          "cond-mat.quant-gas",
+          "cond-mat.str-el",
+          "quant-ph"
+        ],
+        "primary": "cond-mat.quant-gas",
+        "comment": "9+7 pages, 4+11 figures",
+        "url": "https://arxiv.org/abs/2612.37652",
+        "score": 19.91,
+        "group": "Physics"
+      },
+      {
+        "id": "2612.37643",
+        "title": "Null Cone Quantization and the Counting of States in Three-Dimensional Gravity",
+        "summary": "We investigate the quantization of causal diamonds in three-dimensional vacuum Einstein gravity with an arbitrary cosmological constant. Following the characteristic formulation of gravity on intersecting null hypersurfaces, we allow the geometry of their common spacelike circle to fluctuate and terminate the null generators on spacelike caps before the formation of caustics. We solve the characteristic constraints, derive the reduced symplectic form and identify the global conditions required for the boundary data to admit a disk filling. We then construct a quantization in a neighborhood of the round solutions and examine whether an upper bound on the gravitational clock suffices to restrict the number of accessible states. We find that every nontrivial clock sector remains infinite-dimensional, even when supplemented by an arbitrarily small positive upper bound on the integrated contribution of the normal connection to the transverse constraint. We explain how this result is compatible with the absence of local gravitational degrees of freedom and examine its implications for the gluing arguments underlying gravitational entropy. Finally, we compare the resulting Lorentzian prescription with the semiclassical density of states of the rotating BTZ black hole and determine how the logarithmic corrections to the entropy depend on the choice of ensemble.",
+        "published": "2026-12-22T18:18:55Z",
+        "updated": "2026-12-22T18:18:55Z",
+        "authors": [
+          "Dmitry S. Ageev"
+        ],
+        "categories": [
+          "hep-th",
+          "gr-qc",
+          "math-ph"
+        ],
+        "primary": "hep-th",
+        "comment": "100 pages + appendices; comments and references",
+        "url": "https://arxiv.org/abs/2612.37643",
+        "score": 25.9,
+        "group": "Physics"
+      },
+      {
+        "id": "2612.37608",
+        "title": "A witness of nonclassical information integration in artificial and living systems",
+        "summary": "A defining feature of many complex systems, from biological brains to artificial neural networks, is their ability to combine information distributed across their constituent parts into a coherent whole. Integrated information seeks to quantify this collective property. A fundamental question then is whether quantum mechanics allows physical systems to integrate information in ways that are inaccessible to classical systems with equivalent local resources. Establishing the presence of quantum processes within individual components is insufficient to answer this question, whilst characterising the complete dynamics of complex networks is generally impractical. Here we introduce an experimentally accessible measure of integrated information, inspired by integrated information theory that was originally introduced in neuroscience as a measure of consciousness, and derive a classical upper bound that is independent of network size and connectivity. For networks with one bit per site, this bound is two bits. We implement a physical experiment on quantum hardware (IBM) and demonstrate a violation of this bound using four superconducting qubits. Two network configurations preserved quantum information along every connection, yet only one exceeded the classical limit on integrated information. We further apply the framework to recordings from pairs of mutually inhibitory crab neurons, showing that integrated information can distinguish between different mechanisms underlying similar patterns of neural activity. Our results establish a route towards experimentally determining whether biological and artificial systems exploit quantum mechanics to achieve forms of information integration that are fundamentally inaccessible to their classical counterparts.",
+        "published": "2026-12-22T18:02:14Z",
+        "updated": "2026-12-22T18:02:14Z",
+        "authors": [
+          "Daniele Faccio"
+        ],
+        "categories": [
+          "quant-ph",
+          "q-bio.NC"
+        ],
+        "primary": "quant-ph",
+        "comment": "",
+        "url": "https://arxiv.org/abs/2612.37608",
+        "score": 18.38,
+        "group": "Physics"
+      },
+      {
+        "id": "2612.37588",
+        "title": "Digital quantum simulation of thermal relaxation asymmetries and a quantum Otto engine on IBM quantum processors",
+        "summary": "However, digital quantum computers natively implement unitary gates, so simulating dissipative dynamics requires embedding non-unitary maps in a larger Hilbert space. Here we combine a Choi-Kraus decomposition of the thermal relaxation map, a unitary dilation of each Kraus operator, state purification and single-qubit tomography into a circuit pipeline, and run it on IBM Quantum superconducting processors. We compare the heating and cooling of a qubit in two- and three-temperature quench protocols, in which the initial states are equidistant from the final one, and we implement a single-qubit quantum Otto cycle. On IBM Aachen, heating is faster than cooling in all three heating-cooling comparisons, as in the exact solution: the exact ratio of thermalisation times is 3.5 towards the common bath (hardware: at least 4.0) and 7.7 in the two-temperature protocol (hardware: 10.4), with the hardware cooling curves about 1.5 times slower than the exact ones. The Otto cycle delivers a net work of 0.399 per cycle (in units of $\\hbar ω$), about $90\\%$ of the theoretical value, with efficiency 0.30. These results allow us to benchmark the pipeline and the effect of hardware noise on thermodynamic observables.",
+        "published": "2026-12-22T17:52:44Z",
+        "updated": "2026-12-22T17:52:44Z",
+        "authors": [
+          "Victoria Dordyay",
+          "Enrique Arroyo",
+          "Daniel Manzano"
+        ],
+        "categories": [
+          "quant-ph",
+          "cond-mat.stat-mech"
+        ],
+        "primary": "quant-ph",
+        "comment": "Feedback is welcome!!",
+        "url": "https://arxiv.org/abs/2612.37588",
+        "score": 18.37,
+        "group": "Physics"
+      }
+    ],
+    "Econ": [
+      {
+        "id": "2612.37692",
+        "title": "Neural De-Americanisation for Implied Volatility",
+        "summary": "De-Americanisation estimates the early-exercise premium in American option quotes to obtain pseudo-European prices for implied volatility surface construction. The classical procedure fits a separate constant volatility to each contract and requires repeated numerical American pricing within a carry estimation loop. In theory, a shared local volatility function accounts for the smile and term structure when valuing early exercise, but its calibration entails a coupled, computationally demanding, and ill-conditioned inverse problem. We propose a neural approach that directly learns the map from an American option chain to pseudo-European implied volatilities and residual carry under this local volatility assumption. We formulate a prior for American option chains by combining a generative volatility surface model learned from historical market data with samplers for interest rate and carry curves, discrete dividends, and bid-ask quotes. A transformer trained on this prior approximates marginal posterior quantiles of implied volatility and carry. After training, the transformer de-Americanises a real option chain in a single forward pass. On out-of-sample 2025 chains across nineteen US equities, over 99% of contracts reprice inside the quoted spread. On near-the-money Puts beyond three months, where assuming constant volatility introduces the largest bias, this share is 98%, compared with 88% under the classical procedure. At the same time, inference on CPU is more than an order of magnitude faster, by moving numerical American pricing to offline training data generation.",
+        "published": "2026-12-22T18:41:58Z",
+        "updated": "2026-12-22T18:41:58Z",
+        "authors": [
+          "Ruben Wiedemann",
+          "Antoine Jacquier",
+          "Lukas Gonon"
+        ],
+        "categories": [
+          "q-fin.CP"
+        ],
+        "primary": "q-fin.CP",
+        "comment": "",
+        "url": "https://arxiv.org/abs/2612.37692",
+        "score": 16.93,
+        "group": "Econ"
+      },
+      {
+        "id": "2612.37664",
+        "title": "Automatic Continuity and Reference Measures for Law-Invariant Functionals on $C_b$",
+        "summary": "We study monotonic $μ$-law-invariant functionals on ${\\rm C}_{\\rm b}(Ω)$, where $μ$ is an atomless Radon probability measure on a completely regular Hausdorff space $Ω$. We show that, under quasiconvexity, the Fatou property is equivalent to continuity from below and to lower semicontinuity with respect to the supremum norm, the $L^1(μ)$-seminorm or the mixed topology. Convex functionals satisfy all five conditions automatically and admit a dual representation over finite positive Radon measures. Even without quasiconvexity, the Fatou property holds if and only if there exists a monotonic $μ$-law-invariant extension to $L^\\infty(μ)$ that is continuous from below. Such an extension is unique and preserves convexity and quasiconvexity. In a second step, we prove that a norm lower semicontinuous functional admits a second atomless Radon reference probability precisely when it depends only on the $μ$-essential infimum and supremum of its argument. Under the Fatou property, this criterion reduces to dependence on the essential supremum alone. Finally, normalising the supremum of the lower supporting set or the infimum of the upper supporting set recovers the reference measure $μ$ whenever the corresponding bound exists and is nonzero.",
+        "published": "2026-12-22T18:31:01Z",
+        "updated": "2026-12-22T18:31:01Z",
+        "authors": [
+          "Max Nendel",
+          "Marcelo Righi"
+        ],
+        "categories": [
+          "q-fin.MF",
+          "math.PR",
+          "q-fin.RM"
+        ],
+        "primary": "q-fin.MF",
+        "comment": "",
+        "url": "https://arxiv.org/abs/2612.37664",
+        "score": 16.92,
+        "group": "Econ"
+      },
+      {
+        "id": "2612.37585",
+        "title": "Concealed instability in an extended Ornstein-Uhlenbeck process",
+        "summary": "Mean-reverting diffusions, and the Ornstein-Uhlenbeck process in particular, are widely used to model interest rates and other financial quantities. In their standard formulation, the mean-reversion rate is positive, so deviations from a long-run equilibrium are damped over time. We remove this sign restriction and consider an extended Ornstein-Uhlenbeck process in which the reversion parameter may also be negative. A negative parameter changes the qualitative behaviour of the process: deviations from equilibrium are amplified rather than damped, producing an unstable regime. We show that this instability need not be immediately visible in commonly used moment-based indicators. In particular, for suitable parameter values, an unstable process can have a smaller absolute mean displacement than a stable process over an arbitrarily long finite period. Variance behaves differently when the two processes have the same volatility: in that case, the variance of the unstable process is always larger. However, if the unstable process has sufficiently lower volatility, its variance can remain below that of the stable process for an arbitrarily long finite period. We establish these properties analytically in three theorems and illustrate them numerically. The results show that the absence of large fluctuations over a finite observation window does not, by itself, imply dynamic stability. They also highlight a limitation of assessing instability solely through marginal moments such as mean displacement and variance. The analysis provides a simple theoretical mechanism through which an unstable process can temporarily resemble relatively secure dynamics and motivates extensions with time-varying or regime-switching reversion parameters.",
+        "published": "2026-12-22T17:48:44Z",
+        "updated": "2026-12-22T17:48:44Z",
+        "authors": [
+          "Kamil Fortuna",
+          "Janusz Szwabiński"
+        ],
+        "categories": [
+          "q-fin.MF"
+        ],
+        "primary": "q-fin.MF",
+        "comment": "",
+        "url": "https://arxiv.org/abs/2612.37585",
+        "score": 16.86,
+        "group": "Econ"
+      },
+      {
+        "id": "2612.37581",
+        "title": "Additive Mixtures for Fast S&P 500/VIX Joint Calibration",
+        "summary": "We propose a new approach to the joint calibration of S\\&P~500 and VIX options based on time-inhomogeneous mixtures of Lévy increments. The log-price is modeled as an additive process whose increments, defined on the S\\&P~500 and VIX maturity dates, are mixtures of infinitely divisible random variables. The framework is general, and we show results for mixtures of normal inverse Gaussian (NIG) and Carr--Geman--Madan--Yor (CGMY) random variables. Both S\\&P~500 and VIX options are priced in closed form, so the model calibrates very quickly. On market data, the additive NIG and CGMY mixtures fit both smiles better than comparable benchmarks (Heston, Bates and the quintic Ornstein--Uhlenbeck model) and are also faster: compared with the quintic model, they reduce the overall calibration error by 25--50\\% and the VIX error by about 60\\%, while calibrating more than ten times faster. The model performs well even when the mixture acts on a single parameter, and the calibrated law of the mixed parameter remains stable across consecutive trading days.",
+        "published": "2026-12-22T17:47:42Z",
+        "updated": "2026-12-22T17:47:42Z",
+        "authors": [
+          "Michele Azzone",
+          "Jean-Baptiste Moulierac",
+          "Gabriele Sbaiz"
+        ],
+        "categories": [
+          "q-fin.MF",
+          "q-fin.CP"
+        ],
+        "primary": "q-fin.MF",
+        "comment": "",
+        "url": "https://arxiv.org/abs/2612.37581",
+        "score": 15.36,
+        "group": "Econ"
+      },
+      {
+        "id": "2612.36754",
+        "title": "Entropy and Randomness of Financial Time Series: Models, Tests, Applications",
+        "summary": "Entropy offers a quantitative way to study the uncertainty and temporal organization of financial time series. From the historical connection between information and capital growth, we introduce the principal entropy and complexity measures used in finance and examine what they reveal about price predictability, market efficiency and liquidity. Standard stochastic models illustrate how dependence, volatility and sampling affect the entropy of return signs. We then survey empirical evidence from daily to transaction-level data, with particular emphasis on microstructure and the emergence of randomness under temporal aggregation. Entropy-based statistical tests and methods developed for random-number generators provide complementary ways to detect regularities. Finally, we discuss the use of financial markets as sources of public randomness, where statistical uncertainty, the rate at which entropy is produced and resistance to adversarial manipulation become essential. The resulting perspective connects information theory, financial econometrics and cryptography through the study of randomness across time scales.",
+        "published": "2026-12-22T10:46:38Z",
+        "updated": "2026-12-22T10:46:38Z",
+        "authors": [
+          "Silvia Onofri",
+          "Andrey Shternshis",
+          "Stefano Marmi"
+        ],
+        "categories": [
+          "q-fin.ST",
+          "q-fin.CP"
+        ],
+        "primary": "q-fin.ST",
+        "comment": "24 pages, 2 figures",
+        "url": "https://arxiv.org/abs/2612.36754",
+        "score": 14.77,
+        "group": "Econ"
+      },
+      {
+        "id": "2612.35397",
+        "title": "Financial Contagion Dynamics: An Effective-Network Susceptible-Infected Model",
+        "summary": "Financial markets are complex systems in which interactions between assets can facilitate the propagation of financial stress. Understanding how such interactions shape contagion dynamics remains a central challenge in assessing systemic risk. Here, we investigate financial stress propagation at the level of individual stocks using an empirical interaction network constructed from intraday financial correlations. We introduce an Effective-Network Susceptible-Infected (EN-SI) model in which transmission is governed by an effective interaction matrix obtained through row normalization of the baseline network. Applying the model to multiple periods of financial instability, we find that it reproduces both aggregate contagion dynamics and individual stock-level stress trajectories with high accuracy. To assess the role of heterogeneity, we compare this parsimonious description with a model allowing stock-specific transmission rates. Despite introducing substantially more parameters, the heterogeneous model does not systematically improve the fits. Moreover, the inferred transmission rates exhibit a strong inverse relationship with network strength, consistent with the proposed effective interaction matrix. These findings suggest that financial stress propagation can be described by a simple contagion mechanism operating on an appropriately normalized network, highlighting the importance of effective interaction strengths in capturing microscopic financial dynamics.",
+        "published": "2026-12-21T18:16:27Z",
+        "updated": "2026-12-21T18:16:27Z",
+        "authors": [
+          "Ixandra Achitouv",
+          "Theodore Farmachidi"
+        ],
+        "categories": [
+          "q-fin.ST",
+          "cs.SI",
+          "physics.soc-ph",
+          "q-fin.CP"
+        ],
+        "primary": "q-fin.ST",
+        "comment": "22 pages",
+        "url": "https://arxiv.org/abs/2612.35397",
+        "score": 13.4,
+        "group": "Econ"
+      },
+      {
+        "id": "2612.34912",
+        "title": "Arbitrage-free Bachelier SSVI surfaces and their connection to Normal SABR",
+        "summary": "We construct an analogue of the SSVI implied volatility parameterization for the Bachelier (normal) model, used to quote interest-rate options. Linear normal volatility wings imply a defective density, and we derive the Bachelier moment formulas relating the wings to the tails of the underlying. The large-maturity limit of the Normal Heston model yields the SSVI hyperbola in normal total variance, whose no-arbitrage conditions differ from the Black--Scholes ones: the butterfly bound is wider and a scale-invariant backbone is free of static arbitrage at all maturities. A generalization with steeper wings preserves closed-form no-arbitrage bounds. We give closed-form maps from Normal SABR parameters and the resulting formula is simpler than Hagan's, more accurate in several regimes, and never produces negative densities. Calibrations to EUR and GBP swaption surfaces illustrate the approach.",
+        "published": "2026-12-21T14:39:43Z",
+        "updated": "2026-12-21T14:39:43Z",
+        "authors": [
+          "Fabien Le Floc'h"
+        ],
+        "categories": [
+          "q-fin.PR",
+          "q-fin.CP",
+          "q-fin.MF"
+        ],
+        "primary": "q-fin.PR",
+        "comment": "",
+        "url": "https://arxiv.org/abs/2612.34912",
+        "score": 14.6,
+        "group": "Econ"
+      },
+      {
+        "id": "2612.34446",
+        "title": "Boundary Layer Limits for Markovian Approximations of the Volterra Square-Root Process",
+        "summary": "We study regularized Volterra square-root processes as $C_n=k_n(0)$, the value of the approximating kernel at the origin, diverges. The normalized logarithmic depth $\\log(1/X_T^n)/C_n$ converges in distribution to a non-degenerate limit with an atom of mass $1-p_0(T)$ at zero. Conditional on positive logarithmic depth, the limiting law is an exponential mixture governed by the memory-dependent Feller immigration rate. At two times separated by $e^{-κC_n+o(C_n)}$, the probability that both depths exceed their respective thresholds $θ_1,θ_2>0$ converges to the one-time probability at depth $\\max\\{θ_1,θ_2,θ_1+θ_2-κ\\}$. On this time scale the cumulative occupation fraction converges to a random linear function, whereas the logarithmic depth clipped to $[0,L]$ with $L>κ$ fails to be tight in the Skorokhod $J_1$ topology. We characterize the Laplace transform of the mixing measure through a fractional Riccati equation with forcing generated by concentration of mass in the initial layer, thereby resolving the internal structure of the zero atom in the rough limit. Shallow boundary asymptotics are governed by an indicial root defined through the beta function. A logarithmic-time transformation yields a discrete spectral representation of the renewal potential density, with an explicit first nonzero spectral rate and, in the absence of mean reversion, a second-order expansion whose second coefficient vanishes at $β_*=1/2$. For geometric exponential-sum approximations, we also identify a joint local limit for the state and immigration in polynomial windows below the regularization state scale, including mean reversion.",
+        "published": "2026-12-21T10:07:34Z",
+        "updated": "2026-12-21T10:07:34Z",
+        "authors": [
+          "Akihiro Tanaka"
+        ],
+        "categories": [
+          "math.PR",
+          "q-fin.MF"
+        ],
+        "primary": "math.PR",
+        "comment": "52 pages",
+        "url": "https://arxiv.org/abs/2612.34446",
+        "score": 12.72,
+        "group": "Econ"
+      },
+      {
+        "id": "2612.33978",
+        "title": "Building Reliable Enterprise AI Systems: Retrieval, Tool Use and Agentic Decisions in Financial Reports",
+        "summary": "When should a document answering system retrieve more evidence? We evaluate hybrid retrieval on 2,150 table-only or prose-only questions from FinQA and TAT-QA. We then compare fixed and model-directed retrieval with a frozen Qwen3.5-4B. On 32 FinQA questions, direct answers matched two references, tool-assisted answers matched 11 and adding a second page matched 13. The agent never requested more evidence and matched 11. Reversing action labels changed 30 of 32 decisions. On a separate subset of 200 questions, checking for missing terms retained all 11 additional complete evidence sets found by fixed expansion while skipping 55 second pages. This result concerns evidence coverage. On 16 of those questions, a verification-triggered retry doubled token use and left strict agreement unchanged at 8 of 16. The experiments distinguish what the retriever finds, what the model sees and what the calculation establishes.",
+        "published": "2026-12-21T04:14:58Z",
+        "updated": "2026-12-21T04:14:58Z",
+        "authors": [
+          "Alina Khaybullina"
+        ],
+        "categories": [
+          "cs.LG",
+          "cs.AI",
+          "cs.CE",
+          "cs.IR",
+          "q-fin.GN"
+        ],
+        "primary": "cs.LG",
+        "comment": "",
+        "url": "https://arxiv.org/abs/2612.33978",
+        "score": 16.73,
+        "group": "Econ"
+      },
+      {
+        "id": "2612.30728",
+        "title": "Building AI Agents for Nonstationary Environments in Finance and Beyond",
+        "summary": "Many systems that learn to make a sequence of decisions by trial and error are built on the assumption that the world they act in does not change over time. Real data, such as stock market prices, routinely break this assumption. A common view is that a learner facing a changing world should update its beliefs as quickly as possible. We show that this view is incomplete: the right choice depends on whether the changes alter which decision is best, or only how good each decision is. We study this question in two settings. In a small simulated maze where the amount of randomness drifts over time but the best route never changes, cautious learners that average over long histories make the fewest costly mistakes, while fast-adapting learners make the most. In about eight and a half years of daily prices of a widely traded fund that follows five hundred large American companies, where the best decision does appear to change over time, the cautious learners lose money and only the learners that keep adapting earn a positive return. One of these adaptive learners is a new method we propose. It summarizes the recent behavior of the environment with a compact matrix factorization, keeps that summary consistent from one day to the next so that it does not jump around, and adds a measure of how much the recent behavior departs from the summary. In the fund application, it gained about twenty-two percent and had the smallest peak-to-trough loss of all strategies tested, although simply buying and holding the fund earned more. The results suggest a simple question practitioners can ask before choosing a learning method: does the change in my data reverse which action is best?",
+        "published": "2026-12-18T13:26:32Z",
+        "updated": "2026-12-18T13:26:32Z",
+        "authors": [
+          "Irene Aldridge"
+        ],
+        "categories": [
+          "econ.EM",
+          "cs.GT",
+          "eess.SY",
+          "q-fin.PM"
+        ],
+        "primary": "econ.EM",
+        "comment": "17 pages",
+        "url": "https://arxiv.org/abs/2612.30728",
+        "score": 13.0,
+        "group": "Econ"
+      }
+    ]
+  },
+  "selected": [
+    {
+      "id": "2612.37701",
+      "title": "Two-Loop Power Spectrum, One-Loop Bispectrum, and One-Loop Trispectrum of Galaxies in Redshift Space",
+      "summary": "We present a joint computation of the two-loop power spectrum, one-loop bispectrum and one-loop trispectrum of galaxies in redshift space, within effective field theory. We pay particular attention to the consistent treatment of the dark matter sector and the breaking of degeneracies present in lower-order calculations. We derive all deterministic counterterms and stochastic contributions required by renormalization and power counting. We show that all spatially non-local ultraviolet (UV) divergences are renormalized automatically by the dark matter stress-tensor counterterms, and do not introduce any new renormalization conditions for galaxies. The remaining UV divergences of the galaxy statistics are renormalized by local operators only. We also renormalize the same statistics of dark matter, including their stochastic sectors. We show that the mixed stochastic-deterministic bias operators arise from the response of the noise correlators to long-wavelength deterministic fields, which admits its own bias expansion. This reproduces all lower-order perturbative results and generalizes them to higher orders. Unlike the mixed bias operators, the stochastic stress of dark matter produces non-trivial mixed loop corrections to the two-loop galaxy power spectrum. Finally, we present fit-ready models for the two-loop power spectrum alone, with the bispectrum, and with the trispectrum. For a fixed time dependence of the dark matter stress tensor, they have the minimal numbers of free parameters consistent with physical constraints: 51, 66 and 148. Our two-loop power spectrum model accurately describes the galaxy power spectrum of the PT Challenge simulation at $z=0.61$ up to $k_{\\rm max}=0.39$ $h{\\rm Mpc}^{-1}$, although this does not significantly improve the constraint on $σ_8$. Our models can be readily applied to data from galaxy redshift surveys.",
+      "published": "2026-12-22T18:45:35Z",
+      "updated": "2026-12-22T18:45:35Z",
+      "authors": [
+        "Mikhail M. Ivanov",
+        "Oliver H. E. Philcox"
+      ],
+      "categories": [
+        "astro-ph.CO",
+        "gr-qc",
+        "hep-ph",
+        "hep-th"
+      ],
+      "primary": "astro-ph.CO",
+      "comment": "62+22 pages, 2 figures, 51+15+82 parameters",
+      "url": "https://arxiv.org/abs/2612.37701",
+      "score": 18.44,
+      "group": "Physics"
+    },
+    {
+      "id": "2612.37652",
+      "title": "Isentropic doping as a cooling resource for Fermi-Hubbard quantum simulators",
+      "summary": "Ultracold fermions in optical lattices realise the Hubbard model with microscopic control, yet accessing temperatures relevant to stripes and superconductivity remains a challenge. Because these systems are isolated, adiabatic manipulation conserves entropy rather than temperature. Here we show that isentropic doping itself provides a powerful cooling resource for Fermi-Hubbard quantum simulators. Using thermal tensor networks, we compute the entropy landscape of the doped Hubbard model, establishing a quantitative framework for predicting and optimising state preparation. At fixed temperature, entropy rises steeply upon doping. At fixed entropy, temperature therefore drops rapidly, reaching a minimum near $1/8$ doping. Stripe correlations there emerge at roughly the same entropy scale as strong antiferromagnetic correlations at half filling, which is already accessible experimentally. This doping-induced cooling persists across a broad range of interactions and next-nearest-neighbour hopping. We validate the isentropic picture experimentally using a lithium quantum gas microscope. The measured spin correlations across doping are described by a common entropy per particle, but not by a common temperature. Guided by this landscape, we implement a system--reservoir protocol that conserves particle number and entropy, which cools the system to $T/t\\approx0.1$ around $1/8$ doping, advancing access to the regime where stripe order and superconductivity may compete.",
+      "published": "2026-12-22T18:22:45Z",
+      "updated": "2026-12-22T18:22:45Z",
+      "authors": [
+        "Dai-Wei Qu",
+        "Liyang Qiu",
+        "Luca Muscarella",
+        "Sayantan Roy",
+        "Robin Groth",
+        "Andreas von Haaren",
+        "Titus Franz",
+        "Philipp M. Preiss",
+        "Immanuel Bloch",
+        "Jan von Delft"
+      ],
+      "categories": [
+        "cond-mat.quant-gas",
+        "cond-mat.str-el",
+        "quant-ph"
+      ],
+      "primary": "cond-mat.quant-gas",
+      "comment": "9+7 pages, 4+11 figures",
+      "url": "https://arxiv.org/abs/2612.37652",
+      "score": 19.91,
+      "group": "Physics"
+    },
+    {
+      "id": "2612.37643",
+      "title": "Null Cone Quantization and the Counting of States in Three-Dimensional Gravity",
+      "summary": "We investigate the quantization of causal diamonds in three-dimensional vacuum Einstein gravity with an arbitrary cosmological constant. Following the characteristic formulation of gravity on intersecting null hypersurfaces, we allow the geometry of their common spacelike circle to fluctuate and terminate the null generators on spacelike caps before the formation of caustics. We solve the characteristic constraints, derive the reduced symplectic form and identify the global conditions required for the boundary data to admit a disk filling. We then construct a quantization in a neighborhood of the round solutions and examine whether an upper bound on the gravitational clock suffices to restrict the number of accessible states. We find that every nontrivial clock sector remains infinite-dimensional, even when supplemented by an arbitrarily small positive upper bound on the integrated contribution of the normal connection to the transverse constraint. We explain how this result is compatible with the absence of local gravitational degrees of freedom and examine its implications for the gluing arguments underlying gravitational entropy. Finally, we compare the resulting Lorentzian prescription with the semiclassical density of states of the rotating BTZ black hole and determine how the logarithmic corrections to the entropy depend on the choice of ensemble.",
+      "published": "2026-12-22T18:18:55Z",
+      "updated": "2026-12-22T18:18:55Z",
+      "authors": [
+        "Dmitry S. Ageev"
+      ],
+      "categories": [
+        "hep-th",
+        "gr-qc",
+        "math-ph"
+      ],
+      "primary": "hep-th",
+      "comment": "100 pages + appendices; comments and references",
+      "url": "https://arxiv.org/abs/2612.37643",
+      "score": 25.9,
+      "group": "Physics"
+    },
+    {
+      "id": "2612.37608",
+      "title": "A witness of nonclassical information integration in artificial and living systems",
+      "summary": "A defining feature of many complex systems, from biological brains to artificial neural networks, is their ability to combine information distributed across their constituent parts into a coherent whole. Integrated information seeks to quantify this collective property. A fundamental question then is whether quantum mechanics allows physical systems to integrate information in ways that are inaccessible to classical systems with equivalent local resources. Establishing the presence of quantum processes within individual components is insufficient to answer this question, whilst characterising the complete dynamics of complex networks is generally impractical. Here we introduce an experimentally accessible measure of integrated information, inspired by integrated information theory that was originally introduced in neuroscience as a measure of consciousness, and derive a classical upper bound that is independent of network size and connectivity. For networks with one bit per site, this bound is two bits. We implement a physical experiment on quantum hardware (IBM) and demonstrate a violation of this bound using four superconducting qubits. Two network configurations preserved quantum information along every connection, yet only one exceeded the classical limit on integrated information. We further apply the framework to recordings from pairs of mutually inhibitory crab neurons, showing that integrated information can distinguish between different mechanisms underlying similar patterns of neural activity. Our results establish a route towards experimentally determining whether biological and artificial systems exploit quantum mechanics to achieve forms of information integration that are fundamentally inaccessible to their classical counterparts.",
+      "published": "2026-12-22T18:02:14Z",
+      "updated": "2026-12-22T18:02:14Z",
+      "authors": [
+        "Daniele Faccio"
+      ],
+      "categories": [
+        "quant-ph",
+        "q-bio.NC"
+      ],
+      "primary": "quant-ph",
+      "comment": "",
+      "url": "https://arxiv.org/abs/2612.37608",
+      "score": 18.38,
+      "group": "Physics"
+    },
+    {
+      "id": "2612.37588",
+      "title": "Digital quantum simulation of thermal relaxation asymmetries and a quantum Otto engine on IBM quantum processors",
+      "summary": "However, digital quantum computers natively implement unitary gates, so simulating dissipative dynamics requires embedding non-unitary maps in a larger Hilbert space. Here we combine a Choi-Kraus decomposition of the thermal relaxation map, a unitary dilation of each Kraus operator, state purification and single-qubit tomography into a circuit pipeline, and run it on IBM Quantum superconducting processors. We compare the heating and cooling of a qubit in two- and three-temperature quench protocols, in which the initial states are equidistant from the final one, and we implement a single-qubit quantum Otto cycle. On IBM Aachen, heating is faster than cooling in all three heating-cooling comparisons, as in the exact solution: the exact ratio of thermalisation times is 3.5 towards the common bath (hardware: at least 4.0) and 7.7 in the two-temperature protocol (hardware: 10.4), with the hardware cooling curves about 1.5 times slower than the exact ones. The Otto cycle delivers a net work of 0.399 per cycle (in units of $\\hbar ω$), about $90\\%$ of the theoretical value, with efficiency 0.30. These results allow us to benchmark the pipeline and the effect of hardware noise on thermodynamic observables.",
+      "published": "2026-12-22T17:52:44Z",
+      "updated": "2026-12-22T17:52:44Z",
+      "authors": [
+        "Victoria Dordyay",
+        "Enrique Arroyo",
+        "Daniel Manzano"
+      ],
+      "categories": [
+        "quant-ph",
+        "cond-mat.stat-mech"
+      ],
+      "primary": "quant-ph",
+      "comment": "Feedback is welcome!!",
+      "url": "https://arxiv.org/abs/2612.37588",
+      "score": 18.37,
+      "group": "Physics"
+    },
+    {
+      "id": "2612.37724",
+      "title": "Sharp Lieb-Thirring inequalities via compensated dimensional lifting",
+      "summary": "We extend the range of sharp Lieb-Thirring inequalities below $γ=3/2$ by compensating for the loss of lowering the exponent $γ$ with an additional term when raising the dimension $d$. Since we lower $γ$ uniformly in $d\\geq3$, we reach $γ=1$ in finitely many steps. Together with earlier results of Helffer and Robert and of Frank, Gontier, and Lewin, this settles the Lieb-Thirring conjecture in large dimensions. As a further consequence, in the considered range of parameters, we provide a new characterization of the sharp Lieb-Thirring deficits through a two-term distance that describes the cost of smoothing the potential and obtain sharp Lieb-Thirring inequalities in the kinetic energy form with an asymptotically optimal gradient correction.",
+      "published": "2026-12-22T18:55:39Z",
+      "updated": "2026-12-22T18:55:39Z",
+      "authors": [
+        "Jonas W. Peteranderl"
+      ],
+      "categories": [
+        "math.AP",
+        "math-ph",
+        "math.FA"
+      ],
+      "primary": "math.AP",
+      "comment": "45 pages",
+      "url": "https://arxiv.org/abs/2612.37724",
+      "score": 16.95,
+      "group": "Math"
+    },
+    {
+      "id": "2612.37713",
+      "title": "A proof of the Hakimi-Schmeichel-Thomassen Conjecture on Hamiltonian cycles",
+      "summary": "We prove that every 4-connected planar triangulation on $n$ vertices has at least $2(n-2)(n-4)$ Hamiltonian cycles, with equality if and only if it is a double wheel. This settles a conjecture of Hakimi, Schmeichel, and Thomassen [J. Graph Theory, 1979].",
+      "published": "2026-12-22T18:52:44Z",
+      "updated": "2026-12-22T18:52:44Z",
+      "authors": [
+        "Xiaonan Liu",
+        "Zhiyu Wang",
+        "Xingxing Yu"
+      ],
+      "categories": [
+        "math.CO"
+      ],
+      "primary": "math.CO",
+      "comment": "A Lean formalization of the proofs is available upon request",
+      "url": "https://arxiv.org/abs/2612.37713",
+      "score": 16.95,
+      "group": "Math"
+    },
+    {
+      "id": "2612.37665",
+      "title": "Independent sets in hypergraphs with forbidden intersections and degree bounds",
+      "summary": "If every edge of an $n$-vertex hypergraph has size $k$ and no two edges meet in exactly $\\ell$ vertices, how large an independent set must it contain? We determine the exponent of $n$ for every $1\\le\\ell<k$. For $k=6$ and $\\ell=2$ the sharp order is $n^{5/7}(\\log n)^{2/7}$. For odd $\\ell\\ge3$ and $k=2\\ell$ we disprove a conjecture of Bohman, Liu and Mubayi by attaining order $n^{\\ell/(2\\ell-1)}$. When the forbidden sizes form an interval, the exponent is given by an optimization over binary subspaces, and relaxing to polymatroids leaves the value unchanged. For every interval of at least two sizes we determine the order up to constants, including the logarithmic factor. An entropy formula covers arbitrary lists, simultaneous degree bounds and forbidden sunflower kernels. Without degree bounds, every list containing two but not one gives a logarithmic gain over the power bound. Two examples on thirteen positions separate the three optima. One disproves a conjecture of Kupavskii and Terekhov on the number of edges. With only a maximum $j$-degree bound $D$, the sharp order is $(y\\log(\\mathrm e y))^{1/(k-1)}$ for $y=n^{k-j}/D$, $2\\le j<k$ and $1\\le D\\le n^{k-j}$. We also show that the normalized minimum $j$-degree threshold for partitioning the vertices into $q$-cliques is $1-Θ_k((\\log q)/q^{k-1})$ as $q\\to\\infty$.",
+      "published": "2026-12-22T18:31:14Z",
+      "updated": "2026-12-22T18:31:14Z",
+      "authors": [
+        "Nikita Lebedev"
+      ],
+      "categories": [
+        "math.CO"
+      ],
+      "primary": "math.CO",
+      "comment": "62 pages. Lean 4 formal proofs and finite verification programs included as ancillary files",
+      "url": "https://arxiv.org/abs/2612.37665",
+      "score": 19.92,
+      "group": "Math"
+    },
+    {
+      "id": "2612.37601",
+      "title": "Approximate Covering and Packing in Polymatroids",
+      "summary": "Let $\\mathcal{M}_1=(E,\\mathcal{I}_1), \\ldots, \\mathcal{M}_d=(E,\\mathcal{I}_d)$ be $d$ matroids over $E$. Aharoni, Berger, Guo, and Kotlar showed that $E$ can be covered with $(2d-1)\\cdot \\max_{i=1}^d χ(\\mathcal{M}_i)$ common independent sets via a non-constructive topological argument; here $χ(\\mathcal{M}_i)$ is the covering number for $\\mathcal{M}_i$ and can be computed efficiently. Very recently, Arndt, Moseley, Pruhs, Swamy, and Zlatin obtained a polynomial-time algorithm that covers $E$ with at most $d(d-1)\\cdot \\max_i χ(\\mathcal{M}_i)$ common independent sets. In this paper, we consider a strict generalization of this problem to covering the ground set $E$ of a $d$-polymatroid $f$ by independent sets of $f$. We give a constructive proof to find a cover with $(2d-1)\\cdotχ^\\circ(f)$ independent sets via an exponential-time local search algorithm, where $χ^\\circ(f)$ is a lower bound on the covering number that we introduce. Further, we give a polynomial-time push-relabel algorithm that yields a covering with $(4d-2)\\cdotχ^\\circ(f)$ independent sets. For packing in a $d$-polymatroid, we give a polynomial-time algorithm that outputs $\\lfloor κ^\\circ(f)/d\\rfloor$ generators, where $κ^\\circ(f)$ is an upper bound on the number of disjoint generators. This is the first approximation guarantee for this problem whose factor depends only on the largest singleton value, rather than on the rank of the polymatroid.",
+      "published": "2026-12-22T17:58:48Z",
+      "updated": "2026-12-22T17:58:48Z",
+      "authors": [
+        "Kristóf Bérczi",
+        "Karthekeyan Chandrasekaran",
+        "Chandra Chekuri",
+        "Siyue Liu",
+        "R. Ravi"
+      ],
+      "categories": [
+        "cs.DS",
+        "math.CO"
+      ],
+      "primary": "cs.DS",
+      "comment": "",
+      "url": "https://arxiv.org/abs/2612.37601",
+      "score": 18.37,
+      "group": "Math"
+    },
+    {
+      "id": "2612.37556",
+      "title": "A Note on CscK Metrics from Uniform K-Stability",
+      "summary": "Let $(X, L)$ be a polarized projective manifold. For each sufficiently large and divisible $k$ and each prescribed length $S_k>0$, we construct a finite list of test configurations from weighted flags. Given any suitably invariant Kähler potential $y$ with vanishing Monge--Ampère energy, Mabuchi $K$-energy $\\mathbf{K}(y)\\le 0$ and $R=\\sup_X y\\gg 0$, the Hilbert norm of $y$ on $H^0(X,kL)$ and $R$ select a test configuration from this list. To construct each test configuration in the list, we shift the flag polarization towards the product polarization before adding the log discrepancy term. The finite generation theorem for log canonical rings then yields an ample model. We show that the normalized weak geodesic ray determined by the selected test configuration stays $O(s/\\sqrt{k})$-close to the geodesic segment $γ_s$ from $0$ to $y$ in the $d_1$-distance for $s\\le S_k$. Moreover, the non-Archimedean $K$-energy of this test configuration is at most $\\mathbf{K}(y)/R+O(k^{-1/2})$, while its reduced $J$-norm is at least the reduced supremum of $y$ divided by $R$, minus $O(k^{-1/2})$. Applied to the Chen--Cheng continuity path and the pseudo-Calabi flow, this gives alternative proofs that reduced uniform $K$-stability implies the existence of a constant scalar curvature Kähler (cscK) metric. The proofs avoid passing to a limiting geodesic ray and then approximating it by test configurations.",
+      "published": "2026-12-22T17:37:19Z",
+      "updated": "2026-12-22T17:37:19Z",
+      "authors": [
+        "Shaosai Huang"
+      ],
+      "categories": [
+        "math.DG",
+        "math.AG"
+      ],
+      "primary": "math.DG",
+      "comment": "32 pages, 2 figures",
+      "url": "https://arxiv.org/abs/2612.37556",
+      "score": 18.34,
+      "group": "Math"
+    },
+    {
+      "id": "2612.37692",
+      "title": "Neural De-Americanisation for Implied Volatility",
+      "summary": "De-Americanisation estimates the early-exercise premium in American option quotes to obtain pseudo-European prices for implied volatility surface construction. The classical procedure fits a separate constant volatility to each contract and requires repeated numerical American pricing within a carry estimation loop. In theory, a shared local volatility function accounts for the smile and term structure when valuing early exercise, but its calibration entails a coupled, computationally demanding, and ill-conditioned inverse problem. We propose a neural approach that directly learns the map from an American option chain to pseudo-European implied volatilities and residual carry under this local volatility assumption. We formulate a prior for American option chains by combining a generative volatility surface model learned from historical market data with samplers for interest rate and carry curves, discrete dividends, and bid-ask quotes. A transformer trained on this prior approximates marginal posterior quantiles of implied volatility and carry. After training, the transformer de-Americanises a real option chain in a single forward pass. On out-of-sample 2025 chains across nineteen US equities, over 99% of contracts reprice inside the quoted spread. On near-the-money Puts beyond three months, where assuming constant volatility introduces the largest bias, this share is 98%, compared with 88% under the classical procedure. At the same time, inference on CPU is more than an order of magnitude faster, by moving numerical American pricing to offline training data generation.",
+      "published": "2026-12-22T18:41:58Z",
+      "updated": "2026-12-22T18:41:58Z",
+      "authors": [
+        "Ruben Wiedemann",
+        "Antoine Jacquier",
+        "Lukas Gonon"
+      ],
+      "categories": [
+        "q-fin.CP"
+      ],
+      "primary": "q-fin.CP",
+      "comment": "",
+      "url": "https://arxiv.org/abs/2612.37692",
+      "score": 16.93,
+      "group": "Econ"
+    },
+    {
+      "id": "2612.37664",
+      "title": "Automatic Continuity and Reference Measures for Law-Invariant Functionals on $C_b$",
+      "summary": "We study monotonic $μ$-law-invariant functionals on ${\\rm C}_{\\rm b}(Ω)$, where $μ$ is an atomless Radon probability measure on a completely regular Hausdorff space $Ω$. We show that, under quasiconvexity, the Fatou property is equivalent to continuity from below and to lower semicontinuity with respect to the supremum norm, the $L^1(μ)$-seminorm or the mixed topology. Convex functionals satisfy all five conditions automatically and admit a dual representation over finite positive Radon measures. Even without quasiconvexity, the Fatou property holds if and only if there exists a monotonic $μ$-law-invariant extension to $L^\\infty(μ)$ that is continuous from below. Such an extension is unique and preserves convexity and quasiconvexity. In a second step, we prove that a norm lower semicontinuous functional admits a second atomless Radon reference probability precisely when it depends only on the $μ$-essential infimum and supremum of its argument. Under the Fatou property, this criterion reduces to dependence on the essential supremum alone. Finally, normalising the supremum of the lower supporting set or the infimum of the upper supporting set recovers the reference measure $μ$ whenever the corresponding bound exists and is nonzero.",
+      "published": "2026-12-22T18:31:01Z",
+      "updated": "2026-12-22T18:31:01Z",
+      "authors": [
+        "Max Nendel",
+        "Marcelo Righi"
+      ],
+      "categories": [
+        "q-fin.MF",
+        "math.PR",
+        "q-fin.RM"
+      ],
+      "primary": "q-fin.MF",
+      "comment": "",
+      "url": "https://arxiv.org/abs/2612.37664",
+      "score": 16.92,
+      "group": "Econ"
+    },
+    {
+      "id": "2612.37585",
+      "title": "Concealed instability in an extended Ornstein-Uhlenbeck process",
+      "summary": "Mean-reverting diffusions, and the Ornstein-Uhlenbeck process in particular, are widely used to model interest rates and other financial quantities. In their standard formulation, the mean-reversion rate is positive, so deviations from a long-run equilibrium are damped over time. We remove this sign restriction and consider an extended Ornstein-Uhlenbeck process in which the reversion parameter may also be negative. A negative parameter changes the qualitative behaviour of the process: deviations from equilibrium are amplified rather than damped, producing an unstable regime. We show that this instability need not be immediately visible in commonly used moment-based indicators. In particular, for suitable parameter values, an unstable process can have a smaller absolute mean displacement than a stable process over an arbitrarily long finite period. Variance behaves differently when the two processes have the same volatility: in that case, the variance of the unstable process is always larger. However, if the unstable process has sufficiently lower volatility, its variance can remain below that of the stable process for an arbitrarily long finite period. We establish these properties analytically in three theorems and illustrate them numerically. The results show that the absence of large fluctuations over a finite observation window does not, by itself, imply dynamic stability. They also highlight a limitation of assessing instability solely through marginal moments such as mean displacement and variance. The analysis provides a simple theoretical mechanism through which an unstable process can temporarily resemble relatively secure dynamics and motivates extensions with time-varying or regime-switching reversion parameters.",
+      "published": "2026-12-22T17:48:44Z",
+      "updated": "2026-12-22T17:48:44Z",
+      "authors": [
+        "Kamil Fortuna",
+        "Janusz Szwabiński"
+      ],
+      "categories": [
+        "q-fin.MF"
+      ],
+      "primary": "q-fin.MF",
+      "comment": "",
+      "url": "https://arxiv.org/abs/2612.37585",
+      "score": 16.86,
+      "group": "Econ"
+    },
+    {
+      "id": "2612.37581",
+      "title": "Additive Mixtures for Fast S&P 500/VIX Joint Calibration",
+      "summary": "We propose a new approach to the joint calibration of S\\&P~500 and VIX options based on time-inhomogeneous mixtures of Lévy increments. The log-price is modeled as an additive process whose increments, defined on the S\\&P~500 and VIX maturity dates, are mixtures of infinitely divisible random variables. The framework is general, and we show results for mixtures of normal inverse Gaussian (NIG) and Carr--Geman--Madan--Yor (CGMY) random variables. Both S\\&P~500 and VIX options are priced in closed form, so the model calibrates very quickly. On market data, the additive NIG and CGMY mixtures fit both smiles better than comparable benchmarks (Heston, Bates and the quintic Ornstein--Uhlenbeck model) and are also faster: compared with the quintic model, they reduce the overall calibration error by 25--50\\% and the VIX error by about 60\\%, while calibrating more than ten times faster. The model performs well even when the mixture acts on a single parameter, and the calibrated law of the mixed parameter remains stable across consecutive trading days.",
+      "published": "2026-12-22T17:47:42Z",
+      "updated": "2026-12-22T17:47:42Z",
+      "authors": [
+        "Michele Azzone",
+        "Jean-Baptiste Moulierac",
+        "Gabriele Sbaiz"
+      ],
+      "categories": [
+        "q-fin.MF",
+        "q-fin.CP"
+      ],
+      "primary": "q-fin.MF",
+      "comment": "",
+      "url": "https://arxiv.org/abs/2612.37581",
+      "score": 15.36,
+      "group": "Econ"
+    },
+    {
+      "id": "2612.36754",
+      "title": "Entropy and Randomness of Financial Time Series: Models, Tests, Applications",
+      "summary": "Entropy offers a quantitative way to study the uncertainty and temporal organization of financial time series. From the historical connection between information and capital growth, we introduce the principal entropy and complexity measures used in finance and examine what they reveal about price predictability, market efficiency and liquidity. Standard stochastic models illustrate how dependence, volatility and sampling affect the entropy of return signs. We then survey empirical evidence from daily to transaction-level data, with particular emphasis on microstructure and the emergence of randomness under temporal aggregation. Entropy-based statistical tests and methods developed for random-number generators provide complementary ways to detect regularities. Finally, we discuss the use of financial markets as sources of public randomness, where statistical uncertainty, the rate at which entropy is produced and resistance to adversarial manipulation become essential. The resulting perspective connects information theory, financial econometrics and cryptography through the study of randomness across time scales.",
+      "published": "2026-12-22T10:46:38Z",
+      "updated": "2026-12-22T10:46:38Z",
+      "authors": [
+        "Silvia Onofri",
+        "Andrey Shternshis",
+        "Stefano Marmi"
+      ],
+      "categories": [
+        "q-fin.ST",
+        "q-fin.CP"
+      ],
+      "primary": "q-fin.ST",
+      "comment": "24 pages, 2 figures",
+      "url": "https://arxiv.org/abs/2612.36754",
+      "score": 14.77,
+      "group": "Econ"
+    },
+    {
+      "id": "2612.35397",
+      "title": "Financial Contagion Dynamics: An Effective-Network Susceptible-Infected Model",
+      "summary": "Financial markets are complex systems in which interactions between assets can facilitate the propagation of financial stress. Understanding how such interactions shape contagion dynamics remains a central challenge in assessing systemic risk. Here, we investigate financial stress propagation at the level of individual stocks using an empirical interaction network constructed from intraday financial correlations. We introduce an Effective-Network Susceptible-Infected (EN-SI) model in which transmission is governed by an effective interaction matrix obtained through row normalization of the baseline network. Applying the model to multiple periods of financial instability, we find that it reproduces both aggregate contagion dynamics and individual stock-level stress trajectories with high accuracy. To assess the role of heterogeneity, we compare this parsimonious description with a model allowing stock-specific transmission rates. Despite introducing substantially more parameters, the heterogeneous model does not systematically improve the fits. Moreover, the inferred transmission rates exhibit a strong inverse relationship with network strength, consistent with the proposed effective interaction matrix. These findings suggest that financial stress propagation can be described by a simple contagion mechanism operating on an appropriately normalized network, highlighting the importance of effective interaction strengths in capturing microscopic financial dynamics.",
+      "published": "2026-12-21T18:16:27Z",
+      "updated": "2026-12-21T18:16:27Z",
+      "authors": [
+        "Ixandra Achitouv",
+        "Theodore Farmachidi"
+      ],
+      "categories": [
+        "q-fin.ST",
+        "cs.SI",
+        "physics.soc-ph",
+        "q-fin.CP"
+      ],
+      "primary": "q-fin.ST",
+      "comment": "22 pages",
+      "url": "https://arxiv.org/abs/2612.35397",
+      "score": 13.4,
+      "group": "Econ"
+    },
+    {
+      "id": "2612.34912",
+      "title": "Arbitrage-free Bachelier SSVI surfaces and their connection to Normal SABR",
+      "summary": "We construct an analogue of the SSVI implied volatility parameterization for the Bachelier (normal) model, used to quote interest-rate options. Linear normal volatility wings imply a defective density, and we derive the Bachelier moment formulas relating the wings to the tails of the underlying. The large-maturity limit of the Normal Heston model yields the SSVI hyperbola in normal total variance, whose no-arbitrage conditions differ from the Black--Scholes ones: the butterfly bound is wider and a scale-invariant backbone is free of static arbitrage at all maturities. A generalization with steeper wings preserves closed-form no-arbitrage bounds. We give closed-form maps from Normal SABR parameters and the resulting formula is simpler than Hagan's, more accurate in several regimes, and never produces negative densities. Calibrations to EUR and GBP swaption surfaces illustrate the approach.",
+      "published": "2026-12-21T14:39:43Z",
+      "updated": "2026-12-21T14:39:43Z",
+      "authors": [
+        "Fabien Le Floc'h"
+      ],
+      "categories": [
+        "q-fin.PR",
+        "q-fin.CP",
+        "q-fin.MF"
+      ],
+      "primary": "q-fin.PR",
+      "comment": "",
+      "url": "https://arxiv.org/abs/2612.34912",
+      "score": 14.6,
+      "group": "Econ"
+    },
+    {
+      "id": "2612.34446",
+      "title": "Boundary Layer Limits for Markovian Approximations of the Volterra Square-Root Process",
+      "summary": "We study regularized Volterra square-root processes as $C_n=k_n(0)$, the value of the approximating kernel at the origin, diverges. The normalized logarithmic depth $\\log(1/X_T^n)/C_n$ converges in distribution to a non-degenerate limit with an atom of mass $1-p_0(T)$ at zero. Conditional on positive logarithmic depth, the limiting law is an exponential mixture governed by the memory-dependent Feller immigration rate. At two times separated by $e^{-κC_n+o(C_n)}$, the probability that both depths exceed their respective thresholds $θ_1,θ_2>0$ converges to the one-time probability at depth $\\max\\{θ_1,θ_2,θ_1+θ_2-κ\\}$. On this time scale the cumulative occupation fraction converges to a random linear function, whereas the logarithmic depth clipped to $[0,L]$ with $L>κ$ fails to be tight in the Skorokhod $J_1$ topology. We characterize the Laplace transform of the mixing measure through a fractional Riccati equation with forcing generated by concentration of mass in the initial layer, thereby resolving the internal structure of the zero atom in the rough limit. Shallow boundary asymptotics are governed by an indicial root defined through the beta function. A logarithmic-time transformation yields a discrete spectral representation of the renewal potential density, with an explicit first nonzero spectral rate and, in the absence of mean reversion, a second-order expansion whose second coefficient vanishes at $β_*=1/2$. For geometric exponential-sum approximations, we also identify a joint local limit for the state and immigration in polynomial windows below the regularization state scale, including mean reversion.",
+      "published": "2026-12-21T10:07:34Z",
+      "updated": "2026-12-21T10:07:34Z",
+      "authors": [
+        "Akihiro Tanaka"
+      ],
+      "categories": [
+        "math.PR",
+        "q-fin.MF"
+      ],
+      "primary": "math.PR",
+      "comment": "52 pages",
+      "url": "https://arxiv.org/abs/2612.34446",
+      "score": 12.72,
+      "group": "Econ"
+    },
+    {
+      "id": "2612.33978",
+      "title": "Building Reliable Enterprise AI Systems: Retrieval, Tool Use and Agentic Decisions in Financial Reports",
+      "summary": "When should a document answering system retrieve more evidence? We evaluate hybrid retrieval on 2,150 table-only or prose-only questions from FinQA and TAT-QA. We then compare fixed and model-directed retrieval with a frozen Qwen3.5-4B. On 32 FinQA questions, direct answers matched two references, tool-assisted answers matched 11 and adding a second page matched 13. The agent never requested more evidence and matched 11. Reversing action labels changed 30 of 32 decisions. On a separate subset of 200 questions, checking for missing terms retained all 11 additional complete evidence sets found by fixed expansion while skipping 55 second pages. This result concerns evidence coverage. On 16 of those questions, a verification-triggered retry doubled token use and left strict agreement unchanged at 8 of 16. The experiments distinguish what the retriever finds, what the model sees and what the calculation establishes.",
+      "published": "2026-12-21T04:14:58Z",
+      "updated": "2026-12-21T04:14:58Z",
+      "authors": [
+        "Alina Khaybullina"
+      ],
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CE",
+        "cs.IR",
+        "q-fin.GN"
+      ],
+      "primary": "cs.LG",
+      "comment": "",
+      "url": "https://arxiv.org/abs/2612.33978",
+      "score": 16.73,
+      "group": "Econ"
+    },
+    {
+      "id": "2612.30728",
+      "title": "Building AI Agents for Nonstationary Environments in Finance and Beyond",
+      "summary": "Many systems that learn to make a sequence of decisions by trial and error are built on the assumption that the world they act in does not change over time. Real data, such as stock market prices, routinely break this assumption. A common view is that a learner facing a changing world should update its beliefs as quickly as possible. We show that this view is incomplete: the right choice depends on whether the changes alter which decision is best, or only how good each decision is. We study this question in two settings. In a small simulated maze where the amount of randomness drifts over time but the best route never changes, cautious learners that average over long histories make the fewest costly mistakes, while fast-adapting learners make the most. In about eight and a half years of daily prices of a widely traded fund that follows five hundred large American companies, where the best decision does appear to change over time, the cautious learners lose money and only the learners that keep adapting earn a positive return. One of these adaptive learners is a new method we propose. It summarizes the recent behavior of the environment with a compact matrix factorization, keeps that summary consistent from one day to the next so that it does not jump around, and adds a measure of how much the recent behavior departs from the summary. In the fund application, it gained about twenty-two percent and had the smallest peak-to-trough loss of all strategies tested, although simply buying and holding the fund earned more. The results suggest a simple question practitioners can ask before choosing a learning method: does the change in my data reverse which action is best?",
+      "published": "2026-12-18T13:26:32Z",
+      "updated": "2026-12-18T13:26:32Z",
+      "authors": [
+        "Irene Aldridge"
+      ],
+      "categories": [
+        "econ.EM",
+        "cs.GT",
+        "eess.SY",
+        "q-fin.PM"
+      ],
+      "primary": "econ.EM",
+      "comment": "17 pages",
+      "url": "https://arxiv.org/abs/2612.30728",
+      "score": 13.0,
+      "group": "Econ"
+    }
+  ]
+}
