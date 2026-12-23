@@ -2,6 +2,25 @@
   "schemaVersion": 1,
   "publications": [
     {
+      "workflow": "market-quant",
+      "runId": "20261223_234609",
+      "slug": "market-2026-12-23",
+      "category": "market",
+      "date": "2026-12-23",
+      "file": "market/2026-12-23.md",
+      "title": "2026-12-23 市场量化日报｜指数收跌但广度尚可，市场仍在寻找方向",
+      "cover": "/assets/published/market-quant/2026-12-23/cover.svg",
+      "publishedAt": "2026-12-23T15:46:09.552Z",
+      "bundle": "plugins/workflows/market-quant/outbox/20261223_234609",
+      "checks": {
+        "dataDate": "2026-12-23",
+        "sources": 3,
+        "symbols": 14,
+        "regime": "中性偏强",
+        "score": 57
+      }
+    },
+    {
       "workflow": "arxiv-daily",
       "runId": "20261223_153046",
       "slug": "arxiv-2026-12-23",
@@ -209,5 +228,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-23T07:30:46.307Z"
+  "updatedAt": "2026-12-23T15:46:09.552Z"
 }
