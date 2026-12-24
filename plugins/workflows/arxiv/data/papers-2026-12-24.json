@@ -1,0 +1,872 @@
+{
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-24T15:30:50",
+  "pool": 40,
+  "perGroup": 5,
+  "groups": {
+    "Math": [
+      {
+        "id": "2612.39753",
+        "title": "The Strong Littlewood Conjecture for Every N and a Simpler Inverse Theorem",
+        "summary": "We prove the strong Littlewood conjecture for every $N$ and give a much shorter argument for the inverse Littlewood conjecture. The paper is fully formalised in Lean.",
+        "published": "2026-12-23T18:57:35Z",
+        "updated": "2026-12-23T18:57:35Z",
+        "authors": [
+          "Abdulaziz E. Alsalem"
+        ],
+        "categories": [
+          "math.NT",
+          "math.CA",
+          "math.CO"
+        ],
+        "primary": "math.NT",
+        "comment": "8 pages, Formalised in Lean (https://doi.org/10.5281/zenodo.25565337), comments welcome",
+        "url": "https://arxiv.org/abs/2612.39753",
+        "score": 19.95,
+        "group": "Math"
+      },
+      {
+        "id": "2612.39750",
+        "title": "Tight examples for the Szemerédi--Trotter theorem",
+        "summary": "We give a simple construction of $n$ points and $n$ lines in the plane with $Θ(n^{4/3})$ incidences. This configuration is symmetric under point-line duality and, unlike previous constructions, the point set cannot be written as a Cartesian product. We show this in a strong sense: any Cartesian product of size $n$ intersects the point set in at most $n^{5/6+o(1)}$ points, even after applying a projective transformation. We show that this construction is part of a 2-dimensional family of tight examples for the Szemerédi--Trotter theorem. This family interpolates between Erdős's construction, Elekes's construction, and this new symmetric construction. We also show that there is an analogous family of tight examples defined over each algebraic number field with a real embedding. Inspired by these constructions, we state a precise conjecture that describes the structure of configurations of $n$ points and $m$ lines with $Θ(n^{2/3}m^{2/3})$ incidences. Very recently this structural conjecture was resolved by AI.",
+        "published": "2026-12-23T18:57:00Z",
+        "updated": "2026-12-23T18:57:00Z",
+        "authors": [
+          "József Solymosi",
+          "Jonathan Tidor"
+        ],
+        "categories": [
+          "math.CO",
+          "math.MG"
+        ],
+        "primary": "math.CO",
+        "comment": "11 pages",
+        "url": "https://arxiv.org/abs/2612.39750",
+        "score": 18.45,
+        "group": "Math"
+      },
+      {
+        "id": "2612.39733",
+        "title": "The Sharper Erdős-Turán Inequality",
+        "summary": "We prove the sharp Erdős-Turán inequality for the equidistribution of the zeros of a polynomial in terms of its average size on the unit circle. The optimal constant is expressed in terms of a special value of a Dirichlet $L$-function, and equality holds exactly for polynomials whose zeros all coincide at a point of the unit circle. Our method uses tools from harmonic analysis, including extremal properties of Hilbert transforms. Using a variation of this method, we give a simple proof of the recent theorem of Shu and Wang, who proved a sharp inequality in terms of the maximum size of a polynomial on the unit circle.",
+        "published": "2026-12-23T18:50:08Z",
+        "updated": "2026-12-23T18:50:08Z",
+        "authors": [
+          "Emanuel Carneiro",
+          "Micah B. Milinovich"
+        ],
+        "categories": [
+          "math.CA",
+          "math.NT"
+        ],
+        "primary": "math.CA",
+        "comment": "18 pages, 5 figures",
+        "url": "https://arxiv.org/abs/2612.39733",
+        "score": 18.44,
+        "group": "Math"
+      },
+      {
+        "id": "2612.39686",
+        "title": "Singularities of Cohomogeneity-One Lagrangian Mean Curvature Flow",
+        "summary": "We characterise singularities of almost-calibrated cohomogeneity-one Lagrangian mean curvature flow in arbitrary Calabi-Yau manifolds with a compact Lie group action, under bounded geometry, area growth and curvature growth assumptions. We show that finite-time singularities can only occur along a singular orbit belonging to a discrete family of singular orbits in the moment map level set containing the initial Lagrangian submanifold. Furthermore, we show that after a continuous rescaling centred at the singular space-time point, each local singular space-time component of the flow converges to a unique special Lagrangian singularity model. This model splits as the product of the tangent space of the singular orbit and an explicitly described symmetric Lawlor neck-like special Lagrangian. Our results apply to flows in a wide range of Calabi-Yau manifolds, including the Stenzel metric and the Gibbons-Hawking Ansatz.",
+        "published": "2026-12-23T18:29:38Z",
+        "updated": "2026-12-23T18:29:38Z",
+        "authors": [
+          "Ben Lambert",
+          "Albert Wood"
+        ],
+        "categories": [
+          "math.DG",
+          "math.AP"
+        ],
+        "primary": "math.DG",
+        "comment": "69 pages, 3 figures",
+        "url": "https://arxiv.org/abs/2612.39686",
+        "score": 18.42,
+        "group": "Math"
+      },
+      {
+        "id": "2612.39626",
+        "title": "Heat flow on polynomials: A proof of the heat flow conjecture and universality",
+        "summary": "Let $P_N$ be polynomials of degree $N$ whose empirical root measures converge weakly to a compactly supported probability measure $μ_0$ on the complex plane. Write $m_0$ for its Cauchy transform and set $Q_{N,t}=\\exp(-t\\partial_z^2/(2N))P_N$. We prove the additive heat flow conjecture of Hall and Ho. If $m_0$ is globally Lipschitz with constant $L$, then for every complex time $t$ the empirical root measures of $Q_{N,t}$ converge weakly to a compactly supported probability measure $μ_t$ determined by $μ_0$ and $t$. The convergence is uniform on compact sets of times. For $|t|<1/L$, the measure $μ_t$ is the push-forward of $μ_0$ under $T_t(z)=z+tm_0(z)$, and its logarithmic potential satisfies a Hamilton--Jacobi equation. We give two proofs of the short-time result. One uses Gaussian norm identities. The other uses a contour integral and gives a minimax formula for the limiting potential at every nonzero time. Without the Lipschitz assumption, we prove subsequential compactness and show that all subsequential limits have the same logarithmic potential and Cauchy transform near infinity. For a class of radial initial measures, we compute the limiting measure at every time, including the regime in which only part of the mass collapses onto a line segment. We also give a necessary and sufficient condition for the limiting measure to be a rotated semicircle law",
+        "published": "2026-12-23T17:59:49Z",
+        "updated": "2026-12-23T17:59:49Z",
+        "authors": [
+          "Brian Hall",
+          "Truong Vu"
+        ],
+        "categories": [
+          "math.PR",
+          "math.AP",
+          "math.FA"
+        ],
+        "primary": "math.PR",
+        "comment": "47 pages",
+        "url": "https://arxiv.org/abs/2612.39626",
+        "score": 19.87,
+        "group": "Math"
+      }
+    ],
+    "Physics": [
+      {
+        "id": "2612.39745",
+        "title": "Gravitational Collapse at the Boundary",
+        "summary": "Holography has provided valuable insights into the time evolution of strongly coupled gauge theories in fixed spacetimes. Here we extend this framework to dynamical spacetimes and use it to study gravitational collapse. To make the problem tractable, we approximate the boundary stress tensor by that of an ideal fluid, thereby decoupling the four- and five-dimensional gravitational problems. This allows us to solve for the boundary dynamics independently of the bulk and follow the formation of a boundary black hole through gravitational collapse. We then reconstruct the dual bulk geometry using the fluid/gravity correspondence and show that the collapse is holographically encoded in the dynamical formation of a black funnel. Consequently, the area density of the bulk event horizon develops a divergence at the boundary horizon, even when the gradient expansion is parametrically controlled. We compare this divergence with that of entanglement entropy. In contrast, the area density of the bulk apparent horizon correctly reproduces the thermodynamic entropy density of the boundary fluid outside the black hole. Finally, we provide a geometrical explanation for why the formation of black droplets cannot be captured within the regime of validity of our fluid/gravity construction.",
+        "published": "2026-12-23T18:54:16Z",
+        "updated": "2026-12-23T18:54:16Z",
+        "authors": [
+          "David Mateos",
+          "Alexandre Serantes",
+          "Pau Solé-Vilaró"
+        ],
+        "categories": [
+          "hep-th",
+          "gr-qc"
+        ],
+        "primary": "hep-th",
+        "comment": "79 pages, 16 figures",
+        "url": "https://arxiv.org/abs/2612.39745",
+        "score": 27.45,
+        "group": "Physics"
+      },
+      {
+        "id": "2612.39674",
+        "title": "Complexity of Real-Time Quantum Impurity Dynamics",
+        "summary": "Static properties of quantum impurity models are classically polynomial-time, whereas general real-time evolution is BQP-complete. We locate the boundary for real-time correlators in the correlated thermal state. For O(1) orbitals and piecewise-analytic fermionic baths, we give a $2^{O(\\log^2((t+β)/δ))}$-time algorithm at all temperatures (including driven models) and an $Ω(\\log^2)$ gapless $T=0$ mode lower bound. Contractive Bethe-lattice DMFT runs unconditionally--without smooth iterates, which fail at $U=0$--in time $((1+Λ_{\\mathrm{imp}}+t_*)L_{\\mathcal{C}}/δ)^{O(\\log(1/δ)/\\log\\log(1/δ))}$. The cost is polynomial for gapped $T=0$ baths, Gaussian baths at any fixed $β\\ge 0$, and short-time discrete baths, and quasipolynomial for gapped discrete ground states. For bounded impurities in smooth bosonic baths, we give a $2^{O(\\log^3 X)}$ algorithm for quenches, statics ($r>0$), and correlated dynamics ($r\\ge 1$). Conversely, for time-independent $L$-level Hamiltonians at $β=\\mathrm{poly}(L)$, equilibrium Green's functions are BQP-complete already for the single-orbital Anderson model ($N_{\\mathrm{orb}}=1$, $U n_\\uparrow n_\\downarrow$, even with $E/Δ=\\mathrm{poly}(L)$ and $1/\\mathrm{poly}(L)$-wide Lorentzians) and a $\\le 4$-wave $12$-mode bosonic impurity; at $β=0$ they are DQC1-complete with $O(\\log L)$ orbitals. Smooth baths are NP-/QMA-hard in $N_{\\mathrm{orb}}$ at low $T$ and BQP-complete for many-fold OTOCs or aperiodic drives. All theorems, algorithms, runtimes, and hardness proofs are verified in Lean 4.",
+        "published": "2026-12-23T18:22:57Z",
+        "updated": "2026-12-23T18:22:57Z",
+        "authors": [
+          "Aaron Trowbridge"
+        ],
+        "categories": [
+          "quant-ph",
+          "cond-mat.str-el",
+          "cs.CC"
+        ],
+        "primary": "quant-ph",
+        "comment": "60 pages, 5 figures, 3 tables. All theorems, algorithms, runtimes, and hardness proofs are formally verified in Lean 4 (1,002 unique audited theorems across 421 modules, zero sorry, standard axioms only): https://github.com/aarontrowbridge/ImpurityComplexity",
+        "url": "https://arxiv.org/abs/2612.39674",
+        "score": 22.91,
+        "group": "Physics"
+      },
+      {
+        "id": "2612.39659",
+        "title": "Universal multi-time correlations in non-conventional fluctuating hydrodynamics",
+        "summary": "Time-ordered multi-time correlators characterize nonlinear response and higher-order fluctuations in quantum many-body systems and are now directly accessible in a variety of experimental platforms. At late times, multi-time cumulants of conserved densities are governed by classical hydrodynamics and display universal behavior, as recently obtained using effective field theory. Here, we show how to derive this behavior for time-ordered correlations directly from fluctuating hydrodynamics, beyond ordinary diffusion and for generic non-Gaussian initial states. As an illustrative example, we consider systems that conserve multipole moments of a charge, which exhibit subdiffusive hydrodynamics. We determine the universal decay of generic time-ordered multi-time cumulants of the local charge and the full scaling function of the three-point correlator, in which initial-state cumulants enter at the same order as the transport nonlinearities. We test our findings using classically simulable automaton circuits with dipole and quadrupole conservation.",
+        "published": "2026-12-23T18:15:53Z",
+        "updated": "2026-12-23T18:15:53Z",
+        "authors": [
+          "Arnau Lira-Solanilla",
+          "Leonardo Biagetti",
+          "Michael Knap",
+          "Silvia Pappalardi"
+        ],
+        "categories": [
+          "cond-mat.stat-mech",
+          "cond-mat.quant-gas",
+          "cond-mat.str-el",
+          "hep-th",
+          "quant-ph"
+        ],
+        "primary": "cond-mat.stat-mech",
+        "comment": "",
+        "url": "https://arxiv.org/abs/2612.39659",
+        "score": 25.9,
+        "group": "Physics"
+      },
+      {
+        "id": "2612.39481",
+        "title": "A celestial WZW model for loop corrections to soft gluon currents",
+        "summary": "Celestial holography derives tree-level soft theorems for gauge theories and gravity from Ward identities for celestial currents. For non-abelian theories, soft theorems have quantum corrections, which are completely known up to two loops. Matching these bulk perturbative results to a generic interacting theory of adjoint scalars, we identify the celestial theory as a perturbative Wess-Zumino-Witten model, with a celestial current obtained by an adjoint rotation of the affine current. Correlators of the celestial current reproduce the double pole and the complete angular dependence of the single pole at one loop, while at two loops the leading poles precisely select the correct Wess-Zumino-Witten couplings, and the expected colour and logarithmic structures are generated.",
+        "published": "2026-12-23T16:43:26Z",
+        "updated": "2026-12-23T16:43:26Z",
+        "authors": [
+          "Lorenzo Magnea",
+          "Gabriel Marin",
+          "Enrico Zunino"
+        ],
+        "categories": [
+          "hep-th",
+          "hep-ph"
+        ],
+        "primary": "hep-th",
+        "comment": "7 pages, 1 table",
+        "url": "https://arxiv.org/abs/2612.39481",
+        "score": 24.27,
+        "group": "Physics"
+      },
+      {
+        "id": "2612.39440",
+        "title": "Holographic c-theorem for the 3d vector-tensor Einstein-Gauss-Bonnet theory",
+        "summary": "We show that the three-dimensional Einstein-Gauss-Bonnet theory obtained by regularizing the Gauss-Bonnet invariant within Weyl geometry, a vector-tensor theory of the generalized Proca class, admits a holographic c-theorem for arbitrary values of the coupling. In the minisuperspace of domain wall solutions the equation of the Weyl vector is algebraic and a perfect square, which locks the vector to the gradient of the warp factor along any flow driven by matter obeying the null energy condition and allows the condition to be integrated into a monotonic c-function. The resulting central charge is linear in the coupling and matches the coefficient of the logarithmic divergence of the Euclidean on-shell action on the sphere, which we compute exactly. On gradient configurations the Weyl-regularized invariant is minus the conformally regularized one, so that the c-function is that of the scalar-tensor theory with the sign of the coupling reversed, with the shift-symmetry current of the scalar set to zero by the vector equation rather than by regularity. We extend the result to the theory containing both invariants, where the domain wall sector splits into four branches with effective couplings $0$, $-α$, $β$ and $β-α$, and the choice $α=β$ that produces regular black holes is indistinguishable from general relativity. Relaxing the boost, we find that the AdS$_3$ vacuum is dressed by a one-parameter family of Weyl vectors of constant norm, the vacuum image of the global symmetry responsible for the hair of the black holes, and that neither the boost-breaking nor the null members of this family can support a flow: the hair is invisible to the c-theorem.",
+        "published": "2026-12-23T16:17:09Z",
+        "updated": "2026-12-23T16:17:09Z",
+        "authors": [
+          "Hikmet Özşahin"
+        ],
+        "categories": [
+          "hep-th",
+          "gr-qc"
+        ],
+        "primary": "hep-th",
+        "comment": "16 pages",
+        "url": "https://arxiv.org/abs/2612.39440",
+        "score": 24.23,
+        "group": "Physics"
+      }
+    ],
+    "Econ": [
+      {
+        "id": "2612.39489",
+        "title": "Loss-Versus-Rebalancing for Proprietary AMMs: A Local-Time Comparison with Constant-Function Market Makers",
+        "summary": "Unlike constant-function market makers (CFMMs), which quote a fixed curve, proprietary automated market makers (PropAMMs) are on-chain pools repriced by one maker around its fair-value estimate. We study the loss-versus-rebalancing (LVR) of a curve, or of a replenished quote, as half the price's local time integrated against the depth measure. We prove the identity for atomic depth measures and show that, for a Brownian price and a compactly supported holding density, a fixed quote ladder that is never re-centred converges to the curve's LVR as its spacing vanishes. Re-centring at every update turns a PropAMM's LVR into a charge per window rather than a rate. When the quote is centred at fair value, the information lag is $L$ and one informed taker trades at the end of the window, the expected charge net of the half-spread $h$ is the Bachelier strangle $2σ\\sqrt{L}\\,ψ(h/(σ\\sqrt{L}))$. Shorter blocks leave a CFMM's LVR of $σ^2/8$ unchanged and only shift it between fees and arbitrage profit, whereas a shorter information lag lowers the PropAMM's charge. On Ethereum, builder-side ordering supplies the timing condition among a set of sufficient conditions for zero gross LVR: it applies when maker and taker have equal latency and each submits as soon as it receives its information.",
+        "published": "2026-12-23T16:49:33Z",
+        "updated": "2026-12-23T16:49:33Z",
+        "authors": [
+          "Santiago Di Paolo",
+          "Agustín Muñoz González",
+          "Juan Pablo Pinasco"
+        ],
+        "categories": [
+          "q-fin.TR",
+          "cs.CE",
+          "math.PR"
+        ],
+        "primary": "q-fin.TR",
+        "comment": "23 pages, 5 tables",
+        "url": "https://arxiv.org/abs/2612.39489",
+        "score": 13.78,
+        "group": "Econ"
+      },
+      {
+        "id": "2612.39081",
+        "title": "Periodic Performance Evaluation, Rebalancing Costs, and Fund Risk Taking",
+        "summary": "Periodic benchmark-based evaluation can induce fund managers to shift risk, while costly portfolio adjustment links investment decisions across evaluation periods. We study an infinite-horizon portfolio choice problem with nonconcave periodic rewards, portfolio bounds, superlinear rebalancing costs, performance-induced liquidation, and voluntary exit. Because the end-of-period portfolio weight is inherited across evaluation dates, the continuation value is an endogenous function of the carried-over weight rather than a scalar. We prove existence and uniqueness via a constrained viscosity characterization that accommodates degenerate liquidation boundaries without requiring boundary continuity. Near an evaluation date, managers either pre-position toward their preferred next-period starting weights or, under the baseline exit contract when the expected exit penalty grows over time, resign early, so managers with identical performance can make opposite decisions solely from their inherited weights. Numerically, rebalancing costs curb risk shifting when the fund underperforms, whereas portfolio inheritance pulls target exposure toward the next-period starting weight when the fund is ahead, reversing the effect of a higher performance hurdle even after moderate gains. Finally, more generous resignation contracts raise managerial value yet reshape the exit region nonmonotonically, shrinking distressed exit near liquidation while opening a gain-lock-in region above the benchmark.",
+        "published": "2026-12-23T13:22:33Z",
+        "updated": "2026-12-23T13:22:33Z",
+        "authors": [
+          "Shijie Bao",
+          "Xiaofei Shi",
+          "Chen Yang"
+        ],
+        "categories": [
+          "q-fin.PM"
+        ],
+        "primary": "q-fin.PM",
+        "comment": "",
+        "url": "https://arxiv.org/abs/2612.39081",
+        "score": 13.49,
+        "group": "Econ"
+      },
+      {
+        "id": "2612.39067",
+        "title": "Distance to Drift for Financial Boundary Monitoring",
+        "summary": "Effective financial monitoring should not only identify when a boundary is crossed, but also assess how close a series is to that boundary and how likely it is to reach it. To address this problem, we introduce the Distance to Drift, which connects the volatility-scaled distance of a series from its review boundary with crossing probabilities, the time to crossing and monitoring priorities. The approach combines a Brownian benchmark that provides analytical first-passage approximations with an adaptive boundary calibration procedure that uses rolling quantiles of past largest departures to control crossing frequencies. Using 150 financial series, including stock prices, exchange rates, cryptocurrencies and market indicators, we show that the adaptively calibrated boundaries are crossed between 0.85 and 1.19 times as often as targeted, whereas boundaries based on the normal distribution are crossed up to three times as often. Further, we investigate whether the analytical crossing probabilities carry information beyond the observed crossing rate. In all sixteen sample-horizon combinations, they outperform a constant forecast equal to that rate. In several samples, a monotone recalibration based on past crossings further improves the level of the probabilities. The Distance to Drift also ranks series by crossing risk better than their relative proximity to the boundary in all sixteen comparisons. Overall, the study provides a single framework to calibrate review boundaries, forecast crossing probabilities and times, and prioritise series for review before a boundary is reached.",
+        "published": "2026-12-23T13:16:16Z",
+        "updated": "2026-12-23T13:16:16Z",
+        "authors": [
+          "Abdullah Karasan",
+          "Gerhard-Wilhelm Weber"
+        ],
+        "categories": [
+          "q-fin.RM",
+          "stat.ML"
+        ],
+        "primary": "q-fin.RM",
+        "comment": "27 pages, 3 figures, 4 tables. Submitted to the European Journal of Operational Research. Code: https://github.com/abdullahkarasan/distance-to-drift",
+        "url": "https://arxiv.org/abs/2612.39067",
+        "score": 14.98,
+        "group": "Econ"
+      },
+      {
+        "id": "2612.38058",
+        "title": "Online portfolio selection with regret $O(d \\log T)$ in memory and time per round independent of $T$",
+        "summary": "In online portfolio selection with $d$ assets and $T$ rounds, Cover's universal portfolio attains the regret $O(d \\log T)$ against the best constantly rebalanced portfolio, for arbitrary returns, and this order is optimal. In the algorithms known to attain it for arbitrary returns, the memory and the cost of a round grow with the number of rounds. We describe an algorithm whose regret is at most $(200 d + 9(d-1)) \\log T$ plus a term that does not depend on $T$, for every sequence of returns and every $T \\geq 2$, which does not need to know $T$, and whose memory and number of arithmetic operations per round are bounded by polynomials in $d$, whatever $T$. The algorithm replaces the loss of each past round by a convex function that is quadratic below a threshold and logarithmic above it, merges the rounds of small leverage into a matrix, keeps a bounded number of the other rounds individually, discounts the merged part by soft restarts, and moves by twelve steps of a scaled gradient iteration instead of solving a minimization problem. The main theorem has been checked with the proof assistant Lean 4, the memory and the operations being counted on a machine with real registers that runs one program and never divides by zero: at most $10^{20} (d-1)^{14}$ instructions and comparisons in a round, at most $2.5 \\cdot 10^{14} (d-1)^{10}$ on average, and at most $7 \\cdot 10^{6} (d-1)^{5}$ registers. These constants are very large; the statement is about orders of growth. Two variants keep this regret bound, checked in Lean with their numbers of rounds kept: one keeps at most $57\\,000\\,(d-1)^2$ rounds, the other a round only if an asset beat the portfolio played by more than $25\\,\\%$ in it. The first takes $O(d^5)$ operations per round. A simpler algorithm, with $d^2 + 2d$ numbers in memory and $O(d^3)$ operations per round, has regret $O(d^2 \\log T)$. The Lean development accompanies the paper.",
+        "published": "2026-12-22T23:37:40Z",
+        "updated": "2026-12-22T23:37:40Z",
+        "authors": [
+          "Vincent Jouanne",
+          "Maria Laura Santoni",
+          "Matthew L. Scullin"
+        ],
+        "categories": [
+          "q-fin.ST"
+        ],
+        "primary": "q-fin.ST",
+        "comment": "94 pages, 3 tables, no figures. The ancillary files include the Lean 4 development (121 files in CoverUP) and the programs for the numerical checks",
+        "url": "https://arxiv.org/abs/2612.38058",
+        "score": 15.34,
+        "group": "Econ"
+      },
+      {
+        "id": "2612.37911",
+        "title": "SHARP: Structured Hierarchical Agentic Reasoning for Corporate Bond Pricing",
+        "summary": "Corporate bond pricing is challenging due to wide variations in bond liquidity and high sensitivity to market volatility. We introduce a multi-agent LLM pipeline, SHARP, that adapts to a bond's liquidity and the prevailing market volatility in two ways: spatially, it routes through a hierarchy of pricing agents which look at trades from bonds in progressively broader cohorts, stopping when an agent's elicited confidence crosses a threshold; temporally, each agent selects its lookback window and time-decay profile based on trade density and market conditions. Each SHARP agent has the following features: a structured chain-of-thought (CoT) schema that forces it to declare numerical intermediates before committing to a final prediction, joint yield-spread predictions that provide a complementary reasoning signal, and inputs of past prediction errors that are used for online calibration. We evaluate SHARP on TRACE corporate bond trades from February to May 2026---all beyond the training cutoffs of LLMs that we use. SHARP generally outperforms LightGBM, Chronos-2, a single-agent CoT-LLM, and Last Trade across liquidity tiers and market regimes. Relative to Chronos-2 and the same-backbone CoT-LLM, the largest improvements occur for the least-liquid bonds; relative to LightGBM, the improvement is larger in the volatile period; and relative to Last Trade, SHARP has higher prediction coverage, especially for the least-liquid bonds. In addition to improved predictive accuracy and coverage, SHARP produces a trace of structured evidence, intermediate calculations, adjustments, and rationales underlying each prediction, enabling systematic analysis of the pricing process.",
+        "published": "2026-12-22T20:48:27Z",
+        "updated": "2026-12-22T20:48:27Z",
+        "authors": [
+          "Ni Ma",
+          "Chen-Tse Tsai",
+          "Yeu-Chern Harn",
+          "Chirag Gupta",
+          "Prabhanjan Kambadur",
+          "Ioana Baldini",
+          "David Rosenberg",
+          "Camilo Ortiz"
+        ],
+        "categories": [
+          "cs.AI",
+          "cs.MA",
+          "q-fin.CP",
+          "q-fin.PR"
+        ],
+        "primary": "cs.AI",
+        "comment": "",
+        "url": "https://arxiv.org/abs/2612.37911",
+        "score": 22.61,
+        "group": "Econ"
+      },
+      {
+        "id": "2612.37692",
+        "title": "Neural De-Americanisation for Implied Volatility",
+        "summary": "De-Americanisation estimates the early-exercise premium in American option quotes to obtain pseudo-European prices for implied volatility surface construction. The classical procedure fits a separate constant volatility to each contract and requires repeated numerical American pricing within a carry estimation loop. In theory, a shared local volatility function accounts for the smile and term structure when valuing early exercise, but its calibration entails a coupled, computationally demanding, and ill-conditioned inverse problem. We propose a neural approach that directly learns the map from an American option chain to pseudo-European implied volatilities and residual carry under this local volatility assumption. We formulate a prior for American option chains by combining a generative volatility surface model learned from historical market data with samplers for interest rate and carry curves, discrete dividends, and bid-ask quotes. A transformer trained on this prior approximates marginal posterior quantiles of implied volatility and carry. After training, the transformer de-Americanises a real option chain in a single forward pass. On out-of-sample 2025 chains across nineteen US equities, over 99% of contracts reprice inside the quoted spread. On near-the-money Puts beyond three months, where assuming constant volatility introduces the largest bias, this share is 98%, compared with 88% under the classical procedure. At the same time, inference on CPU is more than an order of magnitude faster, by moving numerical American pricing to offline training data generation.",
+        "published": "2026-12-22T18:41:58Z",
+        "updated": "2026-12-22T18:41:58Z",
+        "authors": [
+          "Ruben Wiedemann",
+          "Antoine Jacquier",
+          "Lukas Gonon"
+        ],
+        "categories": [
+          "q-fin.CP"
+        ],
+        "primary": "q-fin.CP",
+        "comment": "",
+        "url": "https://arxiv.org/abs/2612.37692",
+        "score": 14.93,
+        "group": "Econ"
+      },
+      {
+        "id": "2612.37664",
+        "title": "Automatic Continuity and Reference Measures for Law-Invariant Functionals on $C_b$",
+        "summary": "We study monotonic $μ$-law-invariant functionals on ${\\rm C}_{\\rm b}(Ω)$, where $μ$ is an atomless Radon probability measure on a completely regular Hausdorff space $Ω$. We show that, under quasiconvexity, the Fatou property is equivalent to continuity from below and to lower semicontinuity with respect to the supremum norm, the $L^1(μ)$-seminorm or the mixed topology. Convex functionals satisfy all five conditions automatically and admit a dual representation over finite positive Radon measures. Even without quasiconvexity, the Fatou property holds if and only if there exists a monotonic $μ$-law-invariant extension to $L^\\infty(μ)$ that is continuous from below. Such an extension is unique and preserves convexity and quasiconvexity. In a second step, we prove that a norm lower semicontinuous functional admits a second atomless Radon reference probability precisely when it depends only on the $μ$-essential infimum and supremum of its argument. Under the Fatou property, this criterion reduces to dependence on the essential supremum alone. Finally, normalising the supremum of the lower supporting set or the infimum of the upper supporting set recovers the reference measure $μ$ whenever the corresponding bound exists and is nonzero.",
+        "published": "2026-12-22T18:31:01Z",
+        "updated": "2026-12-22T18:31:01Z",
+        "authors": [
+          "Max Nendel",
+          "Marcelo Righi"
+        ],
+        "categories": [
+          "q-fin.MF",
+          "math.PR",
+          "q-fin.RM"
+        ],
+        "primary": "q-fin.MF",
+        "comment": "",
+        "url": "https://arxiv.org/abs/2612.37664",
+        "score": 14.92,
+        "group": "Econ"
+      },
+      {
+        "id": "2612.37585",
+        "title": "Concealed instability in an extended Ornstein-Uhlenbeck process",
+        "summary": "Mean-reverting diffusions, and the Ornstein-Uhlenbeck process in particular, are widely used to model interest rates and other financial quantities. In their standard formulation, the mean-reversion rate is positive, so deviations from a long-run equilibrium are damped over time. We remove this sign restriction and consider an extended Ornstein-Uhlenbeck process in which the reversion parameter may also be negative. A negative parameter changes the qualitative behaviour of the process: deviations from equilibrium are amplified rather than damped, producing an unstable regime. We show that this instability need not be immediately visible in commonly used moment-based indicators. In particular, for suitable parameter values, an unstable process can have a smaller absolute mean displacement than a stable process over an arbitrarily long finite period. Variance behaves differently when the two processes have the same volatility: in that case, the variance of the unstable process is always larger. However, if the unstable process has sufficiently lower volatility, its variance can remain below that of the stable process for an arbitrarily long finite period. We establish these properties analytically in three theorems and illustrate them numerically. The results show that the absence of large fluctuations over a finite observation window does not, by itself, imply dynamic stability. They also highlight a limitation of assessing instability solely through marginal moments such as mean displacement and variance. The analysis provides a simple theoretical mechanism through which an unstable process can temporarily resemble relatively secure dynamics and motivates extensions with time-varying or regime-switching reversion parameters.",
+        "published": "2026-12-22T17:48:44Z",
+        "updated": "2026-12-22T17:48:44Z",
+        "authors": [
+          "Kamil Fortuna",
+          "Janusz Szwabiński"
+        ],
+        "categories": [
+          "q-fin.MF"
+        ],
+        "primary": "q-fin.MF",
+        "comment": "",
+        "url": "https://arxiv.org/abs/2612.37585",
+        "score": 14.86,
+        "group": "Econ"
+      },
+      {
+        "id": "2612.39317",
+        "title": "DeepCreditBench: A Benchmark for Corporate Credit Risk Assessment",
+        "summary": "Corporate credit assessment informs lending and investment decisions. Strong performance on individual financial tasks does not establish whether models can form and justify credit judgments across business environments. We introduce DeepCreditBench, a benchmark grounded in corporate credit practice. Its TriCredit framework organizes three complementary tiers: multi-horizon default prediction, cross-environment evaluation, and analytical credit report generation. The benchmark contains 84,305 training and test instances across 30 economies, 11 industries, and three macroeconomic regimes. Industry-appropriate features and explicit transfer scenarios connect the tasks to credit practice. We assess default judgments against observed events and compare probability of default (PD) estimates and ratings with model-based references from the Credit Research Initiative at the National University of Singapore (NUS-CRI). We evaluate five supervised machine learning baselines and ten large language models (LLMs), with zero-shot prompting for the main LLM evaluation. Zero-shot LLMs achieve ROC-AUCs of 0.755-0.804 on balanced default prediction tests, yet seven of ten detect fewer than a quarter of defaults at a 0.5 threshold. Transfer performance varies with the target environment and the availability of local training labels. In credit reports, the best exact agreement with NUS-CRI letter grades is 35.71%, compared with 27.00% for a constant BBB prediction. For rating migration, no model beats a constant downgrade prediction on this default-enriched sample. Predicted PDs often diverge from the reference values. These findings motivate evaluating quantitative credit judgments and their supporting explanations through complementary tasks. The data and code will be made publicly available.",
+        "published": "2026-12-22T09:40:45Z",
+        "updated": "2026-12-22T09:40:45Z",
+        "authors": [
+          "Xiangyu Li",
+          "Shuping Li",
+          "Xuan Yao",
+          "Xiaoni Wang",
+          "Yuxuan Tan",
+          "Yi Zhou",
+          "Xiaoluan Liu",
+          "Kelvin J. L. Koa",
+          "Fengbin Zhu",
+          "Ke-Wei Huang"
+        ],
+        "categories": [
+          "q-fin.RM",
+          "cs.AI",
+          "cs.CL"
+        ],
+        "primary": "q-fin.RM",
+        "comment": "",
+        "url": "https://arxiv.org/abs/2612.39317",
+        "score": 20.18,
+        "group": "Econ"
+      },
+      {
+        "id": "2612.33978",
+        "title": "Building Reliable Enterprise AI Systems: Retrieval, Tool Use and Agentic Decisions in Financial Reports",
+        "summary": "When should a document answering system retrieve more evidence? We evaluate hybrid retrieval on 2,150 table-only or prose-only questions from FinQA and TAT-QA. We then compare fixed and model-directed retrieval with a frozen Qwen3.5-4B. On 32 FinQA questions, direct answers matched two references, tool-assisted answers matched 11 and adding a second page matched 13. The agent never requested more evidence and matched 11. Reversing action labels changed 30 of 32 decisions. On a separate subset of 200 questions, checking for missing terms retained all 11 additional complete evidence sets found by fixed expansion while skipping 55 second pages. This result concerns evidence coverage. On 16 of those questions, a verification-triggered retry doubled token use and left strict agreement unchanged at 8 of 16. The experiments distinguish what the retriever finds, what the model sees and what the calculation establishes.",
+        "published": "2026-12-21T04:14:58Z",
+        "updated": "2026-12-21T04:14:58Z",
+        "authors": [
+          "Alina Khaybullina"
+        ],
+        "categories": [
+          "cs.LG",
+          "cs.AI",
+          "cs.CE",
+          "cs.IR",
+          "q-fin.GN"
+        ],
+        "primary": "cs.LG",
+        "comment": "",
+        "url": "https://arxiv.org/abs/2612.33978",
+        "score": 14.73,
+        "group": "Econ"
+      }
+    ]
+  },
+  "selected": [
+    {
+      "id": "2612.39745",
+      "title": "Gravitational Collapse at the Boundary",
+      "summary": "Holography has provided valuable insights into the time evolution of strongly coupled gauge theories in fixed spacetimes. Here we extend this framework to dynamical spacetimes and use it to study gravitational collapse. To make the problem tractable, we approximate the boundary stress tensor by that of an ideal fluid, thereby decoupling the four- and five-dimensional gravitational problems. This allows us to solve for the boundary dynamics independently of the bulk and follow the formation of a boundary black hole through gravitational collapse. We then reconstruct the dual bulk geometry using the fluid/gravity correspondence and show that the collapse is holographically encoded in the dynamical formation of a black funnel. Consequently, the area density of the bulk event horizon develops a divergence at the boundary horizon, even when the gradient expansion is parametrically controlled. We compare this divergence with that of entanglement entropy. In contrast, the area density of the bulk apparent horizon correctly reproduces the thermodynamic entropy density of the boundary fluid outside the black hole. Finally, we provide a geometrical explanation for why the formation of black droplets cannot be captured within the regime of validity of our fluid/gravity construction.",
+      "published": "2026-12-23T18:54:16Z",
+      "updated": "2026-12-23T18:54:16Z",
+      "authors": [
+        "David Mateos",
+        "Alexandre Serantes",
+        "Pau Solé-Vilaró"
+      ],
+      "categories": [
+        "hep-th",
+        "gr-qc"
+      ],
+      "primary": "hep-th",
+      "comment": "79 pages, 16 figures",
+      "url": "https://arxiv.org/abs/2612.39745",
+      "score": 27.45,
+      "group": "Physics"
+    },
+    {
+      "id": "2612.39674",
+      "title": "Complexity of Real-Time Quantum Impurity Dynamics",
+      "summary": "Static properties of quantum impurity models are classically polynomial-time, whereas general real-time evolution is BQP-complete. We locate the boundary for real-time correlators in the correlated thermal state. For O(1) orbitals and piecewise-analytic fermionic baths, we give a $2^{O(\\log^2((t+β)/δ))}$-time algorithm at all temperatures (including driven models) and an $Ω(\\log^2)$ gapless $T=0$ mode lower bound. Contractive Bethe-lattice DMFT runs unconditionally--without smooth iterates, which fail at $U=0$--in time $((1+Λ_{\\mathrm{imp}}+t_*)L_{\\mathcal{C}}/δ)^{O(\\log(1/δ)/\\log\\log(1/δ))}$. The cost is polynomial for gapped $T=0$ baths, Gaussian baths at any fixed $β\\ge 0$, and short-time discrete baths, and quasipolynomial for gapped discrete ground states. For bounded impurities in smooth bosonic baths, we give a $2^{O(\\log^3 X)}$ algorithm for quenches, statics ($r>0$), and correlated dynamics ($r\\ge 1$). Conversely, for time-independent $L$-level Hamiltonians at $β=\\mathrm{poly}(L)$, equilibrium Green's functions are BQP-complete already for the single-orbital Anderson model ($N_{\\mathrm{orb}}=1$, $U n_\\uparrow n_\\downarrow$, even with $E/Δ=\\mathrm{poly}(L)$ and $1/\\mathrm{poly}(L)$-wide Lorentzians) and a $\\le 4$-wave $12$-mode bosonic impurity; at $β=0$ they are DQC1-complete with $O(\\log L)$ orbitals. Smooth baths are NP-/QMA-hard in $N_{\\mathrm{orb}}$ at low $T$ and BQP-complete for many-fold OTOCs or aperiodic drives. All theorems, algorithms, runtimes, and hardness proofs are verified in Lean 4.",
+      "published": "2026-12-23T18:22:57Z",
+      "updated": "2026-12-23T18:22:57Z",
+      "authors": [
+        "Aaron Trowbridge"
+      ],
+      "categories": [
+        "quant-ph",
+        "cond-mat.str-el",
+        "cs.CC"
+      ],
+      "primary": "quant-ph",
+      "comment": "60 pages, 5 figures, 3 tables. All theorems, algorithms, runtimes, and hardness proofs are formally verified in Lean 4 (1,002 unique audited theorems across 421 modules, zero sorry, standard axioms only): https://github.com/aarontrowbridge/ImpurityComplexity",
+      "url": "https://arxiv.org/abs/2612.39674",
+      "score": 22.91,
+      "group": "Physics"
+    },
+    {
+      "id": "2612.39659",
+      "title": "Universal multi-time correlations in non-conventional fluctuating hydrodynamics",
+      "summary": "Time-ordered multi-time correlators characterize nonlinear response and higher-order fluctuations in quantum many-body systems and are now directly accessible in a variety of experimental platforms. At late times, multi-time cumulants of conserved densities are governed by classical hydrodynamics and display universal behavior, as recently obtained using effective field theory. Here, we show how to derive this behavior for time-ordered correlations directly from fluctuating hydrodynamics, beyond ordinary diffusion and for generic non-Gaussian initial states. As an illustrative example, we consider systems that conserve multipole moments of a charge, which exhibit subdiffusive hydrodynamics. We determine the universal decay of generic time-ordered multi-time cumulants of the local charge and the full scaling function of the three-point correlator, in which initial-state cumulants enter at the same order as the transport nonlinearities. We test our findings using classically simulable automaton circuits with dipole and quadrupole conservation.",
+      "published": "2026-12-23T18:15:53Z",
+      "updated": "2026-12-23T18:15:53Z",
+      "authors": [
+        "Arnau Lira-Solanilla",
+        "Leonardo Biagetti",
+        "Michael Knap",
+        "Silvia Pappalardi"
+      ],
+      "categories": [
+        "cond-mat.stat-mech",
+        "cond-mat.quant-gas",
+        "cond-mat.str-el",
+        "hep-th",
+        "quant-ph"
+      ],
+      "primary": "cond-mat.stat-mech",
+      "comment": "",
+      "url": "https://arxiv.org/abs/2612.39659",
+      "score": 25.9,
+      "group": "Physics"
+    },
+    {
+      "id": "2612.39481",
+      "title": "A celestial WZW model for loop corrections to soft gluon currents",
+      "summary": "Celestial holography derives tree-level soft theorems for gauge theories and gravity from Ward identities for celestial currents. For non-abelian theories, soft theorems have quantum corrections, which are completely known up to two loops. Matching these bulk perturbative results to a generic interacting theory of adjoint scalars, we identify the celestial theory as a perturbative Wess-Zumino-Witten model, with a celestial current obtained by an adjoint rotation of the affine current. Correlators of the celestial current reproduce the double pole and the complete angular dependence of the single pole at one loop, while at two loops the leading poles precisely select the correct Wess-Zumino-Witten couplings, and the expected colour and logarithmic structures are generated.",
+      "published": "2026-12-23T16:43:26Z",
+      "updated": "2026-12-23T16:43:26Z",
+      "authors": [
+        "Lorenzo Magnea",
+        "Gabriel Marin",
+        "Enrico Zunino"
+      ],
+      "categories": [
+        "hep-th",
+        "hep-ph"
+      ],
+      "primary": "hep-th",
+      "comment": "7 pages, 1 table",
+      "url": "https://arxiv.org/abs/2612.39481",
+      "score": 24.27,
+      "group": "Physics"
+    },
+    {
+      "id": "2612.39440",
+      "title": "Holographic c-theorem for the 3d vector-tensor Einstein-Gauss-Bonnet theory",
+      "summary": "We show that the three-dimensional Einstein-Gauss-Bonnet theory obtained by regularizing the Gauss-Bonnet invariant within Weyl geometry, a vector-tensor theory of the generalized Proca class, admits a holographic c-theorem for arbitrary values of the coupling. In the minisuperspace of domain wall solutions the equation of the Weyl vector is algebraic and a perfect square, which locks the vector to the gradient of the warp factor along any flow driven by matter obeying the null energy condition and allows the condition to be integrated into a monotonic c-function. The resulting central charge is linear in the coupling and matches the coefficient of the logarithmic divergence of the Euclidean on-shell action on the sphere, which we compute exactly. On gradient configurations the Weyl-regularized invariant is minus the conformally regularized one, so that the c-function is that of the scalar-tensor theory with the sign of the coupling reversed, with the shift-symmetry current of the scalar set to zero by the vector equation rather than by regularity. We extend the result to the theory containing both invariants, where the domain wall sector splits into four branches with effective couplings $0$, $-α$, $β$ and $β-α$, and the choice $α=β$ that produces regular black holes is indistinguishable from general relativity. Relaxing the boost, we find that the AdS$_3$ vacuum is dressed by a one-parameter family of Weyl vectors of constant norm, the vacuum image of the global symmetry responsible for the hair of the black holes, and that neither the boost-breaking nor the null members of this family can support a flow: the hair is invisible to the c-theorem.",
+      "published": "2026-12-23T16:17:09Z",
+      "updated": "2026-12-23T16:17:09Z",
+      "authors": [
+        "Hikmet Özşahin"
+      ],
+      "categories": [
+        "hep-th",
+        "gr-qc"
+      ],
+      "primary": "hep-th",
+      "comment": "16 pages",
+      "url": "https://arxiv.org/abs/2612.39440",
+      "score": 24.23,
+      "group": "Physics"
+    },
+    {
+      "id": "2612.39753",
+      "title": "The Strong Littlewood Conjecture for Every N and a Simpler Inverse Theorem",
+      "summary": "We prove the strong Littlewood conjecture for every $N$ and give a much shorter argument for the inverse Littlewood conjecture. The paper is fully formalised in Lean.",
+      "published": "2026-12-23T18:57:35Z",
+      "updated": "2026-12-23T18:57:35Z",
+      "authors": [
+        "Abdulaziz E. Alsalem"
+      ],
+      "categories": [
+        "math.NT",
+        "math.CA",
+        "math.CO"
+      ],
+      "primary": "math.NT",
+      "comment": "8 pages, Formalised in Lean (https://doi.org/10.5281/zenodo.25565337), comments welcome",
+      "url": "https://arxiv.org/abs/2612.39753",
+      "score": 19.95,
+      "group": "Math"
+    },
+    {
+      "id": "2612.39750",
+      "title": "Tight examples for the Szemerédi--Trotter theorem",
+      "summary": "We give a simple construction of $n$ points and $n$ lines in the plane with $Θ(n^{4/3})$ incidences. This configuration is symmetric under point-line duality and, unlike previous constructions, the point set cannot be written as a Cartesian product. We show this in a strong sense: any Cartesian product of size $n$ intersects the point set in at most $n^{5/6+o(1)}$ points, even after applying a projective transformation. We show that this construction is part of a 2-dimensional family of tight examples for the Szemerédi--Trotter theorem. This family interpolates between Erdős's construction, Elekes's construction, and this new symmetric construction. We also show that there is an analogous family of tight examples defined over each algebraic number field with a real embedding. Inspired by these constructions, we state a precise conjecture that describes the structure of configurations of $n$ points and $m$ lines with $Θ(n^{2/3}m^{2/3})$ incidences. Very recently this structural conjecture was resolved by AI.",
+      "published": "2026-12-23T18:57:00Z",
+      "updated": "2026-12-23T18:57:00Z",
+      "authors": [
+        "József Solymosi",
+        "Jonathan Tidor"
+      ],
+      "categories": [
+        "math.CO",
+        "math.MG"
+      ],
+      "primary": "math.CO",
+      "comment": "11 pages",
+      "url": "https://arxiv.org/abs/2612.39750",
+      "score": 18.45,
+      "group": "Math"
+    },
+    {
+      "id": "2612.39733",
+      "title": "The Sharper Erdős-Turán Inequality",
+      "summary": "We prove the sharp Erdős-Turán inequality for the equidistribution of the zeros of a polynomial in terms of its average size on the unit circle. The optimal constant is expressed in terms of a special value of a Dirichlet $L$-function, and equality holds exactly for polynomials whose zeros all coincide at a point of the unit circle. Our method uses tools from harmonic analysis, including extremal properties of Hilbert transforms. Using a variation of this method, we give a simple proof of the recent theorem of Shu and Wang, who proved a sharp inequality in terms of the maximum size of a polynomial on the unit circle.",
+      "published": "2026-12-23T18:50:08Z",
+      "updated": "2026-12-23T18:50:08Z",
+      "authors": [
+        "Emanuel Carneiro",
+        "Micah B. Milinovich"
+      ],
+      "categories": [
+        "math.CA",
+        "math.NT"
+      ],
+      "primary": "math.CA",
+      "comment": "18 pages, 5 figures",
+      "url": "https://arxiv.org/abs/2612.39733",
+      "score": 18.44,
+      "group": "Math"
+    },
+    {
+      "id": "2612.39686",
+      "title": "Singularities of Cohomogeneity-One Lagrangian Mean Curvature Flow",
+      "summary": "We characterise singularities of almost-calibrated cohomogeneity-one Lagrangian mean curvature flow in arbitrary Calabi-Yau manifolds with a compact Lie group action, under bounded geometry, area growth and curvature growth assumptions. We show that finite-time singularities can only occur along a singular orbit belonging to a discrete family of singular orbits in the moment map level set containing the initial Lagrangian submanifold. Furthermore, we show that after a continuous rescaling centred at the singular space-time point, each local singular space-time component of the flow converges to a unique special Lagrangian singularity model. This model splits as the product of the tangent space of the singular orbit and an explicitly described symmetric Lawlor neck-like special Lagrangian. Our results apply to flows in a wide range of Calabi-Yau manifolds, including the Stenzel metric and the Gibbons-Hawking Ansatz.",
+      "published": "2026-12-23T18:29:38Z",
+      "updated": "2026-12-23T18:29:38Z",
+      "authors": [
+        "Ben Lambert",
+        "Albert Wood"
+      ],
+      "categories": [
+        "math.DG",
+        "math.AP"
+      ],
+      "primary": "math.DG",
+      "comment": "69 pages, 3 figures",
+      "url": "https://arxiv.org/abs/2612.39686",
+      "score": 18.42,
+      "group": "Math"
+    },
+    {
+      "id": "2612.39626",
+      "title": "Heat flow on polynomials: A proof of the heat flow conjecture and universality",
+      "summary": "Let $P_N$ be polynomials of degree $N$ whose empirical root measures converge weakly to a compactly supported probability measure $μ_0$ on the complex plane. Write $m_0$ for its Cauchy transform and set $Q_{N,t}=\\exp(-t\\partial_z^2/(2N))P_N$. We prove the additive heat flow conjecture of Hall and Ho. If $m_0$ is globally Lipschitz with constant $L$, then for every complex time $t$ the empirical root measures of $Q_{N,t}$ converge weakly to a compactly supported probability measure $μ_t$ determined by $μ_0$ and $t$. The convergence is uniform on compact sets of times. For $|t|<1/L$, the measure $μ_t$ is the push-forward of $μ_0$ under $T_t(z)=z+tm_0(z)$, and its logarithmic potential satisfies a Hamilton--Jacobi equation. We give two proofs of the short-time result. One uses Gaussian norm identities. The other uses a contour integral and gives a minimax formula for the limiting potential at every nonzero time. Without the Lipschitz assumption, we prove subsequential compactness and show that all subsequential limits have the same logarithmic potential and Cauchy transform near infinity. For a class of radial initial measures, we compute the limiting measure at every time, including the regime in which only part of the mass collapses onto a line segment. We also give a necessary and sufficient condition for the limiting measure to be a rotated semicircle law",
+      "published": "2026-12-23T17:59:49Z",
+      "updated": "2026-12-23T17:59:49Z",
+      "authors": [
+        "Brian Hall",
+        "Truong Vu"
+      ],
+      "categories": [
+        "math.PR",
+        "math.AP",
+        "math.FA"
+      ],
+      "primary": "math.PR",
+      "comment": "47 pages",
+      "url": "https://arxiv.org/abs/2612.39626",
+      "score": 19.87,
+      "group": "Math"
+    },
+    {
+      "id": "2612.39489",
+      "title": "Loss-Versus-Rebalancing for Proprietary AMMs: A Local-Time Comparison with Constant-Function Market Makers",
+      "summary": "Unlike constant-function market makers (CFMMs), which quote a fixed curve, proprietary automated market makers (PropAMMs) are on-chain pools repriced by one maker around its fair-value estimate. We study the loss-versus-rebalancing (LVR) of a curve, or of a replenished quote, as half the price's local time integrated against the depth measure. We prove the identity for atomic depth measures and show that, for a Brownian price and a compactly supported holding density, a fixed quote ladder that is never re-centred converges to the curve's LVR as its spacing vanishes. Re-centring at every update turns a PropAMM's LVR into a charge per window rather than a rate. When the quote is centred at fair value, the information lag is $L$ and one informed taker trades at the end of the window, the expected charge net of the half-spread $h$ is the Bachelier strangle $2σ\\sqrt{L}\\,ψ(h/(σ\\sqrt{L}))$. Shorter blocks leave a CFMM's LVR of $σ^2/8$ unchanged and only shift it between fees and arbitrage profit, whereas a shorter information lag lowers the PropAMM's charge. On Ethereum, builder-side ordering supplies the timing condition among a set of sufficient conditions for zero gross LVR: it applies when maker and taker have equal latency and each submits as soon as it receives its information.",
+      "published": "2026-12-23T16:49:33Z",
+      "updated": "2026-12-23T16:49:33Z",
+      "authors": [
+        "Santiago Di Paolo",
+        "Agustín Muñoz González",
+        "Juan Pablo Pinasco"
+      ],
+      "categories": [
+        "q-fin.TR",
+        "cs.CE",
+        "math.PR"
+      ],
+      "primary": "q-fin.TR",
+      "comment": "23 pages, 5 tables",
+      "url": "https://arxiv.org/abs/2612.39489",
+      "score": 13.78,
+      "group": "Econ"
+    },
+    {
+      "id": "2612.39081",
+      "title": "Periodic Performance Evaluation, Rebalancing Costs, and Fund Risk Taking",
+      "summary": "Periodic benchmark-based evaluation can induce fund managers to shift risk, while costly portfolio adjustment links investment decisions across evaluation periods. We study an infinite-horizon portfolio choice problem with nonconcave periodic rewards, portfolio bounds, superlinear rebalancing costs, performance-induced liquidation, and voluntary exit. Because the end-of-period portfolio weight is inherited across evaluation dates, the continuation value is an endogenous function of the carried-over weight rather than a scalar. We prove existence and uniqueness via a constrained viscosity characterization that accommodates degenerate liquidation boundaries without requiring boundary continuity. Near an evaluation date, managers either pre-position toward their preferred next-period starting weights or, under the baseline exit contract when the expected exit penalty grows over time, resign early, so managers with identical performance can make opposite decisions solely from their inherited weights. Numerically, rebalancing costs curb risk shifting when the fund underperforms, whereas portfolio inheritance pulls target exposure toward the next-period starting weight when the fund is ahead, reversing the effect of a higher performance hurdle even after moderate gains. Finally, more generous resignation contracts raise managerial value yet reshape the exit region nonmonotonically, shrinking distressed exit near liquidation while opening a gain-lock-in region above the benchmark.",
+      "published": "2026-12-23T13:22:33Z",
+      "updated": "2026-12-23T13:22:33Z",
+      "authors": [
+        "Shijie Bao",
+        "Xiaofei Shi",
+        "Chen Yang"
+      ],
+      "categories": [
+        "q-fin.PM"
+      ],
+      "primary": "q-fin.PM",
+      "comment": "",
+      "url": "https://arxiv.org/abs/2612.39081",
+      "score": 13.49,
+      "group": "Econ"
+    },
+    {
+      "id": "2612.39067",
+      "title": "Distance to Drift for Financial Boundary Monitoring",
+      "summary": "Effective financial monitoring should not only identify when a boundary is crossed, but also assess how close a series is to that boundary and how likely it is to reach it. To address this problem, we introduce the Distance to Drift, which connects the volatility-scaled distance of a series from its review boundary with crossing probabilities, the time to crossing and monitoring priorities. The approach combines a Brownian benchmark that provides analytical first-passage approximations with an adaptive boundary calibration procedure that uses rolling quantiles of past largest departures to control crossing frequencies. Using 150 financial series, including stock prices, exchange rates, cryptocurrencies and market indicators, we show that the adaptively calibrated boundaries are crossed between 0.85 and 1.19 times as often as targeted, whereas boundaries based on the normal distribution are crossed up to three times as often. Further, we investigate whether the analytical crossing probabilities carry information beyond the observed crossing rate. In all sixteen sample-horizon combinations, they outperform a constant forecast equal to that rate. In several samples, a monotone recalibration based on past crossings further improves the level of the probabilities. The Distance to Drift also ranks series by crossing risk better than their relative proximity to the boundary in all sixteen comparisons. Overall, the study provides a single framework to calibrate review boundaries, forecast crossing probabilities and times, and prioritise series for review before a boundary is reached.",
+      "published": "2026-12-23T13:16:16Z",
+      "updated": "2026-12-23T13:16:16Z",
+      "authors": [
+        "Abdullah Karasan",
+        "Gerhard-Wilhelm Weber"
+      ],
+      "categories": [
+        "q-fin.RM",
+        "stat.ML"
+      ],
+      "primary": "q-fin.RM",
+      "comment": "27 pages, 3 figures, 4 tables. Submitted to the European Journal of Operational Research. Code: https://github.com/abdullahkarasan/distance-to-drift",
+      "url": "https://arxiv.org/abs/2612.39067",
+      "score": 14.98,
+      "group": "Econ"
+    },
+    {
+      "id": "2612.38058",
+      "title": "Online portfolio selection with regret $O(d \\log T)$ in memory and time per round independent of $T$",
+      "summary": "In online portfolio selection with $d$ assets and $T$ rounds, Cover's universal portfolio attains the regret $O(d \\log T)$ against the best constantly rebalanced portfolio, for arbitrary returns, and this order is optimal. In the algorithms known to attain it for arbitrary returns, the memory and the cost of a round grow with the number of rounds. We describe an algorithm whose regret is at most $(200 d + 9(d-1)) \\log T$ plus a term that does not depend on $T$, for every sequence of returns and every $T \\geq 2$, which does not need to know $T$, and whose memory and number of arithmetic operations per round are bounded by polynomials in $d$, whatever $T$. The algorithm replaces the loss of each past round by a convex function that is quadratic below a threshold and logarithmic above it, merges the rounds of small leverage into a matrix, keeps a bounded number of the other rounds individually, discounts the merged part by soft restarts, and moves by twelve steps of a scaled gradient iteration instead of solving a minimization problem. The main theorem has been checked with the proof assistant Lean 4, the memory and the operations being counted on a machine with real registers that runs one program and never divides by zero: at most $10^{20} (d-1)^{14}$ instructions and comparisons in a round, at most $2.5 \\cdot 10^{14} (d-1)^{10}$ on average, and at most $7 \\cdot 10^{6} (d-1)^{5}$ registers. These constants are very large; the statement is about orders of growth. Two variants keep this regret bound, checked in Lean with their numbers of rounds kept: one keeps at most $57\\,000\\,(d-1)^2$ rounds, the other a round only if an asset beat the portfolio played by more than $25\\,\\%$ in it. The first takes $O(d^5)$ operations per round. A simpler algorithm, with $d^2 + 2d$ numbers in memory and $O(d^3)$ operations per round, has regret $O(d^2 \\log T)$. The Lean development accompanies the paper.",
+      "published": "2026-12-22T23:37:40Z",
+      "updated": "2026-12-22T23:37:40Z",
+      "authors": [
+        "Vincent Jouanne",
+        "Maria Laura Santoni",
+        "Matthew L. Scullin"
+      ],
+      "categories": [
+        "q-fin.ST"
+      ],
+      "primary": "q-fin.ST",
+      "comment": "94 pages, 3 tables, no figures. The ancillary files include the Lean 4 development (121 files in CoverUP) and the programs for the numerical checks",
+      "url": "https://arxiv.org/abs/2612.38058",
+      "score": 15.34,
+      "group": "Econ"
+    },
+    {
+      "id": "2612.37911",
+      "title": "SHARP: Structured Hierarchical Agentic Reasoning for Corporate Bond Pricing",
+      "summary": "Corporate bond pricing is challenging due to wide variations in bond liquidity and high sensitivity to market volatility. We introduce a multi-agent LLM pipeline, SHARP, that adapts to a bond's liquidity and the prevailing market volatility in two ways: spatially, it routes through a hierarchy of pricing agents which look at trades from bonds in progressively broader cohorts, stopping when an agent's elicited confidence crosses a threshold; temporally, each agent selects its lookback window and time-decay profile based on trade density and market conditions. Each SHARP agent has the following features: a structured chain-of-thought (CoT) schema that forces it to declare numerical intermediates before committing to a final prediction, joint yield-spread predictions that provide a complementary reasoning signal, and inputs of past prediction errors that are used for online calibration. We evaluate SHARP on TRACE corporate bond trades from February to May 2026---all beyond the training cutoffs of LLMs that we use. SHARP generally outperforms LightGBM, Chronos-2, a single-agent CoT-LLM, and Last Trade across liquidity tiers and market regimes. Relative to Chronos-2 and the same-backbone CoT-LLM, the largest improvements occur for the least-liquid bonds; relative to LightGBM, the improvement is larger in the volatile period; and relative to Last Trade, SHARP has higher prediction coverage, especially for the least-liquid bonds. In addition to improved predictive accuracy and coverage, SHARP produces a trace of structured evidence, intermediate calculations, adjustments, and rationales underlying each prediction, enabling systematic analysis of the pricing process.",
+      "published": "2026-12-22T20:48:27Z",
+      "updated": "2026-12-22T20:48:27Z",
+      "authors": [
+        "Ni Ma",
+        "Chen-Tse Tsai",
+        "Yeu-Chern Harn",
+        "Chirag Gupta",
+        "Prabhanjan Kambadur",
+        "Ioana Baldini",
+        "David Rosenberg",
+        "Camilo Ortiz"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.MA",
+        "q-fin.CP",
+        "q-fin.PR"
+      ],
+      "primary": "cs.AI",
+      "comment": "",
+      "url": "https://arxiv.org/abs/2612.37911",
+      "score": 22.61,
+      "group": "Econ"
+    },
+    {
+      "id": "2612.37692",
+      "title": "Neural De-Americanisation for Implied Volatility",
+      "summary": "De-Americanisation estimates the early-exercise premium in American option quotes to obtain pseudo-European prices for implied volatility surface construction. The classical procedure fits a separate constant volatility to each contract and requires repeated numerical American pricing within a carry estimation loop. In theory, a shared local volatility function accounts for the smile and term structure when valuing early exercise, but its calibration entails a coupled, computationally demanding, and ill-conditioned inverse problem. We propose a neural approach that directly learns the map from an American option chain to pseudo-European implied volatilities and residual carry under this local volatility assumption. We formulate a prior for American option chains by combining a generative volatility surface model learned from historical market data with samplers for interest rate and carry curves, discrete dividends, and bid-ask quotes. A transformer trained on this prior approximates marginal posterior quantiles of implied volatility and carry. After training, the transformer de-Americanises a real option chain in a single forward pass. On out-of-sample 2025 chains across nineteen US equities, over 99% of contracts reprice inside the quoted spread. On near-the-money Puts beyond three months, where assuming constant volatility introduces the largest bias, this share is 98%, compared with 88% under the classical procedure. At the same time, inference on CPU is more than an order of magnitude faster, by moving numerical American pricing to offline training data generation.",
+      "published": "2026-12-22T18:41:58Z",
+      "updated": "2026-12-22T18:41:58Z",
+      "authors": [
+        "Ruben Wiedemann",
+        "Antoine Jacquier",
+        "Lukas Gonon"
+      ],
+      "categories": [
+        "q-fin.CP"
+      ],
+      "primary": "q-fin.CP",
+      "comment": "",
+      "url": "https://arxiv.org/abs/2612.37692",
+      "score": 14.93,
+      "group": "Econ"
+    },
+    {
+      "id": "2612.37664",
+      "title": "Automatic Continuity and Reference Measures for Law-Invariant Functionals on $C_b$",
+      "summary": "We study monotonic $μ$-law-invariant functionals on ${\\rm C}_{\\rm b}(Ω)$, where $μ$ is an atomless Radon probability measure on a completely regular Hausdorff space $Ω$. We show that, under quasiconvexity, the Fatou property is equivalent to continuity from below and to lower semicontinuity with respect to the supremum norm, the $L^1(μ)$-seminorm or the mixed topology. Convex functionals satisfy all five conditions automatically and admit a dual representation over finite positive Radon measures. Even without quasiconvexity, the Fatou property holds if and only if there exists a monotonic $μ$-law-invariant extension to $L^\\infty(μ)$ that is continuous from below. Such an extension is unique and preserves convexity and quasiconvexity. In a second step, we prove that a norm lower semicontinuous functional admits a second atomless Radon reference probability precisely when it depends only on the $μ$-essential infimum and supremum of its argument. Under the Fatou property, this criterion reduces to dependence on the essential supremum alone. Finally, normalising the supremum of the lower supporting set or the infimum of the upper supporting set recovers the reference measure $μ$ whenever the corresponding bound exists and is nonzero.",
+      "published": "2026-12-22T18:31:01Z",
+      "updated": "2026-12-22T18:31:01Z",
+      "authors": [
+        "Max Nendel",
+        "Marcelo Righi"
+      ],
+      "categories": [
+        "q-fin.MF",
+        "math.PR",
+        "q-fin.RM"
+      ],
+      "primary": "q-fin.MF",
+      "comment": "",
+      "url": "https://arxiv.org/abs/2612.37664",
+      "score": 14.92,
+      "group": "Econ"
+    },
+    {
+      "id": "2612.37585",
+      "title": "Concealed instability in an extended Ornstein-Uhlenbeck process",
+      "summary": "Mean-reverting diffusions, and the Ornstein-Uhlenbeck process in particular, are widely used to model interest rates and other financial quantities. In their standard formulation, the mean-reversion rate is positive, so deviations from a long-run equilibrium are damped over time. We remove this sign restriction and consider an extended Ornstein-Uhlenbeck process in which the reversion parameter may also be negative. A negative parameter changes the qualitative behaviour of the process: deviations from equilibrium are amplified rather than damped, producing an unstable regime. We show that this instability need not be immediately visible in commonly used moment-based indicators. In particular, for suitable parameter values, an unstable process can have a smaller absolute mean displacement than a stable process over an arbitrarily long finite period. Variance behaves differently when the two processes have the same volatility: in that case, the variance of the unstable process is always larger. However, if the unstable process has sufficiently lower volatility, its variance can remain below that of the stable process for an arbitrarily long finite period. We establish these properties analytically in three theorems and illustrate them numerically. The results show that the absence of large fluctuations over a finite observation window does not, by itself, imply dynamic stability. They also highlight a limitation of assessing instability solely through marginal moments such as mean displacement and variance. The analysis provides a simple theoretical mechanism through which an unstable process can temporarily resemble relatively secure dynamics and motivates extensions with time-varying or regime-switching reversion parameters.",
+      "published": "2026-12-22T17:48:44Z",
+      "updated": "2026-12-22T17:48:44Z",
+      "authors": [
+        "Kamil Fortuna",
+        "Janusz Szwabiński"
+      ],
+      "categories": [
+        "q-fin.MF"
+      ],
+      "primary": "q-fin.MF",
+      "comment": "",
+      "url": "https://arxiv.org/abs/2612.37585",
+      "score": 14.86,
+      "group": "Econ"
+    },
+    {
+      "id": "2612.39317",
+      "title": "DeepCreditBench: A Benchmark for Corporate Credit Risk Assessment",
+      "summary": "Corporate credit assessment informs lending and investment decisions. Strong performance on individual financial tasks does not establish whether models can form and justify credit judgments across business environments. We introduce DeepCreditBench, a benchmark grounded in corporate credit practice. Its TriCredit framework organizes three complementary tiers: multi-horizon default prediction, cross-environment evaluation, and analytical credit report generation. The benchmark contains 84,305 training and test instances across 30 economies, 11 industries, and three macroeconomic regimes. Industry-appropriate features and explicit transfer scenarios connect the tasks to credit practice. We assess default judgments against observed events and compare probability of default (PD) estimates and ratings with model-based references from the Credit Research Initiative at the National University of Singapore (NUS-CRI). We evaluate five supervised machine learning baselines and ten large language models (LLMs), with zero-shot prompting for the main LLM evaluation. Zero-shot LLMs achieve ROC-AUCs of 0.755-0.804 on balanced default prediction tests, yet seven of ten detect fewer than a quarter of defaults at a 0.5 threshold. Transfer performance varies with the target environment and the availability of local training labels. In credit reports, the best exact agreement with NUS-CRI letter grades is 35.71%, compared with 27.00% for a constant BBB prediction. For rating migration, no model beats a constant downgrade prediction on this default-enriched sample. Predicted PDs often diverge from the reference values. These findings motivate evaluating quantitative credit judgments and their supporting explanations through complementary tasks. The data and code will be made publicly available.",
+      "published": "2026-12-22T09:40:45Z",
+      "updated": "2026-12-22T09:40:45Z",
+      "authors": [
+        "Xiangyu Li",
+        "Shuping Li",
+        "Xuan Yao",
+        "Xiaoni Wang",
+        "Yuxuan Tan",
+        "Yi Zhou",
+        "Xiaoluan Liu",
+        "Kelvin J. L. Koa",
+        "Fengbin Zhu",
+        "Ke-Wei Huang"
+      ],
+      "categories": [
+        "q-fin.RM",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "primary": "q-fin.RM",
+      "comment": "",
+      "url": "https://arxiv.org/abs/2612.39317",
+      "score": 20.18,
+      "group": "Econ"
+    },
+    {
+      "id": "2612.33978",
+      "title": "Building Reliable Enterprise AI Systems: Retrieval, Tool Use and Agentic Decisions in Financial Reports",
+      "summary": "When should a document answering system retrieve more evidence? We evaluate hybrid retrieval on 2,150 table-only or prose-only questions from FinQA and TAT-QA. We then compare fixed and model-directed retrieval with a frozen Qwen3.5-4B. On 32 FinQA questions, direct answers matched two references, tool-assisted answers matched 11 and adding a second page matched 13. The agent never requested more evidence and matched 11. Reversing action labels changed 30 of 32 decisions. On a separate subset of 200 questions, checking for missing terms retained all 11 additional complete evidence sets found by fixed expansion while skipping 55 second pages. This result concerns evidence coverage. On 16 of those questions, a verification-triggered retry doubled token use and left strict agreement unchanged at 8 of 16. The experiments distinguish what the retriever finds, what the model sees and what the calculation establishes.",
+      "published": "2026-12-21T04:14:58Z",
+      "updated": "2026-12-21T04:14:58Z",
+      "authors": [
+        "Alina Khaybullina"
+      ],
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CE",
+        "cs.IR",
+        "q-fin.GN"
+      ],
+      "primary": "cs.LG",
+      "comment": "",
+      "url": "https://arxiv.org/abs/2612.33978",
+      "score": 14.73,
+      "group": "Econ"
+    }
+  ]
+}

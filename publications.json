@@ -2,6 +2,28 @@
   "schemaVersion": 1,
   "publications": [
     {
+      "workflow": "arxiv-daily",
+      "runId": "20261224_153136",
+      "slug": "arxiv-2026-12-24",
+      "category": "arxiv",
+      "date": "2026-12-24",
+      "file": "arxiv/2026-12-24.md",
+      "title": "2026-12-24 arXiv 研究热度与论文导读｜今日 arXiv：数学、物理与量化经济新稿精选",
+      "cover": "/assets/published/arxiv-daily/2026-12-24/cover.svg",
+      "publishedAt": "2026-12-24T07:31:36.573Z",
+      "bundle": "plugins/workflows/arxiv/outbox/20261224_153136",
+      "checks": {
+        "papers": 20,
+        "groups": {
+          "Math": 5,
+          "Physics": 5,
+          "Econ": 10
+        },
+        "heatNode": "2026-12-23",
+        "heatFields": 7
+      }
+    },
+    {
       "workflow": "market-quant",
       "runId": "20261223_234609",
       "slug": "market-2026-12-23",
@@ -228,5 +250,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-23T15:46:09.552Z"
+  "updatedAt": "2026-12-24T07:31:36.574Z"
 }
