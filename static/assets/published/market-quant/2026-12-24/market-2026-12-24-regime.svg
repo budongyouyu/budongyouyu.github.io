@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 120" width="720" height="120" role="img">
+<rect width="720" height="120" fill="#080d15"/>
+<text x="62" y="28" font-family="Georgia, serif" font-size="17" fill="#e7eef8">市场温度</text>
+<text x="700" y="28" text-anchor="end" font-family="Consolas, monospace" font-size="8" letter-spacing="2" fill="#7f8d9f">REGIME / 0–100</text>
+<defs><linearGradient id="gauge" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#2a6f97"/><stop offset=".5" stop-color="#7cf5e0"/><stop offset="1" stop-color="#ffb86b"/>
+</linearGradient></defs>
+<rect x="62" y="52" width="638" height="14" fill="url(#gauge)" opacity=".88"/>
+<polygon points="349.11963993284445,44 361.11963993284445,44 355.11963993284445,54" fill="#e7eef8"/>
+<text x="355.11963993284445" y="90" text-anchor="middle" font-family="Georgia, serif" font-size="18" fill="#e7eef8">46</text>
+<text x="355.11963993284445" y="105" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#7f8d9f">中性</text>
+<text x="62.0" y="128" text-anchor="middle" font-family="Consolas, monospace" font-size="8" fill="#4e5b6c">0</text>
+<text x="221.5" y="128" text-anchor="middle" font-family="Consolas, monospace" font-size="8" fill="#4e5b6c">25</text>
+<text x="381.0" y="128" text-anchor="middle" font-family="Consolas, monospace" font-size="8" fill="#4e5b6c">50</text>
+<text x="540.5" y="128" text-anchor="middle" font-family="Consolas, monospace" font-size="8" fill="#4e5b6c">75</text>
+<text x="700.0" y="128" text-anchor="middle" font-family="Consolas, monospace" font-size="8" fill="#4e5b6c">100</text>
+</svg>
