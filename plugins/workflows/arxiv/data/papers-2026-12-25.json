@@ -1,0 +1,868 @@
+{
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-25T15:43:59",
+  "pool": 40,
+  "perGroup": 5,
+  "groups": {
+    "Math": [
+      {
+        "id": "2612.41402",
+        "title": "A Gaussian Hierarchy of Lie Bracket Fluctuations",
+        "summary": "We construct a hierarchy of Gaussian fields that extends the Gaussian free field and captures higher-order non-commutative corrections. We consider two settings: Wigner random matrices and Plancherel random partitions. In both settings, we first establish the joint convergence of the associated height functions to a coupling of Gaussian free fields. At higher levels, we prove that the rescaled iterated Lie brackets of the height functions jointly converge to the same Gaussian hierarchy. We present an explicit combinatorial formula for its covariance kernel. Additionally, we identify the optimal regularity exponents and determine the microscopic limit of the hierarchy. Finally, we realize the Gaussian hierarchy as a scaling limit of non-commuting quantum observables.",
+        "published": "2026-12-24T18:40:02Z",
+        "updated": "2026-12-24T18:40:02Z",
+        "authors": [
+          "Gabriel Raposo"
+        ],
+        "categories": [
+          "math.PR",
+          "math-ph",
+          "math.RT"
+        ],
+        "primary": "math.PR",
+        "comment": "60 pages",
+        "url": "https://arxiv.org/abs/2612.41402",
+        "score": 19.91,
+        "group": "Math"
+      },
+      {
+        "id": "2612.41390",
+        "title": "A criterion for the concentration of zeros of orthogonal polynomials on the unit circle, and random Verblunsky coefficients",
+        "summary": "Let $Φ_n$ be the monic orthogonal polynomials of a nontrivial probability measure on the unit circle $\\mathbb{T}$, and let $(α_n)_{n\\ge0}$ be its Verblunsky coefficients. All the zeros of $Φ_n$ lie in the unit disc. We prove the following criterion: the zeros concentrate at $\\mathbb{T}$ (that is, for every $r<1$ the proportion of zeros in the disc $\\{|z|\\le r\\}$ tends to zero) if and only if there is a sequence of indices $l_n\\sim n$ such that $\\log(1/|α_{l_n}|)=o(n)$. An explicit bound for the number of zeros in the disc $\\{|z|\\le r\\}$, valid for every $n$, is also given. As an application, we show that for independent random Verblunsky coefficients such that $\\inf_n\\mathbb{P}[|α_n|>δ]>0$ for some $δ>0$ (in particular, for independent identically distributed coefficients that are not almost surely zero), the number of zeros in the disc $\\{|z|\\le r\\}$ is almost surely $O(\\log n)$ for every $r<1$. The criterion also implies Simon's conjecture: for every stationary ergodic sequence of Verblunsky coefficients that are not almost surely zero, the density of zeros exists almost surely as a non-random measure on $\\mathbb{T}$.",
+        "published": "2026-12-24T18:33:00Z",
+        "updated": "2026-12-24T18:33:00Z",
+        "authors": [
+          "Dmitry Zaporozhets"
+        ],
+        "categories": [
+          "math.CA",
+          "math.CV",
+          "math.PR"
+        ],
+        "primary": "math.CA",
+        "comment": "13 pages, 1 figure",
+        "url": "https://arxiv.org/abs/2612.41390",
+        "score": 16.9,
+        "group": "Math"
+      },
+      {
+        "id": "2612.41354",
+        "title": "Criteria for the quasi-Riemann hypothesis for automorphic $L$-functions",
+        "summary": "We study the quasi-Riemann hypothesis (QRH), a zero-free half-plane $\\operatorname{Re}s>Θ$ with some $Θ<1$, for automorphic $L$-functions $L(s,π)$ of degree $\\ge2$. Our main result is a matrix-valued criterion for QRH based on Rankin--Selberg theory. For pairwise non-isomorphic cuspidal $π_1,\\dots,π_m$, the coefficients of the $L(s,π_i\\times\\tildeπ_j)$ at each unramified prime power form a positive semi-definite matrix of rank one, without the Ramanujan conjecture. Using Landau's theorem, we show that, under a hypothesis at the ramified and archimedean places, QRH for all $L(s,π_i\\times\\tildeπ_j)$ is equivalent to a lower bound, with the exact main term and a power-saving error, for the smallest eigenvalue of smoothed sums of these matrices over prime powers; real zeros are excluded by a lower bound alone. Conversely, QRH gives a form of effective strong multiplicity one. Taking $π_1=1$ and $π_2=π$, the family contains $L(s,π)$. If $π$ satisfies the Ramanujan bound and QRH holds for $ζ(s)$, a scalar criterion suffices. We then discuss how the cubic-theta method, recently used for Dirichlet $L$-functions, might give such bounds in degree two. For Hecke characters of $\\mathbb{Q}(\\sqrt{-3})$ of infinity type $\\pm1$ this has been claimed by Rubinstein and Restrepo Borrero, and we explain why the method is expected to extend to every infinity type. For a general cuspidal representation $π$ of $\\mathrm{GL}_2$ we identify two obstacles: a mean-square estimate for cubic Gauss sums twisted by Hecke eigenvalues, and a zero-density estimate for the twists of $π$, after base change to $\\mathbb{Q}(\\sqrt{-3})$, by Hecke characters. We do not prove QRH for any automorphic $L$-function of degree $\\ge2$.",
+        "published": "2026-12-24T18:06:21Z",
+        "updated": "2026-12-24T18:06:21Z",
+        "authors": [
+          "Keiju Sono"
+        ],
+        "categories": [
+          "math.NT"
+        ],
+        "primary": "math.NT",
+        "comment": "Comments are always welcomed",
+        "url": "https://arxiv.org/abs/2612.41354",
+        "score": 16.86,
+        "group": "Math"
+      },
+      {
+        "id": "2612.41294",
+        "title": "A Sharp Threshold for Extremal Characteristic Gluing",
+        "summary": "Characteristic gluing to extremal Reissner-Nordström black holes has been an active area of research, particularly in connection with the third law of black hole mechanics. In this paper, we establish a sharp threshold for characteristic gluing in the spherically symmetric Einstein-Maxwell-charged Klein-Gordon system. We prove that characteristic gluing from a prescribed sphere in the Schwarzschild exterior to the horizon of an extremal Reissner-Nordström black hole is possible at every finite order of regularity if and only if \\( (e^2-m^2)M^2>1/4 \\), where \\( M \\) is the mass of the extremal black hole and \\( e \\) and \\( m \\) are the charge and mass parameters of the scalar field, respectively. This threshold agrees with the bound conjectured by Hod and Piran for dynamical formation of extremal black holes and coincides with the condition for violation of the Breitenlohner-Freedman bound in the near-horizon geometry of extremal Reissner-Nordström.",
+        "published": "2026-12-24T17:29:09Z",
+        "updated": "2026-12-24T17:29:09Z",
+        "authors": [
+          "Junwoo Lee"
+        ],
+        "categories": [
+          "gr-qc",
+          "math-ph",
+          "math.AP"
+        ],
+        "primary": "gr-qc",
+        "comment": "21 pages, 2 figures",
+        "url": "https://arxiv.org/abs/2612.41294",
+        "score": 22.81,
+        "group": "Math"
+      },
+      {
+        "id": "2612.41257",
+        "title": "Universal targets for two-edge-coloured and signed planar graphs",
+        "summary": "We improve the upper bound on the chromatic number of two-edge-coloured planar graphs from $80$ to $32$. Our proof is simple. By subdividing each edge once and applying a homomorphism theorem for the signed projective $5$-cube, we show that every signed planar graph admits a homomorphism to a fixed signed complete graph on $16$ vertices, improving the previous bound of $40$. We obtain two corollaries from this construction. The first is the $32$-colour bound for two-edge-coloured planar graphs. The second lowers the upper bound on the inversion diameter of planar graphs from eight to six, matching the known lower bound.",
+        "published": "2026-12-24T17:03:00Z",
+        "updated": "2026-12-24T17:03:00Z",
+        "authors": [
+          "Cyril Pujol"
+        ],
+        "categories": [
+          "math.CO",
+          "cs.DM"
+        ],
+        "primary": "math.CO",
+        "comment": "7 pages, 4 figures",
+        "url": "https://arxiv.org/abs/2612.41257",
+        "score": 18.28,
+        "group": "Math"
+      }
+    ],
+    "Physics": [
+      {
+        "id": "2612.41452",
+        "title": "Spherical reduction of five-dimensional torsionless Chern-Simons gravity: eternal and evaporating BTZ black holes",
+        "summary": "We perform a dimensional reduction of five-dimensional $SO(4,2)$ Chern-Simons theory of gravity in the torsionless (Riemannian) sector over the 3-sphere and obtain an effective two-dimensional dilaton gravity theory. We derive the reduced field equations and show that they have two vacuum branches, one containing the static two-dimensional BTZ black hole family and the other admitting nonstatic solutions. We then couple conformal matter and include Polyakov-Liouville one-loop effects, which render the semiclassical dynamics tractable by employing the perturbative treatment in Planck's constant. Within this framework, we construct both an eternal black hole solution and a quantum-corrected model of gravitational collapse leading to an evaporating black hole. We analyze the resulting Hawking flux through a transparent AdS boundary and discuss the late-time behavior of the geometry and radiation, with emphasis on the possible end-state after evaporation. Under the endpoint continuation prescription, the evaporating solution matches a static quantum-corrected AdS$_2$ vacuum and satisfies the endpoint energy balance through first order. There is no thunderpop at that order for the massless initial state.",
+        "published": "2026-12-24T18:59:52Z",
+        "updated": "2026-12-24T18:59:52Z",
+        "authors": [
+          "Stefan Đorđ ević"
+        ],
+        "categories": [
+          "hep-th",
+          "gr-qc"
+        ],
+        "primary": "hep-th",
+        "comment": "24 pages, 4 figures",
+        "url": "https://arxiv.org/abs/2612.41452",
+        "score": 24.44,
+        "group": "Physics"
+      },
+      {
+        "id": "2612.41415",
+        "title": "Conformal reconstructions of scalar-tensor gravity",
+        "summary": "We investigate the reconstruction of scalar-tensor theories from signed combinations of Einstein-Hilbert actions evaluated on conformally related metrics. In arbitrary spacetime dimension $D>2$, we formulate the two-copy reconstruction as a geometric problem in an auxiliary field space endowed with an indefinite metric. We unveil an underlying $\\mathrm{SO}(1,1)$ structure that allows us to classify the admissible self-interaction potentials in the Einstein and conformally coupled Jordan frames. In the latter, we establish a rigidity result that requires the conformal compensators to be affine functions of the scalar field, thereby providing a geometric derivation of the known (super-)renormalizable family of scalar potentials. In three dimensions, extending the composite Chern-Simons construction for scalar-tensor gravity, we recover the thermodynamic properties of a rotating hairy black hole and its associated gravitational soliton. We further establish their modular relation directly at the level of the gauge connections, consistently reproducing the black hole entropy through a Cardy-like formula. Finally, we show how the inclusion of additional Einstein-Hilbert copies relaxes the two-copy rigidity, allowing for the reconstruction of free and massive Klein-Gordon scalar field actions.",
+        "published": "2026-12-24T18:50:07Z",
+        "updated": "2026-12-24T18:50:07Z",
+        "authors": [
+          "Luis Guajardo",
+          "Kristiansen Lara",
+          "Francisco Reyes"
+        ],
+        "categories": [
+          "hep-th",
+          "gr-qc"
+        ],
+        "primary": "hep-th",
+        "comment": "29 pages including references",
+        "url": "https://arxiv.org/abs/2612.41415",
+        "score": 21.43,
+        "group": "Physics"
+      },
+      {
+        "id": "2612.41411",
+        "title": "Classifying transversal non-Clifford gates on quantum LDPC codes via cohomology operation and topology: generating the full diagonal Clifford hierarchies",
+        "summary": "We develop a classification of the constant-depth logical gates of quantum low-density parity-check (qLDPC) codes that arise from cohomology operations and topology. Its guiding principle is that a gate is determined by two pieces of data: the cohomology operation, which fixes the operator and the type of intersection of logical membranes that it counts, and the underlying topology. The topology enters through a topological primitive, a simple manifold on which the gate is read off, and a \\emph{morphism}, an intersection-preserving map that carries the primitive into a code complex including a sheaf complex originated from category theory. We carry out the program for the higher Pontryagin powers discovered in arXiv:2411.15848, which count the self-intersection of a single logical membrane and whose primitive is the projective space $CP^n=Sym^n(S^2)$, equivalent to the symmetric product of $n$ spheres. Replacing the sphere by a product of two classical expander codes gives symmetric product codes: qLDPC codes of length $N$ in which constant-depth circuits on a single code block implement every diagonal gate of level $k+1$ of the Clifford hierarchy on the set of encoded logical qubits and hence generate the full diagonal Clifford hierarchy. For $k=2$, this gives rise to individually addressable $T$, $CS$, and $CCZ$ gates on all $Θ(N^{1/4})$ logical qubits, arbitrary pairs, and arbitrary triples with $X$-distance $d_X=Θ(N^{3/4})$ and $Z$-distance $d_Z=Θ(N^{1/4})$ which generates the full 3rd level of diagonal Clifford hierarchy. When generalizing to a balanced symmetric product construction, for every $ε>0$, almost-good qLDPC codes with $N^{1-ε}$ individually addressable logical $T$ and $CS$ gates and distances $d=Ω(N/\\log^3N)$. A similar generalization to asymptotically good codes is presented in a companion paper.",
+        "published": "2026-12-24T18:45:31Z",
+        "updated": "2026-12-24T18:45:31Z",
+        "authors": [
+          "Po-Shen Hsin",
+          "Ryohei Kobayashi",
+          "Guanyu Zhu"
+        ],
+        "categories": [
+          "quant-ph",
+          "cond-mat.str-el",
+          "cs.IT",
+          "hep-th",
+          "math-ph"
+        ],
+        "primary": "quant-ph",
+        "comment": "63 pages",
+        "url": "https://arxiv.org/abs/2612.41411",
+        "score": 25.92,
+        "group": "Physics"
+      },
+      {
+        "id": "2612.41312",
+        "title": "Accelerating, Rotating Eight-Charge Dyonic AdS Black Holes in Gauged STU Supergravity",
+        "summary": "We construct an accelerating, rotating eight-charge dyonic AdS black hole solution in four-dimensional gauged STU supergravity. The acceleration and NUT parameters can be chosen such that there are neither conical singularities nor Misner strings, leaving black holes with eight independent charges that are regular on and outside the horizon, as opposed to at most seven without acceleration. For pairwise-equal charges, we find a relatively simple solution that reduces to dyonic Kerr-NUT-AdS black holes for vanishing acceleration, charged C-metrics for vanishing rotation, and the Plebański-Demiański family for vanishing scalar fields. Its supersymmetric limit includes previously-conjectured black holes with spindle horizons, as well as generalizations of superstars with rotation, acceleration and NUT charge. We also find a NUT-like sector, which reduces to dyonic Taub-NUT-AdS black holes for vanishing acceleration and has no counterpart in the Plebański-Demiański family.",
+        "published": "2026-12-24T17:40:24Z",
+        "updated": "2026-12-24T17:40:24Z",
+        "authors": [
+          "Justin F. Vázquez-Poritz"
+        ],
+        "categories": [
+          "hep-th",
+          "gr-qc"
+        ],
+        "primary": "hep-th",
+        "comment": "",
+        "url": "https://arxiv.org/abs/2612.41312",
+        "score": 24.33,
+        "group": "Physics"
+      },
+      {
+        "id": "2612.41294",
+        "title": "A Sharp Threshold for Extremal Characteristic Gluing",
+        "summary": "Characteristic gluing to extremal Reissner-Nordström black holes has been an active area of research, particularly in connection with the third law of black hole mechanics. In this paper, we establish a sharp threshold for characteristic gluing in the spherically symmetric Einstein-Maxwell-charged Klein-Gordon system. We prove that characteristic gluing from a prescribed sphere in the Schwarzschild exterior to the horizon of an extremal Reissner-Nordström black hole is possible at every finite order of regularity if and only if \\( (e^2-m^2)M^2>1/4 \\), where \\( M \\) is the mass of the extremal black hole and \\( e \\) and \\( m \\) are the charge and mass parameters of the scalar field, respectively. This threshold agrees with the bound conjectured by Hod and Piran for dynamical formation of extremal black holes and coincides with the condition for violation of the Breitenlohner-Freedman bound in the near-horizon geometry of extremal Reissner-Nordström.",
+        "published": "2026-12-24T17:29:09Z",
+        "updated": "2026-12-24T17:29:09Z",
+        "authors": [
+          "Junwoo Lee"
+        ],
+        "categories": [
+          "gr-qc",
+          "math-ph",
+          "math.AP"
+        ],
+        "primary": "gr-qc",
+        "comment": "21 pages, 2 figures",
+        "url": "https://arxiv.org/abs/2612.41294",
+        "score": 22.81,
+        "group": "Physics"
+      }
+    ],
+    "Econ": [
+      {
+        "id": "2612.41379",
+        "title": "Collective Dynamics and Transitions of Market States in Eigen-Entropy Space",
+        "summary": "A rising stock index can mask changes in how closely individual stocks move together. We study how this synchronisation evolves before, during and after market declines in a fixed panel of 347 S&P 500 stocks from 2001 to November 2026. For monthly and quarterly windows we fit a three-state Gaussian mixture to the principal components of twelve features of returns and their correlations. The states occupy overlapping regions of the eigen-entropy phase space ordered mainly by mean correlation. Most transitions connect neighbouring states. In an exploratory comparison, a mixture fitted to mean correlation alone reproduces the rarity of direct moves between the extremes and gives similar monthly persistence. The most synchronised state is uncommon during pre-crisis run-ups. All eight retrospectively identified crises reach this state at the monthly scale, yet it accounts for only 102 of 285 crisis windows. Under the twelve-feature classification, each recovery ends in the least synchronised state at the monthly scale. A basket of equities related to artificial intelligence also shows strong synchronisation at times when the wider market is less synchronised. These configurations provide a coarse-grained description of how collective behaviour evolves across market conditions.",
+        "published": "2026-12-24T18:28:25Z",
+        "updated": "2026-12-24T18:28:25Z",
+        "authors": [
+          "Abbinav Sankar Kailasam",
+          "Priyanshu Raj",
+          "Khushboo Srivastava",
+          "Hirdesh K. Pharasi",
+          "Anirban Chakraborti"
+        ],
+        "categories": [
+          "q-fin.CP"
+        ],
+        "primary": "q-fin.CP",
+        "comment": "90 pages, 78 figures (including Supplementary material)",
+        "url": "https://arxiv.org/abs/2612.41379",
+        "score": 13.9,
+        "group": "Econ"
+      },
+      {
+        "id": "2612.41277",
+        "title": "Similar Returns, Similar Holdings? A Partial Membership Approach to Comparing Mutual Funds",
+        "summary": "Can a fund's past returns identify which other funds have similar holdings? We study 326 U.S. mutual fund portfolios from 34 fund families. A partial membership (PM) model estimates latent profiles from monthly fund returns and represents each fund by its membership weights on those profiles. We rank candidate peers by the overlap of their membership weights and evaluate the rankings against subsequently disclosed holdings. For fund families held out when estimating the profiles, PM correctly orders 68.4-71.4$\\%$ of peer comparisons by size-and-industry holdings overlap, compared with 63.7-66.0$\\%$ for long-only Sharpe style weights. Among returns-based measures, PM also gives the most accurate ordering at the security level, and the peers it ranks least similar have the lowest subsequent overlap. Adding PM similarity to five conventional returns-based measures in a linear regression reduces root mean squared error for both overlap measures in all three held-out quarters. The results support using PM to compare funds when return histories are available but comparable holdings are not.",
+        "published": "2026-12-24T17:13:03Z",
+        "updated": "2026-12-24T17:13:03Z",
+        "authors": [
+          "Sonya Lakhani",
+          "Jared N. Lakhani"
+        ],
+        "categories": [
+          "stat.AP",
+          "q-fin.PM",
+          "q-fin.ST"
+        ],
+        "primary": "stat.AP",
+        "comment": "41 pages, 28 tables, 10 figures",
+        "url": "https://arxiv.org/abs/2612.41277",
+        "score": 13.79,
+        "group": "Econ"
+      },
+      {
+        "id": "2612.41262",
+        "title": "Thermodynamics of Asset Allocation",
+        "summary": "Going beyond conventional mean variance optimization, we develop a thermodynamically motivated framework for portfolio allocation. Portfolio free energy incorporates two distinct temperatures: an allocation temperature, linked to economic policy uncertainty, controls diversification; a return temperature, linked to financial stress, governs the penalty on higher moments of returns. Together, they allow allocations to respond separately to forecast uncertainty and fat-tailed return risk, with applications including the Wealth Allocation Framework.",
+        "published": "2026-12-24T17:06:17Z",
+        "updated": "2026-12-24T17:06:17Z",
+        "authors": [
+          "Revant Nayar",
+          "Ravindra Koneru"
+        ],
+        "categories": [
+          "q-fin.PM",
+          "q-fin.RM",
+          "q-fin.ST"
+        ],
+        "primary": "q-fin.PM",
+        "comment": "",
+        "url": "https://arxiv.org/abs/2612.41262",
+        "score": 16.78,
+        "group": "Econ"
+      },
+      {
+        "id": "2612.40535",
+        "title": "How Fair Can Auto-Deleveraging Be Without Increasing Risk?",
+        "summary": "Perpetual futures let traders go long or short on an asset by posting equity against a position. When the price moves faster than an exchange can liquidate losing positions, the exchange forcibly closes winning positions to cover the losses. This is called auto-deleveraging. The exchange must decide which accounts to cut, by how much, and how fair the cuts are. Campbell et al. showed how to cut positions so as to minimize the exchange's risk. Schlegel and Mamageishvili derived a family of rules from axioms. We ask a related question: given a bound on the risk, what is the fairest way to cut the positions? We show that every rule in the homogeneous axiomatic family with a finite parameter solves a convex optimization problem with one penalty per account. Our formulation adds a risk constraint and minimizes the position-weighted variance of the percentage cuts. At minimum risk, the rule is consistent. If the minimum risk is zero, it is also split-proof. On 10 October 2025, Hyperliquid forcibly closed short positions in 67 markets in a little over a minute. We study the 18 largest, in which 544 million dollars of short positions were closed, and reconstruct the 39,482 short positions in these markets. For the rule of Schlegel and Mamageishvili with theta = -1, the Gini coefficient of the percentage cuts is 0.38. Holding the exchange's risk fixed in each market, we obtain a Gini coefficient of 0.02 on the realized price path, and 0.03 and 0.16 under prices simulated from returns in the month before and the week after the crash. We also audit which positions Hyperliquid actually cut. At comparable leverage, positions on isolated margin were cut on average 37 percentage points more than positions on cross margin.",
+        "published": "2026-12-24T07:58:34Z",
+        "updated": "2026-12-24T07:58:34Z",
+        "authors": [
+          "Pranay Anchuri"
+        ],
+        "categories": [
+          "cs.GT",
+          "q-fin.TR"
+        ],
+        "primary": "cs.GT",
+        "comment": "28 pages, 4 figures, 4 tables",
+        "url": "https://arxiv.org/abs/2612.40535",
+        "score": 17.52,
+        "group": "Econ"
+      },
+      {
+        "id": "2612.40434",
+        "title": "The Price of Being Right: A Quantitative Theory of the Limits of Market Efficiency",
+        "summary": "If prices cannot be fully informative when information is costly, how inefficient must they be? This monograph establishes conditional equilibrium lower bounds across stated classes of economies, casting remaining inefficiency as a budget paid to information, trading capacity, and verification. Four laws quantify this budget. (I) In price-taking economies under the instrumental-value hypothesis (IV), aggregate risk tolerance times the squared Sharpe ratio of the price error is at least twice information expenditure; IV is derived from preferences where possible, its failures are documented, the sharp finite-state log-utility constant is proved under public-covariance normalization, and optimality holds by a verification theorem. (II) Free information still leaves a positive error floor when a moving fundamental is observed through finite-capacity channels. (III) With Gaussian values, observable entry in the monopoly window, and affine Markov continuation play, every pure-strategy Nash and sequential SPE has one strategic insider, leaving 1/3 of prior variance unresolved at an exponential announcement date in the continuous-trading limit; outside Gaussianity this ratio is at least 1/3 with equality only for the normal law. (IV) With stationary Gaussian trading and fixed charges, price discovery ends discontinuously at a maximal sustainable charge. Committed capacity gives a 2k floor; on-demand capacity alters this floor, breaks linear-in-charge bounds via randomized decoy profiles, and leaves the uniform equilibrium floor open. Extensions cover a joint budget theorem (proving no round trips for N >= 2 on a moving fundamental), nonlinear and non-Gaussian strategic laws, dynamic capacity, jumps, identification, and an empirical protocol. Algebraic and finite-state cores are checked in Lean 4; selected bounds use outward-rounded interval arithmetic.",
+        "published": "2026-12-24T06:49:26Z",
+        "updated": "2026-12-24T06:49:26Z",
+        "authors": [
+          "Sebastian Sonntag"
+        ],
+        "categories": [
+          "q-fin.MF",
+          "q-fin.TR"
+        ],
+        "primary": "q-fin.MF",
+        "comment": "769 pages (lix + 710); Edition v40.1; 133 Lean 4 modules (zero sorry). Open working monograph; zero external human peer-referee reports to date. Zenodo DOI (v40.1): 10.5281/zenodo.25591132 (concept DOI: 10.5281/zenodo.25565264). Code, proofs, and companion site: https://github.com/sebthedoc/the-price-of-being-right | https://sebthedoc.github.io/the-price-of-being-right/",
+        "url": "https://arxiv.org/abs/2612.40434",
+        "score": 14.42,
+        "group": "Econ"
+      },
+      {
+        "id": "2612.40115",
+        "title": "Optimal contract design without martingale representation",
+        "summary": "This paper describes a new methodology for reducing the dynamic optimal contracting problems of the second-best type to the associated single-entity control problems. Such a reduction allows one to study the resulting problems via the dynamic programming principle (DPP). The proposed approach is based on the general idea of extending the state and control spaces of the principal by including the continuation value of the agent. One of the advantages of the proposed method, as compared to other methodologies in the existing mathematical literature, is that it does not require analysis of any globally defined forward and/or backward stochastic differential equations. In particular, it does not rely on the martingale representation property of the state process, which makes it applicable in discrete-time models. We implement this approach in a general (finite-horizon) discrete-time dynamic contracting problem of the second-best type, thus, making the aforementioned idea mathematically precise and highlighting the mechanism that leads to the desired reduction. Then, we use the resulting DPP representation of the solutions to investigate their behavior in the families of discrete-time models that approximate a limiting diffusion model.",
+        "published": "2026-12-24T00:35:10Z",
+        "updated": "2026-12-24T00:35:10Z",
+        "authors": [
+          "Ibrahim Ekren",
+          "Sergey Nadtochiy"
+        ],
+        "categories": [
+          "q-fin.MF",
+          "math.OC"
+        ],
+        "primary": "q-fin.MF",
+        "comment": "58 pages. Keywords: principal-agent problem, moral hazard, dynamic programming principle, discrete-time approximation, Hamilton-Jacobi-Bellman equation. JEL Classification: D86, D82, C61, C73",
+        "url": "https://arxiv.org/abs/2612.40115",
+        "score": 16.9,
+        "group": "Econ"
+      },
+      {
+        "id": "2612.40052",
+        "title": "Non-Conservative Sinkhorn: Optimal Transport with Dissipation",
+        "summary": "Optimal transport (OT) assumes mass is conserved, yet in many settings, including portfolio rebalancing with transaction costs, Mixture-of-Experts routing, and logistics with spoilage, mass dissipates in transit. We develop NC-Sinkhorn, the first scalable Sinkhorn-type solver for discrete non-conservative OT (NC-OT), where an edge-dependent preservation map $m_{ij} \\le 1$ encodes edge-dependent mass loss while hard marginal constraints are maintained. Edge-dependent mass loss breaks the rank-one factorization that makes classical Sinkhorn efficient; we identify a dual consistency condition unique to NC-OT and enforce it via a coupled Newton step that preserves $O(NM)$ per-iteration cost. We establish convergence for exact column projections and a safeguarded finite-Newton variant, and give a separate $O(δ^{-2})$ feasibility bound for a sequential variant. Structured preservation maps admit progressively cheaper updates, including an $O(N+M)$ closed form in the separable cost-aligned case $c = 1 - m$. On benchmarks up to $N = 5000$, NC-Sinkhorn achieves over 600x speedup versus LP solvers. We demonstrate two applications: portfolio rebalancing with transaction costs and taxes, where the separable bid-ask structure yields real-time solves for large portfolios; and Mixture-of-Experts routing, where the converged NC-OT transport plan is exactly quality-weighted balanced, without auxiliary losses or token dropping, while matching or exceeding standard baselines.",
+        "published": "2026-12-23T22:42:32Z",
+        "updated": "2026-12-23T22:42:32Z",
+        "authors": [
+          "Atithi Acharya",
+          "Yue Sun",
+          "Rudy Raymond",
+          "Javier Lopez-Piqueres",
+          "Brandon Augustino",
+          "Shouvanik Chakrabarti",
+          "Junhyung Lyle Kim",
+          "Charlie Che"
+        ],
+        "categories": [
+          "cs.LG",
+          "q-fin.CP"
+        ],
+        "primary": "cs.LG",
+        "comment": "",
+        "url": "https://arxiv.org/abs/2612.40052",
+        "score": 13.75,
+        "group": "Econ"
+      },
+      {
+        "id": "2612.39817",
+        "title": "Kernel conditional factor models",
+        "summary": "In a conditional factor model, the loadings of asset returns on the factors are functions of asset characteristics. Instrumented principal component analysis (IPCA) takes linear loadings and a fixed number of factors. We learn the loadings, the factors and their number jointly from a panel of characteristics and returns. The loadings are functions in a reproducing kernel Hilbert space, and the estimator solves a convex problem with a trace norm penalty. A representer theorem reduces this problem to a matrix problem. The estimator yields an estimate of the conditional distribution of the noise-free returns of any assets, given their characteristics. We prove that, if the convex problem has a unique minimizer, this estimate converges as the number of periods grows, to a limit that depends on the regularization parameter. We show that, for a suitable regularization parameter, the mean squared distance between the fitted returns and the noise-free returns is at most of the order of the inverse square root of the number of assets. In simulations with returns that are not linear in the characteristics, the fitted returns of the estimator are closer to the noise-free returns than those of IPCA, by a factor of up to 4.4.",
+        "published": "2026-12-23T19:03:45Z",
+        "updated": "2026-12-23T19:03:45Z",
+        "authors": [
+          "Christophe Beney",
+          "Damir Filipovic"
+        ],
+        "categories": [
+          "math.ST",
+          "q-fin.ST",
+          "stat.ML"
+        ],
+        "primary": "math.ST",
+        "comment": "44 pages, 4 tables",
+        "url": "https://arxiv.org/abs/2612.39817",
+        "score": 14.94,
+        "group": "Econ"
+      },
+      {
+        "id": "2612.37911",
+        "title": "SHARP: Structured Hierarchical Agentic Reasoning for Corporate Bond Pricing",
+        "summary": "Corporate bond pricing is challenging due to wide variations in bond liquidity and high sensitivity to market volatility. We introduce a multi-agent LLM pipeline, SHARP, that adapts to a bond's liquidity and the prevailing market volatility in two ways: spatially, it routes through a hierarchy of pricing agents which look at trades from bonds in progressively broader cohorts, stopping when an agent's elicited confidence crosses a threshold; temporally, each agent selects its lookback window and time-decay profile based on trade density and market conditions. Each SHARP agent has the following features: a structured chain-of-thought (CoT) schema that forces it to declare numerical intermediates before committing to a final prediction, joint yield-spread predictions that provide a complementary reasoning signal, and inputs of past prediction errors that are used for online calibration. We evaluate SHARP on TRACE corporate bond trades from February to May 2026---all beyond the training cutoffs of LLMs that we use. SHARP generally outperforms LightGBM, Chronos-2, a single-agent CoT-LLM, and Last Trade across liquidity tiers and market regimes. Relative to Chronos-2 and the same-backbone CoT-LLM, the largest improvements occur for the least-liquid bonds; relative to LightGBM, the improvement is larger in the volatile period; and relative to Last Trade, SHARP has higher prediction coverage, especially for the least-liquid bonds. In addition to improved predictive accuracy and coverage, SHARP produces a trace of structured evidence, intermediate calculations, adjustments, and rationales underlying each prediction, enabling systematic analysis of the pricing process.",
+        "published": "2026-12-22T20:48:27Z",
+        "updated": "2026-12-22T20:48:27Z",
+        "authors": [
+          "Ni Ma",
+          "Chen-Tse Tsai",
+          "Yeu-Chern Harn",
+          "Chirag Gupta",
+          "Prabhanjan Kambadur",
+          "Ioana Baldini",
+          "David Rosenberg",
+          "Camilo Ortiz"
+        ],
+        "categories": [
+          "cs.AI",
+          "cs.MA",
+          "q-fin.CP",
+          "q-fin.PR"
+        ],
+        "primary": "cs.AI",
+        "comment": "",
+        "url": "https://arxiv.org/abs/2612.37911",
+        "score": 20.59,
+        "group": "Econ"
+      },
+      {
+        "id": "2612.39317",
+        "title": "DeepCreditBench: A Benchmark for Corporate Credit Risk Assessment",
+        "summary": "Corporate credit assessment informs lending and investment decisions. Strong performance on individual financial tasks does not establish whether models can form and justify credit judgments across business environments. We introduce DeepCreditBench, a benchmark grounded in corporate credit practice. Its TriCredit framework organizes three complementary tiers: multi-horizon default prediction, cross-environment evaluation, and analytical credit report generation. The benchmark contains 84,305 training and test instances across 30 economies, 11 industries, and three macroeconomic regimes. Industry-appropriate features and explicit transfer scenarios connect the tasks to credit practice. We assess default judgments against observed events and compare probability of default (PD) estimates and ratings with model-based references from the Credit Research Initiative at the National University of Singapore (NUS-CRI). We evaluate five supervised machine learning baselines and ten large language models (LLMs), with zero-shot prompting for the main LLM evaluation. Zero-shot LLMs achieve ROC-AUCs of 0.755-0.804 on balanced default prediction tests, yet seven of ten detect fewer than a quarter of defaults at a 0.5 threshold. Transfer performance varies with the target environment and the availability of local training labels. In credit reports, the best exact agreement with NUS-CRI letter grades is 35.71%, compared with 27.00% for a constant BBB prediction. For rating migration, no model beats a constant downgrade prediction on this default-enriched sample. Predicted PDs often diverge from the reference values. These findings motivate evaluating quantitative credit judgments and their supporting explanations through complementary tasks. The data and code will be made publicly available.",
+        "published": "2026-12-22T09:40:45Z",
+        "updated": "2026-12-22T09:40:45Z",
+        "authors": [
+          "Xiangyu Li",
+          "Shuping Li",
+          "Xuan Yao",
+          "Xiaoni Wang",
+          "Yuxuan Tan",
+          "Yi Zhou",
+          "Xiaoluan Liu",
+          "Kelvin J. L. Koa",
+          "Fengbin Zhu",
+          "Ke-Wei Huang"
+        ],
+        "categories": [
+          "q-fin.RM",
+          "cs.AI",
+          "cs.CL"
+        ],
+        "primary": "q-fin.RM",
+        "comment": "",
+        "url": "https://arxiv.org/abs/2612.39317",
+        "score": 18.16,
+        "group": "Econ"
+      }
+    ]
+  },
+  "selected": [
+    {
+      "id": "2612.41452",
+      "title": "Spherical reduction of five-dimensional torsionless Chern-Simons gravity: eternal and evaporating BTZ black holes",
+      "summary": "We perform a dimensional reduction of five-dimensional $SO(4,2)$ Chern-Simons theory of gravity in the torsionless (Riemannian) sector over the 3-sphere and obtain an effective two-dimensional dilaton gravity theory. We derive the reduced field equations and show that they have two vacuum branches, one containing the static two-dimensional BTZ black hole family and the other admitting nonstatic solutions. We then couple conformal matter and include Polyakov-Liouville one-loop effects, which render the semiclassical dynamics tractable by employing the perturbative treatment in Planck's constant. Within this framework, we construct both an eternal black hole solution and a quantum-corrected model of gravitational collapse leading to an evaporating black hole. We analyze the resulting Hawking flux through a transparent AdS boundary and discuss the late-time behavior of the geometry and radiation, with emphasis on the possible end-state after evaporation. Under the endpoint continuation prescription, the evaporating solution matches a static quantum-corrected AdS$_2$ vacuum and satisfies the endpoint energy balance through first order. There is no thunderpop at that order for the massless initial state.",
+      "published": "2026-12-24T18:59:52Z",
+      "updated": "2026-12-24T18:59:52Z",
+      "authors": [
+        "Stefan Đorđ ević"
+      ],
+      "categories": [
+        "hep-th",
+        "gr-qc"
+      ],
+      "primary": "hep-th",
+      "comment": "24 pages, 4 figures",
+      "url": "https://arxiv.org/abs/2612.41452",
+      "score": 24.44,
+      "group": "Physics"
+    },
+    {
+      "id": "2612.41415",
+      "title": "Conformal reconstructions of scalar-tensor gravity",
+      "summary": "We investigate the reconstruction of scalar-tensor theories from signed combinations of Einstein-Hilbert actions evaluated on conformally related metrics. In arbitrary spacetime dimension $D>2$, we formulate the two-copy reconstruction as a geometric problem in an auxiliary field space endowed with an indefinite metric. We unveil an underlying $\\mathrm{SO}(1,1)$ structure that allows us to classify the admissible self-interaction potentials in the Einstein and conformally coupled Jordan frames. In the latter, we establish a rigidity result that requires the conformal compensators to be affine functions of the scalar field, thereby providing a geometric derivation of the known (super-)renormalizable family of scalar potentials. In three dimensions, extending the composite Chern-Simons construction for scalar-tensor gravity, we recover the thermodynamic properties of a rotating hairy black hole and its associated gravitational soliton. We further establish their modular relation directly at the level of the gauge connections, consistently reproducing the black hole entropy through a Cardy-like formula. Finally, we show how the inclusion of additional Einstein-Hilbert copies relaxes the two-copy rigidity, allowing for the reconstruction of free and massive Klein-Gordon scalar field actions.",
+      "published": "2026-12-24T18:50:07Z",
+      "updated": "2026-12-24T18:50:07Z",
+      "authors": [
+        "Luis Guajardo",
+        "Kristiansen Lara",
+        "Francisco Reyes"
+      ],
+      "categories": [
+        "hep-th",
+        "gr-qc"
+      ],
+      "primary": "hep-th",
+      "comment": "29 pages including references",
+      "url": "https://arxiv.org/abs/2612.41415",
+      "score": 21.43,
+      "group": "Physics"
+    },
+    {
+      "id": "2612.41411",
+      "title": "Classifying transversal non-Clifford gates on quantum LDPC codes via cohomology operation and topology: generating the full diagonal Clifford hierarchies",
+      "summary": "We develop a classification of the constant-depth logical gates of quantum low-density parity-check (qLDPC) codes that arise from cohomology operations and topology. Its guiding principle is that a gate is determined by two pieces of data: the cohomology operation, which fixes the operator and the type of intersection of logical membranes that it counts, and the underlying topology. The topology enters through a topological primitive, a simple manifold on which the gate is read off, and a \\emph{morphism}, an intersection-preserving map that carries the primitive into a code complex including a sheaf complex originated from category theory. We carry out the program for the higher Pontryagin powers discovered in arXiv:2411.15848, which count the self-intersection of a single logical membrane and whose primitive is the projective space $CP^n=Sym^n(S^2)$, equivalent to the symmetric product of $n$ spheres. Replacing the sphere by a product of two classical expander codes gives symmetric product codes: qLDPC codes of length $N$ in which constant-depth circuits on a single code block implement every diagonal gate of level $k+1$ of the Clifford hierarchy on the set of encoded logical qubits and hence generate the full diagonal Clifford hierarchy. For $k=2$, this gives rise to individually addressable $T$, $CS$, and $CCZ$ gates on all $Θ(N^{1/4})$ logical qubits, arbitrary pairs, and arbitrary triples with $X$-distance $d_X=Θ(N^{3/4})$ and $Z$-distance $d_Z=Θ(N^{1/4})$ which generates the full 3rd level of diagonal Clifford hierarchy. When generalizing to a balanced symmetric product construction, for every $ε>0$, almost-good qLDPC codes with $N^{1-ε}$ individually addressable logical $T$ and $CS$ gates and distances $d=Ω(N/\\log^3N)$. A similar generalization to asymptotically good codes is presented in a companion paper.",
+      "published": "2026-12-24T18:45:31Z",
+      "updated": "2026-12-24T18:45:31Z",
+      "authors": [
+        "Po-Shen Hsin",
+        "Ryohei Kobayashi",
+        "Guanyu Zhu"
+      ],
+      "categories": [
+        "quant-ph",
+        "cond-mat.str-el",
+        "cs.IT",
+        "hep-th",
+        "math-ph"
+      ],
+      "primary": "quant-ph",
+      "comment": "63 pages",
+      "url": "https://arxiv.org/abs/2612.41411",
+      "score": 25.92,
+      "group": "Physics"
+    },
+    {
+      "id": "2612.41312",
+      "title": "Accelerating, Rotating Eight-Charge Dyonic AdS Black Holes in Gauged STU Supergravity",
+      "summary": "We construct an accelerating, rotating eight-charge dyonic AdS black hole solution in four-dimensional gauged STU supergravity. The acceleration and NUT parameters can be chosen such that there are neither conical singularities nor Misner strings, leaving black holes with eight independent charges that are regular on and outside the horizon, as opposed to at most seven without acceleration. For pairwise-equal charges, we find a relatively simple solution that reduces to dyonic Kerr-NUT-AdS black holes for vanishing acceleration, charged C-metrics for vanishing rotation, and the Plebański-Demiański family for vanishing scalar fields. Its supersymmetric limit includes previously-conjectured black holes with spindle horizons, as well as generalizations of superstars with rotation, acceleration and NUT charge. We also find a NUT-like sector, which reduces to dyonic Taub-NUT-AdS black holes for vanishing acceleration and has no counterpart in the Plebański-Demiański family.",
+      "published": "2026-12-24T17:40:24Z",
+      "updated": "2026-12-24T17:40:24Z",
+      "authors": [
+        "Justin F. Vázquez-Poritz"
+      ],
+      "categories": [
+        "hep-th",
+        "gr-qc"
+      ],
+      "primary": "hep-th",
+      "comment": "",
+      "url": "https://arxiv.org/abs/2612.41312",
+      "score": 24.33,
+      "group": "Physics"
+    },
+    {
+      "id": "2612.41294",
+      "title": "A Sharp Threshold for Extremal Characteristic Gluing",
+      "summary": "Characteristic gluing to extremal Reissner-Nordström black holes has been an active area of research, particularly in connection with the third law of black hole mechanics. In this paper, we establish a sharp threshold for characteristic gluing in the spherically symmetric Einstein-Maxwell-charged Klein-Gordon system. We prove that characteristic gluing from a prescribed sphere in the Schwarzschild exterior to the horizon of an extremal Reissner-Nordström black hole is possible at every finite order of regularity if and only if \\( (e^2-m^2)M^2>1/4 \\), where \\( M \\) is the mass of the extremal black hole and \\( e \\) and \\( m \\) are the charge and mass parameters of the scalar field, respectively. This threshold agrees with the bound conjectured by Hod and Piran for dynamical formation of extremal black holes and coincides with the condition for violation of the Breitenlohner-Freedman bound in the near-horizon geometry of extremal Reissner-Nordström.",
+      "published": "2026-12-24T17:29:09Z",
+      "updated": "2026-12-24T17:29:09Z",
+      "authors": [
+        "Junwoo Lee"
+      ],
+      "categories": [
+        "gr-qc",
+        "math-ph",
+        "math.AP"
+      ],
+      "primary": "gr-qc",
+      "comment": "21 pages, 2 figures",
+      "url": "https://arxiv.org/abs/2612.41294",
+      "score": 22.81,
+      "group": "Physics"
+    },
+    {
+      "id": "2612.41402",
+      "title": "A Gaussian Hierarchy of Lie Bracket Fluctuations",
+      "summary": "We construct a hierarchy of Gaussian fields that extends the Gaussian free field and captures higher-order non-commutative corrections. We consider two settings: Wigner random matrices and Plancherel random partitions. In both settings, we first establish the joint convergence of the associated height functions to a coupling of Gaussian free fields. At higher levels, we prove that the rescaled iterated Lie brackets of the height functions jointly converge to the same Gaussian hierarchy. We present an explicit combinatorial formula for its covariance kernel. Additionally, we identify the optimal regularity exponents and determine the microscopic limit of the hierarchy. Finally, we realize the Gaussian hierarchy as a scaling limit of non-commuting quantum observables.",
+      "published": "2026-12-24T18:40:02Z",
+      "updated": "2026-12-24T18:40:02Z",
+      "authors": [
+        "Gabriel Raposo"
+      ],
+      "categories": [
+        "math.PR",
+        "math-ph",
+        "math.RT"
+      ],
+      "primary": "math.PR",
+      "comment": "60 pages",
+      "url": "https://arxiv.org/abs/2612.41402",
+      "score": 19.91,
+      "group": "Math"
+    },
+    {
+      "id": "2612.41390",
+      "title": "A criterion for the concentration of zeros of orthogonal polynomials on the unit circle, and random Verblunsky coefficients",
+      "summary": "Let $Φ_n$ be the monic orthogonal polynomials of a nontrivial probability measure on the unit circle $\\mathbb{T}$, and let $(α_n)_{n\\ge0}$ be its Verblunsky coefficients. All the zeros of $Φ_n$ lie in the unit disc. We prove the following criterion: the zeros concentrate at $\\mathbb{T}$ (that is, for every $r<1$ the proportion of zeros in the disc $\\{|z|\\le r\\}$ tends to zero) if and only if there is a sequence of indices $l_n\\sim n$ such that $\\log(1/|α_{l_n}|)=o(n)$. An explicit bound for the number of zeros in the disc $\\{|z|\\le r\\}$, valid for every $n$, is also given. As an application, we show that for independent random Verblunsky coefficients such that $\\inf_n\\mathbb{P}[|α_n|>δ]>0$ for some $δ>0$ (in particular, for independent identically distributed coefficients that are not almost surely zero), the number of zeros in the disc $\\{|z|\\le r\\}$ is almost surely $O(\\log n)$ for every $r<1$. The criterion also implies Simon's conjecture: for every stationary ergodic sequence of Verblunsky coefficients that are not almost surely zero, the density of zeros exists almost surely as a non-random measure on $\\mathbb{T}$.",
+      "published": "2026-12-24T18:33:00Z",
+      "updated": "2026-12-24T18:33:00Z",
+      "authors": [
+        "Dmitry Zaporozhets"
+      ],
+      "categories": [
+        "math.CA",
+        "math.CV",
+        "math.PR"
+      ],
+      "primary": "math.CA",
+      "comment": "13 pages, 1 figure",
+      "url": "https://arxiv.org/abs/2612.41390",
+      "score": 16.9,
+      "group": "Math"
+    },
+    {
+      "id": "2612.41354",
+      "title": "Criteria for the quasi-Riemann hypothesis for automorphic $L$-functions",
+      "summary": "We study the quasi-Riemann hypothesis (QRH), a zero-free half-plane $\\operatorname{Re}s>Θ$ with some $Θ<1$, for automorphic $L$-functions $L(s,π)$ of degree $\\ge2$. Our main result is a matrix-valued criterion for QRH based on Rankin--Selberg theory. For pairwise non-isomorphic cuspidal $π_1,\\dots,π_m$, the coefficients of the $L(s,π_i\\times\\tildeπ_j)$ at each unramified prime power form a positive semi-definite matrix of rank one, without the Ramanujan conjecture. Using Landau's theorem, we show that, under a hypothesis at the ramified and archimedean places, QRH for all $L(s,π_i\\times\\tildeπ_j)$ is equivalent to a lower bound, with the exact main term and a power-saving error, for the smallest eigenvalue of smoothed sums of these matrices over prime powers; real zeros are excluded by a lower bound alone. Conversely, QRH gives a form of effective strong multiplicity one. Taking $π_1=1$ and $π_2=π$, the family contains $L(s,π)$. If $π$ satisfies the Ramanujan bound and QRH holds for $ζ(s)$, a scalar criterion suffices. We then discuss how the cubic-theta method, recently used for Dirichlet $L$-functions, might give such bounds in degree two. For Hecke characters of $\\mathbb{Q}(\\sqrt{-3})$ of infinity type $\\pm1$ this has been claimed by Rubinstein and Restrepo Borrero, and we explain why the method is expected to extend to every infinity type. For a general cuspidal representation $π$ of $\\mathrm{GL}_2$ we identify two obstacles: a mean-square estimate for cubic Gauss sums twisted by Hecke eigenvalues, and a zero-density estimate for the twists of $π$, after base change to $\\mathbb{Q}(\\sqrt{-3})$, by Hecke characters. We do not prove QRH for any automorphic $L$-function of degree $\\ge2$.",
+      "published": "2026-12-24T18:06:21Z",
+      "updated": "2026-12-24T18:06:21Z",
+      "authors": [
+        "Keiju Sono"
+      ],
+      "categories": [
+        "math.NT"
+      ],
+      "primary": "math.NT",
+      "comment": "Comments are always welcomed",
+      "url": "https://arxiv.org/abs/2612.41354",
+      "score": 16.86,
+      "group": "Math"
+    },
+    {
+      "id": "2612.41294",
+      "title": "A Sharp Threshold for Extremal Characteristic Gluing",
+      "summary": "Characteristic gluing to extremal Reissner-Nordström black holes has been an active area of research, particularly in connection with the third law of black hole mechanics. In this paper, we establish a sharp threshold for characteristic gluing in the spherically symmetric Einstein-Maxwell-charged Klein-Gordon system. We prove that characteristic gluing from a prescribed sphere in the Schwarzschild exterior to the horizon of an extremal Reissner-Nordström black hole is possible at every finite order of regularity if and only if \\( (e^2-m^2)M^2>1/4 \\), where \\( M \\) is the mass of the extremal black hole and \\( e \\) and \\( m \\) are the charge and mass parameters of the scalar field, respectively. This threshold agrees with the bound conjectured by Hod and Piran for dynamical formation of extremal black holes and coincides with the condition for violation of the Breitenlohner-Freedman bound in the near-horizon geometry of extremal Reissner-Nordström.",
+      "published": "2026-12-24T17:29:09Z",
+      "updated": "2026-12-24T17:29:09Z",
+      "authors": [
+        "Junwoo Lee"
+      ],
+      "categories": [
+        "gr-qc",
+        "math-ph",
+        "math.AP"
+      ],
+      "primary": "gr-qc",
+      "comment": "21 pages, 2 figures",
+      "url": "https://arxiv.org/abs/2612.41294",
+      "score": 22.81,
+      "group": "Math"
+    },
+    {
+      "id": "2612.41257",
+      "title": "Universal targets for two-edge-coloured and signed planar graphs",
+      "summary": "We improve the upper bound on the chromatic number of two-edge-coloured planar graphs from $80$ to $32$. Our proof is simple. By subdividing each edge once and applying a homomorphism theorem for the signed projective $5$-cube, we show that every signed planar graph admits a homomorphism to a fixed signed complete graph on $16$ vertices, improving the previous bound of $40$. We obtain two corollaries from this construction. The first is the $32$-colour bound for two-edge-coloured planar graphs. The second lowers the upper bound on the inversion diameter of planar graphs from eight to six, matching the known lower bound.",
+      "published": "2026-12-24T17:03:00Z",
+      "updated": "2026-12-24T17:03:00Z",
+      "authors": [
+        "Cyril Pujol"
+      ],
+      "categories": [
+        "math.CO",
+        "cs.DM"
+      ],
+      "primary": "math.CO",
+      "comment": "7 pages, 4 figures",
+      "url": "https://arxiv.org/abs/2612.41257",
+      "score": 18.28,
+      "group": "Math"
+    },
+    {
+      "id": "2612.41379",
+      "title": "Collective Dynamics and Transitions of Market States in Eigen-Entropy Space",
+      "summary": "A rising stock index can mask changes in how closely individual stocks move together. We study how this synchronisation evolves before, during and after market declines in a fixed panel of 347 S&P 500 stocks from 2001 to November 2026. For monthly and quarterly windows we fit a three-state Gaussian mixture to the principal components of twelve features of returns and their correlations. The states occupy overlapping regions of the eigen-entropy phase space ordered mainly by mean correlation. Most transitions connect neighbouring states. In an exploratory comparison, a mixture fitted to mean correlation alone reproduces the rarity of direct moves between the extremes and gives similar monthly persistence. The most synchronised state is uncommon during pre-crisis run-ups. All eight retrospectively identified crises reach this state at the monthly scale, yet it accounts for only 102 of 285 crisis windows. Under the twelve-feature classification, each recovery ends in the least synchronised state at the monthly scale. A basket of equities related to artificial intelligence also shows strong synchronisation at times when the wider market is less synchronised. These configurations provide a coarse-grained description of how collective behaviour evolves across market conditions.",
+      "published": "2026-12-24T18:28:25Z",
+      "updated": "2026-12-24T18:28:25Z",
+      "authors": [
+        "Abbinav Sankar Kailasam",
+        "Priyanshu Raj",
+        "Khushboo Srivastava",
+        "Hirdesh K. Pharasi",
+        "Anirban Chakraborti"
+      ],
+      "categories": [
+        "q-fin.CP"
+      ],
+      "primary": "q-fin.CP",
+      "comment": "90 pages, 78 figures (including Supplementary material)",
+      "url": "https://arxiv.org/abs/2612.41379",
+      "score": 13.9,
+      "group": "Econ"
+    },
+    {
+      "id": "2612.41277",
+      "title": "Similar Returns, Similar Holdings? A Partial Membership Approach to Comparing Mutual Funds",
+      "summary": "Can a fund's past returns identify which other funds have similar holdings? We study 326 U.S. mutual fund portfolios from 34 fund families. A partial membership (PM) model estimates latent profiles from monthly fund returns and represents each fund by its membership weights on those profiles. We rank candidate peers by the overlap of their membership weights and evaluate the rankings against subsequently disclosed holdings. For fund families held out when estimating the profiles, PM correctly orders 68.4-71.4$\\%$ of peer comparisons by size-and-industry holdings overlap, compared with 63.7-66.0$\\%$ for long-only Sharpe style weights. Among returns-based measures, PM also gives the most accurate ordering at the security level, and the peers it ranks least similar have the lowest subsequent overlap. Adding PM similarity to five conventional returns-based measures in a linear regression reduces root mean squared error for both overlap measures in all three held-out quarters. The results support using PM to compare funds when return histories are available but comparable holdings are not.",
+      "published": "2026-12-24T17:13:03Z",
+      "updated": "2026-12-24T17:13:03Z",
+      "authors": [
+        "Sonya Lakhani",
+        "Jared N. Lakhani"
+      ],
+      "categories": [
+        "stat.AP",
+        "q-fin.PM",
+        "q-fin.ST"
+      ],
+      "primary": "stat.AP",
+      "comment": "41 pages, 28 tables, 10 figures",
+      "url": "https://arxiv.org/abs/2612.41277",
+      "score": 13.79,
+      "group": "Econ"
+    },
+    {
+      "id": "2612.41262",
+      "title": "Thermodynamics of Asset Allocation",
+      "summary": "Going beyond conventional mean variance optimization, we develop a thermodynamically motivated framework for portfolio allocation. Portfolio free energy incorporates two distinct temperatures: an allocation temperature, linked to economic policy uncertainty, controls diversification; a return temperature, linked to financial stress, governs the penalty on higher moments of returns. Together, they allow allocations to respond separately to forecast uncertainty and fat-tailed return risk, with applications including the Wealth Allocation Framework.",
+      "published": "2026-12-24T17:06:17Z",
+      "updated": "2026-12-24T17:06:17Z",
+      "authors": [
+        "Revant Nayar",
+        "Ravindra Koneru"
+      ],
+      "categories": [
+        "q-fin.PM",
+        "q-fin.RM",
+        "q-fin.ST"
+      ],
+      "primary": "q-fin.PM",
+      "comment": "",
+      "url": "https://arxiv.org/abs/2612.41262",
+      "score": 16.78,
+      "group": "Econ"
+    },
+    {
+      "id": "2612.40535",
+      "title": "How Fair Can Auto-Deleveraging Be Without Increasing Risk?",
+      "summary": "Perpetual futures let traders go long or short on an asset by posting equity against a position. When the price moves faster than an exchange can liquidate losing positions, the exchange forcibly closes winning positions to cover the losses. This is called auto-deleveraging. The exchange must decide which accounts to cut, by how much, and how fair the cuts are. Campbell et al. showed how to cut positions so as to minimize the exchange's risk. Schlegel and Mamageishvili derived a family of rules from axioms. We ask a related question: given a bound on the risk, what is the fairest way to cut the positions? We show that every rule in the homogeneous axiomatic family with a finite parameter solves a convex optimization problem with one penalty per account. Our formulation adds a risk constraint and minimizes the position-weighted variance of the percentage cuts. At minimum risk, the rule is consistent. If the minimum risk is zero, it is also split-proof. On 10 October 2025, Hyperliquid forcibly closed short positions in 67 markets in a little over a minute. We study the 18 largest, in which 544 million dollars of short positions were closed, and reconstruct the 39,482 short positions in these markets. For the rule of Schlegel and Mamageishvili with theta = -1, the Gini coefficient of the percentage cuts is 0.38. Holding the exchange's risk fixed in each market, we obtain a Gini coefficient of 0.02 on the realized price path, and 0.03 and 0.16 under prices simulated from returns in the month before and the week after the crash. We also audit which positions Hyperliquid actually cut. At comparable leverage, positions on isolated margin were cut on average 37 percentage points more than positions on cross margin.",
+      "published": "2026-12-24T07:58:34Z",
+      "updated": "2026-12-24T07:58:34Z",
+      "authors": [
+        "Pranay Anchuri"
+      ],
+      "categories": [
+        "cs.GT",
+        "q-fin.TR"
+      ],
+      "primary": "cs.GT",
+      "comment": "28 pages, 4 figures, 4 tables",
+      "url": "https://arxiv.org/abs/2612.40535",
+      "score": 17.52,
+      "group": "Econ"
+    },
+    {
+      "id": "2612.40434",
+      "title": "The Price of Being Right: A Quantitative Theory of the Limits of Market Efficiency",
+      "summary": "If prices cannot be fully informative when information is costly, how inefficient must they be? This monograph establishes conditional equilibrium lower bounds across stated classes of economies, casting remaining inefficiency as a budget paid to information, trading capacity, and verification. Four laws quantify this budget. (I) In price-taking economies under the instrumental-value hypothesis (IV), aggregate risk tolerance times the squared Sharpe ratio of the price error is at least twice information expenditure; IV is derived from preferences where possible, its failures are documented, the sharp finite-state log-utility constant is proved under public-covariance normalization, and optimality holds by a verification theorem. (II) Free information still leaves a positive error floor when a moving fundamental is observed through finite-capacity channels. (III) With Gaussian values, observable entry in the monopoly window, and affine Markov continuation play, every pure-strategy Nash and sequential SPE has one strategic insider, leaving 1/3 of prior variance unresolved at an exponential announcement date in the continuous-trading limit; outside Gaussianity this ratio is at least 1/3 with equality only for the normal law. (IV) With stationary Gaussian trading and fixed charges, price discovery ends discontinuously at a maximal sustainable charge. Committed capacity gives a 2k floor; on-demand capacity alters this floor, breaks linear-in-charge bounds via randomized decoy profiles, and leaves the uniform equilibrium floor open. Extensions cover a joint budget theorem (proving no round trips for N >= 2 on a moving fundamental), nonlinear and non-Gaussian strategic laws, dynamic capacity, jumps, identification, and an empirical protocol. Algebraic and finite-state cores are checked in Lean 4; selected bounds use outward-rounded interval arithmetic.",
+      "published": "2026-12-24T06:49:26Z",
+      "updated": "2026-12-24T06:49:26Z",
+      "authors": [
+        "Sebastian Sonntag"
+      ],
+      "categories": [
+        "q-fin.MF",
+        "q-fin.TR"
+      ],
+      "primary": "q-fin.MF",
+      "comment": "769 pages (lix + 710); Edition v40.1; 133 Lean 4 modules (zero sorry). Open working monograph; zero external human peer-referee reports to date. Zenodo DOI (v40.1): 10.5281/zenodo.25591132 (concept DOI: 10.5281/zenodo.25565264). Code, proofs, and companion site: https://github.com/sebthedoc/the-price-of-being-right | https://sebthedoc.github.io/the-price-of-being-right/",
+      "url": "https://arxiv.org/abs/2612.40434",
+      "score": 14.42,
+      "group": "Econ"
+    },
+    {
+      "id": "2612.40115",
+      "title": "Optimal contract design without martingale representation",
+      "summary": "This paper describes a new methodology for reducing the dynamic optimal contracting problems of the second-best type to the associated single-entity control problems. Such a reduction allows one to study the resulting problems via the dynamic programming principle (DPP). The proposed approach is based on the general idea of extending the state and control spaces of the principal by including the continuation value of the agent. One of the advantages of the proposed method, as compared to other methodologies in the existing mathematical literature, is that it does not require analysis of any globally defined forward and/or backward stochastic differential equations. In particular, it does not rely on the martingale representation property of the state process, which makes it applicable in discrete-time models. We implement this approach in a general (finite-horizon) discrete-time dynamic contracting problem of the second-best type, thus, making the aforementioned idea mathematically precise and highlighting the mechanism that leads to the desired reduction. Then, we use the resulting DPP representation of the solutions to investigate their behavior in the families of discrete-time models that approximate a limiting diffusion model.",
+      "published": "2026-12-24T00:35:10Z",
+      "updated": "2026-12-24T00:35:10Z",
+      "authors": [
+        "Ibrahim Ekren",
+        "Sergey Nadtochiy"
+      ],
+      "categories": [
+        "q-fin.MF",
+        "math.OC"
+      ],
+      "primary": "q-fin.MF",
+      "comment": "58 pages. Keywords: principal-agent problem, moral hazard, dynamic programming principle, discrete-time approximation, Hamilton-Jacobi-Bellman equation. JEL Classification: D86, D82, C61, C73",
+      "url": "https://arxiv.org/abs/2612.40115",
+      "score": 16.9,
+      "group": "Econ"
+    },
+    {
+      "id": "2612.40052",
+      "title": "Non-Conservative Sinkhorn: Optimal Transport with Dissipation",
+      "summary": "Optimal transport (OT) assumes mass is conserved, yet in many settings, including portfolio rebalancing with transaction costs, Mixture-of-Experts routing, and logistics with spoilage, mass dissipates in transit. We develop NC-Sinkhorn, the first scalable Sinkhorn-type solver for discrete non-conservative OT (NC-OT), where an edge-dependent preservation map $m_{ij} \\le 1$ encodes edge-dependent mass loss while hard marginal constraints are maintained. Edge-dependent mass loss breaks the rank-one factorization that makes classical Sinkhorn efficient; we identify a dual consistency condition unique to NC-OT and enforce it via a coupled Newton step that preserves $O(NM)$ per-iteration cost. We establish convergence for exact column projections and a safeguarded finite-Newton variant, and give a separate $O(δ^{-2})$ feasibility bound for a sequential variant. Structured preservation maps admit progressively cheaper updates, including an $O(N+M)$ closed form in the separable cost-aligned case $c = 1 - m$. On benchmarks up to $N = 5000$, NC-Sinkhorn achieves over 600x speedup versus LP solvers. We demonstrate two applications: portfolio rebalancing with transaction costs and taxes, where the separable bid-ask structure yields real-time solves for large portfolios; and Mixture-of-Experts routing, where the converged NC-OT transport plan is exactly quality-weighted balanced, without auxiliary losses or token dropping, while matching or exceeding standard baselines.",
+      "published": "2026-12-23T22:42:32Z",
+      "updated": "2026-12-23T22:42:32Z",
+      "authors": [
+        "Atithi Acharya",
+        "Yue Sun",
+        "Rudy Raymond",
+        "Javier Lopez-Piqueres",
+        "Brandon Augustino",
+        "Shouvanik Chakrabarti",
+        "Junhyung Lyle Kim",
+        "Charlie Che"
+      ],
+      "categories": [
+        "cs.LG",
+        "q-fin.CP"
+      ],
+      "primary": "cs.LG",
+      "comment": "",
+      "url": "https://arxiv.org/abs/2612.40052",
+      "score": 13.75,
+      "group": "Econ"
+    },
+    {
+      "id": "2612.39817",
+      "title": "Kernel conditional factor models",
+      "summary": "In a conditional factor model, the loadings of asset returns on the factors are functions of asset characteristics. Instrumented principal component analysis (IPCA) takes linear loadings and a fixed number of factors. We learn the loadings, the factors and their number jointly from a panel of characteristics and returns. The loadings are functions in a reproducing kernel Hilbert space, and the estimator solves a convex problem with a trace norm penalty. A representer theorem reduces this problem to a matrix problem. The estimator yields an estimate of the conditional distribution of the noise-free returns of any assets, given their characteristics. We prove that, if the convex problem has a unique minimizer, this estimate converges as the number of periods grows, to a limit that depends on the regularization parameter. We show that, for a suitable regularization parameter, the mean squared distance between the fitted returns and the noise-free returns is at most of the order of the inverse square root of the number of assets. In simulations with returns that are not linear in the characteristics, the fitted returns of the estimator are closer to the noise-free returns than those of IPCA, by a factor of up to 4.4.",
+      "published": "2026-12-23T19:03:45Z",
+      "updated": "2026-12-23T19:03:45Z",
+      "authors": [
+        "Christophe Beney",
+        "Damir Filipovic"
+      ],
+      "categories": [
+        "math.ST",
+        "q-fin.ST",
+        "stat.ML"
+      ],
+      "primary": "math.ST",
+      "comment": "44 pages, 4 tables",
+      "url": "https://arxiv.org/abs/2612.39817",
+      "score": 14.94,
+      "group": "Econ"
+    },
+    {
+      "id": "2612.37911",
+      "title": "SHARP: Structured Hierarchical Agentic Reasoning for Corporate Bond Pricing",
+      "summary": "Corporate bond pricing is challenging due to wide variations in bond liquidity and high sensitivity to market volatility. We introduce a multi-agent LLM pipeline, SHARP, that adapts to a bond's liquidity and the prevailing market volatility in two ways: spatially, it routes through a hierarchy of pricing agents which look at trades from bonds in progressively broader cohorts, stopping when an agent's elicited confidence crosses a threshold; temporally, each agent selects its lookback window and time-decay profile based on trade density and market conditions. Each SHARP agent has the following features: a structured chain-of-thought (CoT) schema that forces it to declare numerical intermediates before committing to a final prediction, joint yield-spread predictions that provide a complementary reasoning signal, and inputs of past prediction errors that are used for online calibration. We evaluate SHARP on TRACE corporate bond trades from February to May 2026---all beyond the training cutoffs of LLMs that we use. SHARP generally outperforms LightGBM, Chronos-2, a single-agent CoT-LLM, and Last Trade across liquidity tiers and market regimes. Relative to Chronos-2 and the same-backbone CoT-LLM, the largest improvements occur for the least-liquid bonds; relative to LightGBM, the improvement is larger in the volatile period; and relative to Last Trade, SHARP has higher prediction coverage, especially for the least-liquid bonds. In addition to improved predictive accuracy and coverage, SHARP produces a trace of structured evidence, intermediate calculations, adjustments, and rationales underlying each prediction, enabling systematic analysis of the pricing process.",
+      "published": "2026-12-22T20:48:27Z",
+      "updated": "2026-12-22T20:48:27Z",
+      "authors": [
+        "Ni Ma",
+        "Chen-Tse Tsai",
+        "Yeu-Chern Harn",
+        "Chirag Gupta",
+        "Prabhanjan Kambadur",
+        "Ioana Baldini",
+        "David Rosenberg",
+        "Camilo Ortiz"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.MA",
+        "q-fin.CP",
+        "q-fin.PR"
+      ],
+      "primary": "cs.AI",
+      "comment": "",
+      "url": "https://arxiv.org/abs/2612.37911",
+      "score": 20.59,
+      "group": "Econ"
+    },
+    {
+      "id": "2612.39317",
+      "title": "DeepCreditBench: A Benchmark for Corporate Credit Risk Assessment",
+      "summary": "Corporate credit assessment informs lending and investment decisions. Strong performance on individual financial tasks does not establish whether models can form and justify credit judgments across business environments. We introduce DeepCreditBench, a benchmark grounded in corporate credit practice. Its TriCredit framework organizes three complementary tiers: multi-horizon default prediction, cross-environment evaluation, and analytical credit report generation. The benchmark contains 84,305 training and test instances across 30 economies, 11 industries, and three macroeconomic regimes. Industry-appropriate features and explicit transfer scenarios connect the tasks to credit practice. We assess default judgments against observed events and compare probability of default (PD) estimates and ratings with model-based references from the Credit Research Initiative at the National University of Singapore (NUS-CRI). We evaluate five supervised machine learning baselines and ten large language models (LLMs), with zero-shot prompting for the main LLM evaluation. Zero-shot LLMs achieve ROC-AUCs of 0.755-0.804 on balanced default prediction tests, yet seven of ten detect fewer than a quarter of defaults at a 0.5 threshold. Transfer performance varies with the target environment and the availability of local training labels. In credit reports, the best exact agreement with NUS-CRI letter grades is 35.71%, compared with 27.00% for a constant BBB prediction. For rating migration, no model beats a constant downgrade prediction on this default-enriched sample. Predicted PDs often diverge from the reference values. These findings motivate evaluating quantitative credit judgments and their supporting explanations through complementary tasks. The data and code will be made publicly available.",
+      "published": "2026-12-22T09:40:45Z",
+      "updated": "2026-12-22T09:40:45Z",
+      "authors": [
+        "Xiangyu Li",
+        "Shuping Li",
+        "Xuan Yao",
+        "Xiaoni Wang",
+        "Yuxuan Tan",
+        "Yi Zhou",
+        "Xiaoluan Liu",
+        "Kelvin J. L. Koa",
+        "Fengbin Zhu",
+        "Ke-Wei Huang"
+      ],
+      "categories": [
+        "q-fin.RM",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "primary": "q-fin.RM",
+      "comment": "",
+      "url": "https://arxiv.org/abs/2612.39317",
+      "score": 18.16,
+      "group": "Econ"
+    }
+  ]
+}
