@@ -1,8 +1,8 @@
 {
   "lastRun": {
-    "date": "2026-12-26 15:21",
+    "date": "2026-12-27 15:20",
     "status": "ok",
-    "duration": "188.6s",
+    "duration": "204.9s",
     "papers": 20,
     "groups": {
       "Math": 5,
@@ -11,12 +11,29 @@
     },
     "heatNode": "2026-12-24",
     "heatFields": 7,
-    "post": "outbox/20261226_152146/post.md",
-    "bundle": "outbox/20261226_152146",
-    "runId": "20261226_152146",
-    "headline": "今日 arXiv：引力、量子码与市场热力学"
+    "post": "outbox/20261227_152037/post.md",
+    "bundle": "outbox/20261227_152037",
+    "runId": "20261227_152037",
+    "headline": "今日 arXiv：引力、L 函数与市场热力学"
   },
   "history": [
+    {
+      "date": "2026-12-27 15:20",
+      "status": "ok",
+      "duration": "",
+      "papers": 20,
+      "groups": {
+        "Math": 5,
+        "Physics": 5,
+        "Econ": 10
+      },
+      "heatNode": "2026-12-24",
+      "heatFields": 7,
+      "post": "outbox/20261227_152037/post.md",
+      "bundle": "outbox/20261227_152037",
+      "runId": "20261227_152037",
+      "headline": "今日 arXiv：引力、L 函数与市场热力学"
+    },
     {
       "date": "2026-12-26 15:21",
       "status": "ok",
@@ -321,5 +338,5 @@
       "headline": "可证明的量子相，与 3.4% 的 AI 研究基线"
     }
   ],
-  "updatedAt": "2026-12-26T15:21:46"
+  "updatedAt": "2026-12-27T15:20:37"
 }

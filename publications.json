@@ -3,6 +3,28 @@
   "publications": [
     {
       "workflow": "arxiv-daily",
+      "runId": "20261227_152037",
+      "slug": "arxiv-2026-12-27",
+      "category": "arxiv",
+      "date": "2026-12-27",
+      "file": "arxiv/2026-12-27.md",
+      "title": "2026-12-27 arXiv 研究热度与论文导读｜今日 arXiv：引力、L 函数与市场热力学",
+      "cover": "/assets/published/arxiv-daily/2026-12-27/cover.svg",
+      "publishedAt": "2026-12-27T07:20:37.207Z",
+      "bundle": "plugins/workflows/arxiv/outbox/20261227_152037",
+      "checks": {
+        "papers": 20,
+        "groups": {
+          "Math": 5,
+          "Physics": 5,
+          "Econ": 10
+        },
+        "heatNode": "2026-12-24",
+        "heatFields": 7
+      }
+    },
+    {
+      "workflow": "arxiv-daily",
       "runId": "20261226_152146",
       "slug": "arxiv-2026-12-26",
       "category": "arxiv",
@@ -332,5 +354,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-26T07:21:46.651Z"
+  "updatedAt": "2026-12-27T07:20:37.207Z"
 }
