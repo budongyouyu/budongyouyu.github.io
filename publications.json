@@ -2,6 +2,25 @@
   "schemaVersion": 1,
   "publications": [
     {
+      "workflow": "market-quant",
+      "runId": "20261229_025758",
+      "slug": "market-2026-12-29",
+      "category": "market",
+      "date": "2026-12-29",
+      "file": "market/2026-12-29.md",
+      "title": "2026-12-29 市场量化日报｜指数窄幅整理，结构分化延续",
+      "cover": "/assets/published/market-quant/2026-12-29/cover.svg",
+      "publishedAt": "2026-12-28T18:57:58.470Z",
+      "bundle": "plugins/workflows/market-quant/outbox/20261229_025758",
+      "checks": {
+        "dataDate": "2026-12-28",
+        "sources": 3,
+        "symbols": 14,
+        "regime": "中性偏弱",
+        "score": 40.6
+      }
+    },
+    {
       "workflow": "arxiv-daily",
       "runId": "20261228_161317",
       "slug": "arxiv-2026-12-28",
@@ -376,5 +395,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-28T08:13:17.691Z"
+  "updatedAt": "2026-12-28T18:57:58.471Z"
 }
