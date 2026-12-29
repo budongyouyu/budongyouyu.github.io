@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-29",
+  "nodeDate": "2026-12-28",
+  "generatedAt": "2026-12-29T16:25:17",
+  "windows": {
+    "node": "2026-12-28",
+    "last7": [
+      "2026-12-22",
+      "2026-12-28"
+    ],
+    "prev7": [
+      "2026-12-15",
+      "2026-12-21"
+    ]
+  },
+  "totals": {
+    "today": 633,
+    "last7": 8899,
+    "prev7": 12062
+  },
+  "fields": [
+    {
+      "key": "ai",
+      "name": "AI / 机器学习",
+      "query": "cat:cs.AI OR cat:cs.LG",
+      "countToday": 238,
+      "count7": 1836,
+      "countPrev7": 2601,
+      "share7": 0.20631531632767727,
+      "sharePrev7": 0.21563588128005307,
+      "momentum": -0.04322362724165962,
+      "growth": -0.2941176470588235,
+      "label": "平稳",
+      "labelKey": "flat"
+    },
+    {
+      "key": "math",
+      "name": "数学",
+      "query": "cat:math.AP OR cat:math.AG OR cat:math.PR OR cat:math.ST OR cat:math.NT OR cat:math.CO",
+      "countToday": 191,
+      "count7": 1493,
+      "countPrev7": 1810,
+      "share7": 0.1677716597370491,
+      "sharePrev7": 0.15005803349361632,
+      "momentum": 0.11804517113164992,
+      "growth": -0.1751381215469613,
+      "label": "升温",
+      "labelKey": "up"
+    },
+    {
+      "key": "quant-ph",
+      "name": "量子信息",
+      "query": "cat:quant-ph",
+      "countToday": 60,
+      "count7": 521,
+      "countPrev7": 742,
+      "share7": 0.05854590403416114,
+      "sharePrev7": 0.06151550323329465,
+      "momentum": -0.048273996684566445,
+      "growth": -0.2978436657681941,
+      "label": "平稳",
+      "labelKey": "flat"
+    },
+    {
+      "key": "hep-th",
+      "name": "理论物理",
+      "query": "cat:hep-th",
+      "countToday": 40,
+      "count7": 312,
+      "countPrev7": 413,
+      "share7": 0.035060119114507245,
+      "sharePrev7": 0.034239761233626265,
+      "momentum": 0.02395921733459172,
+      "growth": -0.24455205811138014,
+      "label": "平稳",
+      "labelKey": "flat"
+    },
+    {
+      "key": "gr-qc",
+      "name": "引力与宇宙",
+      "query": "cat:gr-qc OR cat:astro-ph.CO",
+      "countToday": 33,
+      "count7": 271,
+      "countPrev7": 453,
+      "share7": 0.030452859871895718,
+      "sharePrev7": 0.0375559608688443,
+      "momentum": -0.18913378416157578,
+      "growth": -0.4017660044150111,
+      "label": "降温",
+      "labelKey": "down"
+    },
+    {
+      "key": "cond-mat",
+      "name": "凝聚态",
+      "query": "cat:cond-mat.str-el OR cat:cond-mat.mes-hall",
+      "countToday": 25,
+      "count7": 235,
+      "countPrev7": 327,
+      "share7": 0.026407461512529498,
+      "sharePrev7": 0.027109932017907477,
+      "momentum": -0.025911924268713138,
+      "growth": -0.2813455657492355,
+      "label": "平稳",
+      "labelKey": "flat"
+    },
+    {
+      "key": "q-fin",
+      "name": "量化经济",
+      "query": "cat:q-fin.GN OR cat:q-fin.PM OR cat:q-fin.TR OR cat:q-fin.RM OR cat:q-fin.MF OR cat:q-fin.CP OR cat:q-fin.ST OR cat:q-fin.EC OR cat:q-fin.PR",
+      "countToday": 4,
+      "count7": 46,
+      "countPrev7": 53,
+      "share7": 0.005169120125856838,
+      "sharePrev7": 0.004393964516663903,
+      "momentum": 0.17641371619028656,
+      "growth": -0.13207547169811318,
+      "label": "升温",
+      "labelKey": "up"
+    }
+  ]
+}

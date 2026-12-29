@@ -1,0 +1,926 @@
+{
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29T16:25:27",
+  "pool": 40,
+  "perGroup": 5,
+  "groups": {
+    "Math": [
+      {
+        "id": "2612.45173",
+        "title": "Minimum description length estimation for stochastic processes: resolvability on path space",
+        "summary": "We develop a unified minimum description length (MDL) framework for statistical estimation from a \\emph{single trajectory} of a stochastic process. Our starting point is a general oracle inequality whose risk is measured by the Rényi divergence of order one half, defined directly through the Hellinger affinity. Unlike classical information-domination approaches, the result requires only one assumption: the model penalty satisfies the Kraft inequality at level one half. The proof relies on a Kraft-weighted uniform Chernoff argument on path space and avoids the resubstitution fallacy that arises naturally for data-dependent likelihood estimators. The resulting theorem provides a common resolvability principle for a broad range of stochastic-process models. We derive explicit oracle inequalities for inhomogeneous Poisson processes, Cox processes, finite-state Markov chains and diffusion models. For each class, the associated Rényi geometry admits an explicit representation: an exact affinity identity for Poisson processes, its conditional counterpart for Cox processes, a Perron--Frobenius characterization for Markov chains, and a midpoint change-of-measure representation for diffusions. The framework further extends beyond countable model classes through hierarchical metric-entropy constructions, yielding adaptive estimators that attain minimax rates over Hölder classes without requiring prior knowledge of the underlying smoothness. Each closed-form identity is verified numerically. The algorithmic counterpart of the framework --- exact computation over the quantised classes, compression redundancy, consistent family selection and a full benchmark campaign --- is developed in a companion paper.",
+        "published": "2026-12-28T17:16:10Z",
+        "updated": "2026-12-28T17:16:10Z",
+        "authors": [
+          "Jocelyn Nembé"
+        ],
+        "categories": [
+          "math.ST"
+        ],
+        "primary": "math.ST",
+        "comment": "",
+        "url": "https://arxiv.org/abs/2612.45173",
+        "score": 28.74,
+        "group": "Math"
+      },
+      {
+        "id": "2612.45167",
+        "title": "Why Physics Did Not Prove the Riemann Hypothesis: Lessons from 2026. Research Outlook",
+        "summary": "The Riemann hypothesis was proved in November and December 2026 in three Lean developments. We ask how the techniques of these proofs can be used in physics, with two aims: the design of a second proof by physical arguments, in the style of the earlier attempts or along new lines, and the derivation of results in physics that need not be related to the hypothesis. We review the proofs and the attempts made from physics. As their authors and expositors describe them, the proofs work with auxiliary objects in the manner of Stepanov and Bombieri, and we separate six techniques in them: a one-sided target, Chebyshev's principle, divisibility, amplification, cost control and nondegeneracy. For the first aim we find that a Hilbert-Pólya operator exists once the hypothesis is known, so that a spectral proof needs an a priori positivity. This positivity is narrow: by a theorem of Connes and Kastoris the infimum of Weil's form on a range of scales of length $L$ is at most of the order of $\\exp(-4πe^{L})$, up to powers of $e^L$. A design along new lines needs physical sources of divisibility at the primes and of cost control, which we do not know. At present we find no second proof by physical arguments. For the second aim we identify arguments of physics that already use some of the techniques, in the conformal bootstrap, in the area law for spin chains and in topological phases, and we state four transfer problems. One result uses the new theorems: in the primon gas of a number field, a central zero of order $m_0$ of the zeta function moves the threshold of Alkan's invariant from $2$ to $2 + 8m_0$. Two appendices contain the exact part of the thermodynamic dictionary of arithmetic tensor geometry and no-go results for a class of Hamiltonians on the primon Fock space.",
+        "published": "2026-12-28T17:14:44Z",
+        "updated": "2026-12-28T17:14:44Z",
+        "authors": [
+          "E. Torrente-Lujan"
+        ],
+        "categories": [
+          "hep-th",
+          "math-ph",
+          "math.AG"
+        ],
+        "primary": "hep-th",
+        "comment": "",
+        "url": "https://arxiv.org/abs/2612.45167",
+        "score": 22.74,
+        "group": "Math"
+      },
+      {
+        "id": "2612.45123",
+        "title": "Sampling from the antiferromagnetic Potts model via masked diffusions and belief propagation",
+        "summary": "Masked diffusions provide a general scheme for sampling high-dimensional discrete distributions, using an oracle that approximates the conditional distribution of each coordinate given previously sampled coordinates. We apply this approach to the problem of sampling low-temperature configurations of the $q$-state antiferromagnetic Potts model on the sparse random graph $G\\sim \\mathcal{G}(N,γ/N)$. We use a finite-window oracle to approximate the conditional marginals, implemented via $O(1)$ iterations of belief propagation. This results in an algorithm with complexity $O(N)$. We prove that the algorithm succeeds with high probability if $γ\\le q(\\log q -c_1)$, and fails for $γ\\ge q(\\log q +c_2)$, for suitable ($q$-independent) constants $c_1,c_2$. Our proofs make use of general theorems from our companion paper (arXiv:2612.06473). These theorems establish that failure/success of masked diffusions (for a general class of Gibbs measures on random graphs) are asymptotically equivalent to reconstruction/non-reconstruction in an associated tree model, in which a fraction of the vertices is unmasked (`pinned'). This reconstruction phase transition can also be interpreted as divergence of a `point-to-set' correlation length. In particular, we establish that the threshold for masked diffusion is close to, but separated from, the tree `reconstruction/dynamical threshold' $γ_{r}(q)=q(\\log q+\\log\\log q+O(1))$, which is believed to coincide with the threshold for polynomial-time sampling.",
+        "published": "2026-12-28T16:39:06Z",
+        "updated": "2026-12-28T16:39:06Z",
+        "authors": [
+          "Brice Huang",
+          "Rupert Li",
+          "Andrea Montanari"
+        ],
+        "categories": [
+          "math.PR",
+          "stat.ML"
+        ],
+        "primary": "math.PR",
+        "comment": "64 pages; 5 pdf figures",
+        "url": "https://arxiv.org/abs/2612.45123",
+        "score": 21.19,
+        "group": "Math"
+      },
+      {
+        "id": "2612.44998",
+        "title": "Nonexistence of smooth stationary vacuum multi-black-hole configurations",
+        "summary": "In this note, we remove the assumption of the bifurcate surface connectedness from the uniqueness theorem of Huang--Li--Li--Zhu \\cite{HLLZ} for smooth, asymptotically flat, stationary vacuum black holes with non-degenerate horizons. With several black holes, there is a potential topological obstruction to the exactness of the closed two-form arising in the Einstein--Maxwell Harrison transformation. We avoid this obstruction by using an electric Harrison transformation of the Einstein--Maxwell--dilaton--axion system that preserves the stationary connection one-form. Our rigidity argument uses the positive mass theorem through Bray's mass-capacity inequality, with equality forced by the transformed field equations.",
+        "published": "2026-12-28T15:20:09Z",
+        "updated": "2026-12-28T15:20:09Z",
+        "authors": [
+          "Yishen Huang",
+          "Jiongyue Li",
+          "Junbin Li",
+          "Xi-Ping Zhu"
+        ],
+        "categories": [
+          "gr-qc",
+          "math-ph",
+          "math.AP",
+          "math.DG"
+        ],
+        "primary": "gr-qc",
+        "comment": "29 pages",
+        "url": "https://arxiv.org/abs/2612.44998",
+        "score": 21.08,
+        "group": "Math"
+      },
+      {
+        "id": "2612.44991",
+        "title": "Underdamped Mirror Langevin Algorithms",
+        "summary": "We study the iteration complexity of underdamped mirror Langevin sampling on convex domains with Hessian metrics. The underdamped mirror Langevin diffusion (UMLD) considered here specializes the interior Riemannian Langevin dynamics (Eberle and Lörler (2026) J. Funct. Anal., 291(9), 111605) to Hessian metrics. For Legendre mirrors with controlled metric variation and targets with positive lower relative curvature, we prove exponential convergence of the underdamped mirror Langevin diffusion and contraction of a randomized position chain. To implement UMLD in practice, we propose and study a novel discretization scheme, underdamped mirror Langevin algorithm (UMLA). In isometric coordinates, our UMLA integrates a piecewise affine potential exactly along each randomized trajectory without an acceptance test. At fixed dimension and relative condition number $κ=M/m$, UMLA reaches any fixed intrinsic Wasserstein tolerance in $\\mathcal O(\\logκ)$ iterations for five coupled families. For Gaussian, Beta and binary entropy targets, the mirror Langevin algorithm (MLA) with uniformly bounded deterministic scalar step sizes requires $Ω(κ)$ iterations at the same accuracy from the same initial laws. For Beta and binary entropy, UMLA reaches any sufficiently small fixed Euclidean tolerance in $\\mathcal O(1)$ iterations, while MLA requires $Ω(κ)$. In experiments on two-dimensional coupled targets, a $100$-dimensional Gaussian, the uniform law on a $100$-dimensional box and a $30$-dimensional Bayesian logistic regression posterior based on real data, UMLA reaches the empirical intrinsic and Euclidean transport tolerances in substantially fewer outer iterations than MLA. For the logistic regression posterior, the transport estimates use orthogonal projections.",
+        "published": "2026-12-28T15:12:32Z",
+        "updated": "2026-12-28T15:12:32Z",
+        "authors": [
+          "Xiaoyu Wang",
+          "Yingli Wang",
+          "Lingjiong Zhu"
+        ],
+        "categories": [
+          "stat.ML",
+          "cs.LG",
+          "math.PR"
+        ],
+        "primary": "stat.ML",
+        "comment": "80 figures, 8 figures",
+        "url": "https://arxiv.org/abs/2612.44991",
+        "score": 19.57,
+        "group": "Math"
+      }
+    ],
+    "Physics": [
+      {
+        "id": "2612.45188",
+        "title": "Complex Nature of Time-like Entanglement Entropy",
+        "summary": "We clarify the quantum-information-theoretic meaning of the complex-valued time-like entanglement entropy (TEE). For a subsystem $A$ at two times related by a unitary evolution, we prove that the imaginary part of TEE is bounded by the geometric mean of the initial and final entanglement negativities. This bound is saturated when the unitary is local, implying that the imaginary part of TEE measures causal influence in the presence of quantum entanglement between $A$ and its complement $B$. Local quenches in the 2d free scalar CFT reproduce this behavior via a quasiparticle picture.",
+        "published": "2026-12-28T17:23:57Z",
+        "updated": "2026-12-28T17:23:57Z",
+        "authors": [
+          "Shu Ichikawa",
+          "Tadashi Takayanagi",
+          "Seiya Tanaka",
+          "Kenya Tasuki"
+        ],
+        "categories": [
+          "hep-th",
+          "cond-mat.stat-mech",
+          "quant-ph"
+        ],
+        "primary": "hep-th",
+        "comment": "6(+13) pages, 2 figures",
+        "url": "https://arxiv.org/abs/2612.45188",
+        "score": 19.75,
+        "group": "Physics"
+      },
+      {
+        "id": "2612.45167",
+        "title": "Why Physics Did Not Prove the Riemann Hypothesis: Lessons from 2026. Research Outlook",
+        "summary": "The Riemann hypothesis was proved in November and December 2026 in three Lean developments. We ask how the techniques of these proofs can be used in physics, with two aims: the design of a second proof by physical arguments, in the style of the earlier attempts or along new lines, and the derivation of results in physics that need not be related to the hypothesis. We review the proofs and the attempts made from physics. As their authors and expositors describe them, the proofs work with auxiliary objects in the manner of Stepanov and Bombieri, and we separate six techniques in them: a one-sided target, Chebyshev's principle, divisibility, amplification, cost control and nondegeneracy. For the first aim we find that a Hilbert-Pólya operator exists once the hypothesis is known, so that a spectral proof needs an a priori positivity. This positivity is narrow: by a theorem of Connes and Kastoris the infimum of Weil's form on a range of scales of length $L$ is at most of the order of $\\exp(-4πe^{L})$, up to powers of $e^L$. A design along new lines needs physical sources of divisibility at the primes and of cost control, which we do not know. At present we find no second proof by physical arguments. For the second aim we identify arguments of physics that already use some of the techniques, in the conformal bootstrap, in the area law for spin chains and in topological phases, and we state four transfer problems. One result uses the new theorems: in the primon gas of a number field, a central zero of order $m_0$ of the zeta function moves the threshold of Alkan's invariant from $2$ to $2 + 8m_0$. Two appendices contain the exact part of the thermodynamic dictionary of arithmetic tensor geometry and no-go results for a class of Hamiltonians on the primon Fock space.",
+        "published": "2026-12-28T17:14:44Z",
+        "updated": "2026-12-28T17:14:44Z",
+        "authors": [
+          "E. Torrente-Lujan"
+        ],
+        "categories": [
+          "hep-th",
+          "math-ph",
+          "math.AG"
+        ],
+        "primary": "hep-th",
+        "comment": "",
+        "url": "https://arxiv.org/abs/2612.45167",
+        "score": 22.74,
+        "group": "Physics"
+      },
+      {
+        "id": "2612.44998",
+        "title": "Nonexistence of smooth stationary vacuum multi-black-hole configurations",
+        "summary": "In this note, we remove the assumption of the bifurcate surface connectedness from the uniqueness theorem of Huang--Li--Li--Zhu \\cite{HLLZ} for smooth, asymptotically flat, stationary vacuum black holes with non-degenerate horizons. With several black holes, there is a potential topological obstruction to the exactness of the closed two-form arising in the Einstein--Maxwell Harrison transformation. We avoid this obstruction by using an electric Harrison transformation of the Einstein--Maxwell--dilaton--axion system that preserves the stationary connection one-form. Our rigidity argument uses the positive mass theorem through Bray's mass-capacity inequality, with equality forced by the transformed field equations.",
+        "published": "2026-12-28T15:20:09Z",
+        "updated": "2026-12-28T15:20:09Z",
+        "authors": [
+          "Yishen Huang",
+          "Jiongyue Li",
+          "Junbin Li",
+          "Xi-Ping Zhu"
+        ],
+        "categories": [
+          "gr-qc",
+          "math-ph",
+          "math.AP",
+          "math.DG"
+        ],
+        "primary": "gr-qc",
+        "comment": "29 pages",
+        "url": "https://arxiv.org/abs/2612.44998",
+        "score": 21.08,
+        "group": "Physics"
+      },
+      {
+        "id": "2612.44958",
+        "title": "Learning Fermion-to-Qubit Mappings with Stochastic Invertible Circuits",
+        "summary": "The choice of fermion-to-qubit mapping can substantially affect the resources required to simulate a fermionic Hamiltonian on a quantum computer. We formulate mapping design as a discrete learning problem in which the encoding is tailored to the Hamiltonian and the connectivity of the target device. Starting from a reference encoding, we learn a probability distribution over finite-depth controlled-NOT (CNOT) circuits. Every sampled circuit defines an exact mapping and preserves the computational-basis representation of occupation-number states. Unbiased stochastic gradient estimation allows us to optimize non-differentiable mapping objectives, while bit-parallel propagation of Pauli operators enables efficient evaluation of large batches of candidate mappings. We benchmark the approach on two-dimensional Fermi-Hubbard systems with up to 1,250 fermionic modes and molecular Hamiltonians containing up to 183,029 Pauli terms. The learned mappings reduce mean Pauli weight by 1.6-9.5% across all investigated Hubbard lattice sizes and improve upon the best available reference mapping for six of seven molecules in each of two basis sets. Optimizing a connectivity-aware routing objective reduces compiled CNOT counts by 9.3-20.6% across the four Hubbard circuit benchmarks on grid and heavy-hex layouts. The corresponding changes in two-qubit depth depend on the hardware topology. These results demonstrate that gradient-based learning over exact discrete encodings can adapt fermion-to-qubit mappings to both Hamiltonian structure and downstream circuit requirements.",
+        "published": "2026-12-28T14:52:23Z",
+        "updated": "2026-12-28T14:52:23Z",
+        "authors": [
+          "Thilo R. Müller",
+          "Patrick McClure",
+          "Sergii Strelchuk"
+        ],
+        "categories": [
+          "quant-ph",
+          "cs.LG"
+        ],
+        "primary": "quant-ph",
+        "comment": "63 pages, 9 figures, 21 tables",
+        "url": "https://arxiv.org/abs/2612.44958",
+        "score": 21.04,
+        "group": "Physics"
+      },
+      {
+        "id": "2612.44879",
+        "title": "Quasinormal modes and quasi-bound states of a Schwarzschild black hole in the Minimal Theory of Massive Gravity",
+        "summary": "We study axial perturbations with $\\ell\\geq2$ of the Schwarzschild solution on the self-accelerating branch of the Minimal Theory of Massive Gravity. The reduced equations couple a propagating tensor mode to an instantaneous sector, which requires a boundary condition at infinity in addition to horizon regularity and the radiative condition. We exclude the independent algebraic $r^{-\\ell}$ tail of the instantaneous field, construct the frequency-domain boundary problem and distinguish its quasinormal modes from spatially decaying quasi-bound states. We find that a Schwarzschild-connected quasinormal frequency can enter the upper half-plane on a spatially growing sheet without becoming a physical instability. In contrast, the growing quasi-bound states which we find on the retarded decaying branch have positive imaginary part, establishing linear mode instability of the specified exterior problem. Furthermore, their small-mass spectrum has a complex hydrogen-like parameter and a leading growth rate proportional to the cube of the tensor mass in horizon units. We derive the corresponding general-relativistic construction in Painlevé-Gullstrand coordinates and explain the singular nature of the quasi-bound-state limit. We discuss the implications of these instabilities for constraining the effective tensor mass using primordial and astrophysical black holes, taking into account both the growth timescale and the spatial extent of the unstable modes.",
+        "published": "2026-12-28T14:02:13Z",
+        "updated": "2026-12-28T14:02:13Z",
+        "authors": [
+          "Antonio De Felice",
+          "Shinji Mukohyama",
+          "Hugo Roussille"
+        ],
+        "categories": [
+          "gr-qc",
+          "astro-ph.CO",
+          "hep-th"
+        ],
+        "primary": "gr-qc",
+        "comment": "16+8 pages, 7 figures",
+        "url": "https://arxiv.org/abs/2612.44879",
+        "score": 19.47,
+        "group": "Physics"
+      }
+    ],
+    "Econ": [
+      {
+        "id": "2612.44673",
+        "title": "Hüsler--Reiss meet Black--Scholes",
+        "summary": "A Hüsler--Reiss distribution is uniquely determined within its family by its bivariate margins. We ask whether these margins also determine the joint distribution among all max-stable distributions with the same univariate margins. The answer depends on the geometry of the variogram. Represent its entries as squared Euclidean distances between points whose affine span has dimension $q\\ge1$. We show that the margins of order $q+1$ determine the joint distribution uniquely, whereas those of order $q$ leave infinitely many possibilities, even if all extremal coefficients are known. The uniqueness proof uses the connection between the Hüsler--Reiss distribution and the Black--Scholes formula for European call options. At unit forward price, integrating the excess of the undiscounted call price over intrinsic value with respect to log strike gives a relative entropy. For a Hüsler--Reiss pair it equals half the squared distance between the two points. This connection also leads to an identification problem in financial mathematics. For two assets, the prices of individual calls and exchange options at all strikes determine the joint distribution at maturity under the pricing measure if they agree with those of a one-factor Black--Scholes model. In contrast, if the Gaussian log returns in the reference model have a nonsingular covariance matrix, the same option prices do not even determine the price of a call on the maximum of the two assets. We also derive sharp bounds on stable tail dependence functions in terms of extremal coefficients and discuss their interpretation in statistical decision theory.",
+        "published": "2026-12-28T11:26:43Z",
+        "updated": "2026-12-28T11:26:43Z",
+        "authors": [
+          "Ilya Molchanov",
+          "Michael Schmutz"
+        ],
+        "categories": [
+          "math.PR",
+          "math.ST",
+          "q-fin.MF"
+        ],
+        "primary": "math.PR",
+        "comment": "30 pages",
+        "url": "https://arxiv.org/abs/2612.44673",
+        "score": 22.25,
+        "group": "Econ"
+      },
+      {
+        "id": "2612.44333",
+        "title": "QuantitativeFinance-Bench: Benchmarking AI Agents on Real-World Quantitative Finance Tasks",
+        "summary": "Evaluating language models on quantitative finance tasks is challenging because such tasks require simultaneous mathematical rigor, domain expertise, and data engineering in a single executable artifact. We introduce QuantitativeFinance-Bench (QF-Bench), an execution-grounded benchmark for the computational core of professional quantitative finance. We have four main contributions. First, we curate 86 practitioner-authored tasks spanning derivatives pricing, fixed income, credit, risk management, factor research, backtesting, microstructure, and financial NLP. Each task is executed in a network-isolated Docker container with real financial data. Second, we introduce a hierarchical verification framework with more than 3,300 assertions across 86 tasks. These assertions encode domain-specific checks, including no-arbitrage bounds, put-call parity, and convergence diagnostics that are not captured by generic code-level tests. Third, we define Finance-Zero, a non-agentic baseline for difficulty calibration, and introduce automated error attribution for Computation, Convention, and Mislabeling errors. Fourth, we evaluate 38 Finance-Zero base-model configurations and 9 production CLI-agent configurations, finding that the best system achieves 61.7% pass@1 while the single-call baseline reaches 42.6%. A run passes only when all required deliverables and verifier checkpoints succeed.",
+        "published": "2026-12-28T06:38:34Z",
+        "updated": "2026-12-28T06:38:34Z",
+        "authors": [
+          "Zeyu Cao",
+          "Jessica Zhao",
+          "Ke Bai",
+          "Zhikang Dong",
+          "Shaosai Huang",
+          "Xiangning Lin",
+          "Yizhuo He",
+          "Yunfei Zhang",
+          "Jingyi Jia",
+          "Pawel Polak",
+          "Raphael Douady",
+          "Boqin Yuan",
+          "Hanwen Xing",
+          "Julien Yu",
+          "Minxuan Hu",
+          "Xin Lan",
+          "Youting Wang",
+          "Ziheng Chen",
+          "Guanming Liu",
+          "Yang Zhao",
+          "Wentao Gao",
+          "Jacqueline J. Pang",
+          "Peixuan Liu",
+          "Rui Lu",
+          "Shenbo Xu",
+          "Mingjun Sun",
+          "Yinchen Wu",
+          "Xiangyi Li",
+          "Zhihao Ouyang"
+        ],
+        "categories": [
+          "cs.AI",
+          "q-fin.GN"
+        ],
+        "primary": "cs.AI",
+        "comment": "",
+        "url": "https://arxiv.org/abs/2612.44333",
+        "score": 23.35,
+        "group": "Econ"
+      },
+      {
+        "id": "2612.43874",
+        "title": "Multiplicity and Uniqueness of Nash Equilibria in Strategic Risk Sharing",
+        "summary": "Anthropelos and Kardaras (2017, Finance and Stochastics 21(3):815-865) left open whether Nash equilibria in CARA risk-sharing games are unique with three or more agents. On finite state spaces we classify: with at most three agents or at most two states the equilibrium is unique for all risk tolerances and beliefs, while with at least four agents and three states there are risk tolerances for which a nonempty open set of beliefs gives at least three equilibria. With three agents uniqueness holds on any probability space. With equal risk tolerances the equilibrium is unique for four agents; for five or more, uniqueness fails on finite state spaces with enough states. Uniqueness rests on positivity of the Jacobian determinant and a degree argument, for three agents with computer-assisted polynomial certificates; non-uniqueness rests on exact rational witnesses. Almost every belief with an equilibrium of negative index has an odd number, at least three, of equilibria. As belief disagreement is scaled up from zero, uniqueness cannot be lost before an equilibrium becomes degenerate.",
+        "published": "2026-12-27T18:55:33Z",
+        "updated": "2026-12-27T18:55:33Z",
+        "authors": [
+          "Sebastian Sonntag"
+        ],
+        "categories": [
+          "q-fin.MF",
+          "cs.GT",
+          "econ.TH"
+        ],
+        "primary": "q-fin.MF",
+        "comment": "36 pages. Classification of uniqueness on finite state spaces; uniqueness for three agents on general probability spaces and for four with equal risk tolerances; non-uniqueness for five or more equal-tolerance agents with enough states. Ancillary files: verification scripts. Lean 4: https://github.com/sebthedoc/risk-sharing-nonuniqueness (v1.4.0)",
+        "url": "https://arxiv.org/abs/2612.43874",
+        "score": 17.88,
+        "group": "Econ"
+      },
+      {
+        "id": "2612.43699",
+        "title": "Model-free fundamental theorems with European and American options",
+        "summary": "We establish a model-free fundamental theorem of asset pricing in finite discrete time for arbitrary families of European and American options with bounded continuous payoffs. Absence of weak arbitrage is equivalent to the existence of a nonnegative martingale $S$ on a probability space $(Ω,\\mathcal{F},(\\mathcal{F}_t),\\mathbb{P})$ satisfying $p^e=\\mathbb{E}_{\\mathbb{P}}[f^e(S)]$, $p^a=\\sup_τ\\mathbb{E}_{\\mathbb{P}}[g^a_τ(S)]$ simultaneously for all contracts. Here $f^e$ and $g^a$ denote discounted payoffs of European and American options, $p^e$ and $p^a$ the respective market prices, and the supremum runs over admissible stopping times. We also characterize which stock-price laws admit an information structure consistent with all quoted European and American prices. American option prices depend on both the stock-price law and the information available for exercise. We therefore work in the space of filtered processes, which allows both the probability space and the filtration to vary and makes optimal-stopping values continuous in the adapted topology. We first treat the case of finitely many options by a separation argument and then pass to arbitrary families by compactness in the adapted weak topology.",
+        "published": "2026-12-27T15:35:25Z",
+        "updated": "2026-12-27T15:35:25Z",
+        "authors": [
+          "Beatrice Acciaio",
+          "Mathias Beiglböck",
+          "Evgeny Kolosov",
+          "Gudmund Pammer"
+        ],
+        "categories": [
+          "q-fin.MF",
+          "math.PR"
+        ],
+        "primary": "q-fin.MF",
+        "comment": "16 pages",
+        "url": "https://arxiv.org/abs/2612.43699",
+        "score": 16.1,
+        "group": "Econ"
+      },
+      {
+        "id": "2612.43535",
+        "title": "What Backtests Cannot See",
+        "summary": "Can a backtest show whether indirect links in a financial network are worth trading? We prove a limit for comparisons of risk- and cost-adjusted performance. In a network model with quadratic trading costs, the signal-to-noise ratio of the comparison between a truncated signal and the full one is at most proportional to the square root of the utility lost by truncation. A sharp version covers every trading strategy and identifies the best experiment, a small position in the average state at the end of walks one edge longer than the truncation. The required sample grows geometrically with depth in either case. Coefficient tests of propagation and pricing do not have this problem. In a simulated weak network they detect the second edge in 98 percent of samples after five years. A backtest with known parameters detects it in 7 percent after fifty years. We study stocks, industries, crypto perpetuals, hourly data and stock volatility. Propagation is significant in seven of eight settings. In the seven return settings even the best experiment would need at least ten times the available data. Only in volatility is the second edge clearly priced. There the network improves one-day forecasts beyond a standard benchmark. A test fixed in advance confirms this in pooled data from six other markets, also beyond sector effects, although gains are small and not significant in every market. Return strategies built on the signals show no reliable profit after costs.",
+        "published": "2026-12-27T13:18:18Z",
+        "updated": "2026-12-27T13:18:18Z",
+        "authors": [
+          "Marcell Molnár"
+        ],
+        "categories": [
+          "stat.AP",
+          "q-fin.RM",
+          "q-fin.ST"
+        ],
+        "primary": "stat.AP",
+        "comment": "",
+        "url": "https://arxiv.org/abs/2612.43535",
+        "score": 14.41,
+        "group": "Econ"
+      },
+      {
+        "id": "2612.43316",
+        "title": "Who Watches the Trader? A Control Architecture and Factorial Simulation for LLM/Agentic AI Safety in Financial Decision-Making",
+        "summary": "LLM agents are moving from summarising markets to acting in them, so a manipulated or stale-data trading agent can create irreversible financial positions. We propose WATCHER, a seven-layer control architecture--Witness, Authorize, Throttle, Corroborate, Halt, Evaluate, Record--in which safety-critical controls are enforced outside the LLM in deterministic code. We define a factorial evaluation protocol crossing control configurations with clean, fake-headline injection, and stale-data-plus-volatility scenarios, and run it in a reproducible synthetic simulation (2,000 Monte Carlo paths per cell, 252 days each; no real LLM, market data, or capital). Controls are failure-mode specific: source corroboration cut injection-following from 100% to 30.7%, while limits and halts bounded damage. Full WATCHER reduced mean maximum drawdown under injection from 13.95% to 4.94% and daily 95% VaR from 1.51% to 0.59%, with a leverage-matched baseline showing composition adds value beyond deleveraging. Safety has a measurable price, mostly in upside: clean mean return 5.59% vs 11.76% unguarded, but Sharpe 0.92 vs 0.78. We argue this safety budget should be reported as a first-class result in financial agent evaluations.",
+        "published": "2026-12-27T07:19:10Z",
+        "updated": "2026-12-27T07:19:10Z",
+        "authors": [
+          "Naresh Tiwari"
+        ],
+        "categories": [
+          "cs.CY",
+          "cs.AI",
+          "q-fin.TR"
+        ],
+        "primary": "cs.CY",
+        "comment": "",
+        "url": "https://arxiv.org/abs/2612.43316",
+        "score": 16.91,
+        "group": "Econ"
+      },
+      {
+        "id": "2612.42836",
+        "title": "When Every Bank Falls at Once: Common Shocks, Training Seeds, and Graph Attention in Bank-Stock Panels",
+        "summary": "Attention weights in graph neural networks are increasingly read as monitoring signals, yet the events a monitor exists to catch, such as a market-wide fall, often reach every node at once. This paper characterises how additive graph attention responds to such common shocks. We show that the response is governed by a single scalar determined by the trained attention weights and the direction of the shock. Under an exact common shift, its sign fixes whether attention concentrates or flattens, for a shift of any size and for every Schur-concave measure of concentration, while the magnitude of the response depends in addition on how attention mass is distributed across the regimes of the activation. Because training can reach either sign at comparable loss, independently trained models with similar forecasting error can read the same shock in opposite directions. We further show that divergence-based readouts depend on their reference distribution and need not follow concentration, derive a bound under which the results survive shocks that are only approximately common, and establish a contraction result for layer normalisation that offers an explanation for the weakening of the mechanism in the later blocks of deep networks. Preregistered tests on server metrics and bank-stock panels support the sign rule in shallow models and locate its limits in deep ones. The analysis yields a diagnostic that is computed from the weights before deployment, and it motivates validating attention-based monitors across shock directions, training seeds and network blocks rather than by average accuracy alone.",
+        "published": "2026-12-26T14:25:57Z",
+        "updated": "2026-12-26T14:25:57Z",
+        "authors": [
+          "Alejandro Rodriguez Dominguez"
+        ],
+        "categories": [
+          "cs.LG",
+          "q-fin.RM"
+        ],
+        "primary": "cs.LG",
+        "comment": "29 pages, 11 tables, 4 figures",
+        "url": "https://arxiv.org/abs/2612.42836",
+        "score": 14.0,
+        "group": "Econ"
+      },
+      {
+        "id": "2612.42523",
+        "title": "A Survey of AI Agents in Financial Fraud Detection",
+        "summary": "Financial fraud detection requires institutions to assess risk, investigate suspicious activity, and adapt detection strategies as fraud patterns evolve. This survey examines how reinforcement learning agents and large language model (LLM) agents support these decisions. We propose a taxonomy that organizes 16 tasks across five domains, including transaction fraud, application and identity fraud, payment scams, merchant and seller fraud, and illicit fund flows. We identify two recurring mechanisms through which agents improve fraud detection and investigation. Within individual cases, agents use intermediate evidence to guide subsequent inquiries and interventions. Across cases, they use historical feedback to refine detection rules and optimize predictive models. We compare representative approaches against their respective baselines and examine commonly used benchmarks, labeling strategies, and evaluation metrics. Our analysis identifies reported improvements in detection accuracy, intervention timing, and investigative efficiency. However, evidence of their impact on actual financial losses remains limited. We discuss open research challenges in evaluating agent performance under realistic operational constraints.",
+        "published": "2026-12-26T04:08:52Z",
+        "updated": "2026-12-26T04:08:52Z",
+        "authors": [
+          "Nan Jiang",
+          "Yunbai Zhang",
+          "Yuhan Ren",
+          "Heze Ma"
+        ],
+        "categories": [
+          "q-fin.GN"
+        ],
+        "primary": "q-fin.GN",
+        "comment": "18 pages, 10 figures, 3 tables",
+        "url": "https://arxiv.org/abs/2612.42523",
+        "score": 23.64,
+        "group": "Econ"
+      },
+      {
+        "id": "2612.42477",
+        "title": "Minimising Portfolio Tail Risk via Extreme-Value Distributionally Robust Optimisation",
+        "summary": "We study the interplay between the nominal distribution and the Wasserstein radius in distributionally robust portfolio optimisation at extreme risk levels. Assuming that asset losses have heavy tails, we characterise how optimal portfolio allocations depend on the relative rates at which the tail probability and Wasserstein radius vanish. In particular, we identify a regime in which portfolio choice becomes asymptotically independent of the nominal distribution. We further show that misspecification of extremal dependence can lead to persistently suboptimal allocations even under oracle calibration of the radius. Motivated by these findings, we use extreme value theory to extrapolate the joint tail of asset losses and construct a nominal distribution tailored to the target risk level. The resulting portfolios are asymptotically optimal in relative terms, even when the expected number of observations in the target tail tends to zero. Under a second-order tail condition, we quantify the effects of extrapolation and robustification on portfolio choice and derive a central limit theorem that provides a statistical basis for data-driven calibration of the Wasserstein radius.",
+        "published": "2026-12-26T02:12:13Z",
+        "updated": "2026-12-26T02:12:13Z",
+        "authors": [
+          "Samarth Pardhi",
+          "Anand Deo"
+        ],
+        "categories": [
+          "q-fin.PM",
+          "math.OC",
+          "math.PR",
+          "q-fin.RM"
+        ],
+        "primary": "q-fin.PM",
+        "comment": "",
+        "url": "https://arxiv.org/abs/2612.42477",
+        "score": 12.98,
+        "group": "Econ"
+      },
+      {
+        "id": "2612.37911",
+        "title": "SHARP: Structured Hierarchical Agentic Reasoning for Corporate Bond Pricing",
+        "summary": "Corporate bond pricing is challenging due to wide variations in bond liquidity and high sensitivity to market volatility. We introduce a multi-agent LLM pipeline, SHARP, that adapts to a bond's liquidity and the prevailing market volatility in two ways: spatially, it routes through a hierarchy of pricing agents which look at trades from bonds in progressively broader cohorts, stopping when an agent's elicited confidence crosses a threshold; temporally, each agent selects its lookback window and time-decay profile based on trade density and market conditions. Each SHARP agent has the following features: a structured chain-of-thought (CoT) schema that forces it to declare numerical intermediates before committing to a final prediction, joint yield-spread predictions that provide a complementary reasoning signal, and inputs of past prediction errors that are used for online calibration. We evaluate SHARP on TRACE corporate bond trades from February to May 2026---all beyond the training cutoffs of LLMs that we use. SHARP generally outperforms LightGBM, Chronos-2, a single-agent CoT-LLM, and Last Trade across liquidity tiers and market regimes. Relative to Chronos-2 and the same-backbone CoT-LLM, the largest improvements occur for the least-liquid bonds; relative to LightGBM, the improvement is larger in the volatile period; and relative to Last Trade, SHARP has higher prediction coverage, especially for the least-liquid bonds. In addition to improved predictive accuracy and coverage, SHARP produces a trace of structured evidence, intermediate calculations, adjustments, and rationales underlying each prediction, enabling systematic analysis of the pricing process.",
+        "published": "2026-12-22T20:48:27Z",
+        "updated": "2026-12-22T20:48:27Z",
+        "authors": [
+          "Ni Ma",
+          "Chen-Tse Tsai",
+          "Yeu-Chern Harn",
+          "Chirag Gupta",
+          "Prabhanjan Kambadur",
+          "Ioana Baldini",
+          "David Rosenberg",
+          "Camilo Ortiz"
+        ],
+        "categories": [
+          "cs.AI",
+          "cs.MA",
+          "q-fin.CP",
+          "q-fin.PR"
+        ],
+        "primary": "cs.AI",
+        "comment": "",
+        "url": "https://arxiv.org/abs/2612.37911",
+        "score": 13.5,
+        "group": "Econ"
+      }
+    ]
+  },
+  "selected": [
+    {
+      "id": "2612.45188",
+      "title": "Complex Nature of Time-like Entanglement Entropy",
+      "summary": "We clarify the quantum-information-theoretic meaning of the complex-valued time-like entanglement entropy (TEE). For a subsystem $A$ at two times related by a unitary evolution, we prove that the imaginary part of TEE is bounded by the geometric mean of the initial and final entanglement negativities. This bound is saturated when the unitary is local, implying that the imaginary part of TEE measures causal influence in the presence of quantum entanglement between $A$ and its complement $B$. Local quenches in the 2d free scalar CFT reproduce this behavior via a quasiparticle picture.",
+      "published": "2026-12-28T17:23:57Z",
+      "updated": "2026-12-28T17:23:57Z",
+      "authors": [
+        "Shu Ichikawa",
+        "Tadashi Takayanagi",
+        "Seiya Tanaka",
+        "Kenya Tasuki"
+      ],
+      "categories": [
+        "hep-th",
+        "cond-mat.stat-mech",
+        "quant-ph"
+      ],
+      "primary": "hep-th",
+      "comment": "6(+13) pages, 2 figures",
+      "url": "https://arxiv.org/abs/2612.45188",
+      "score": 19.75,
+      "group": "Physics"
+    },
+    {
+      "id": "2612.45167",
+      "title": "Why Physics Did Not Prove the Riemann Hypothesis: Lessons from 2026. Research Outlook",
+      "summary": "The Riemann hypothesis was proved in November and December 2026 in three Lean developments. We ask how the techniques of these proofs can be used in physics, with two aims: the design of a second proof by physical arguments, in the style of the earlier attempts or along new lines, and the derivation of results in physics that need not be related to the hypothesis. We review the proofs and the attempts made from physics. As their authors and expositors describe them, the proofs work with auxiliary objects in the manner of Stepanov and Bombieri, and we separate six techniques in them: a one-sided target, Chebyshev's principle, divisibility, amplification, cost control and nondegeneracy. For the first aim we find that a Hilbert-Pólya operator exists once the hypothesis is known, so that a spectral proof needs an a priori positivity. This positivity is narrow: by a theorem of Connes and Kastoris the infimum of Weil's form on a range of scales of length $L$ is at most of the order of $\\exp(-4πe^{L})$, up to powers of $e^L$. A design along new lines needs physical sources of divisibility at the primes and of cost control, which we do not know. At present we find no second proof by physical arguments. For the second aim we identify arguments of physics that already use some of the techniques, in the conformal bootstrap, in the area law for spin chains and in topological phases, and we state four transfer problems. One result uses the new theorems: in the primon gas of a number field, a central zero of order $m_0$ of the zeta function moves the threshold of Alkan's invariant from $2$ to $2 + 8m_0$. Two appendices contain the exact part of the thermodynamic dictionary of arithmetic tensor geometry and no-go results for a class of Hamiltonians on the primon Fock space.",
+      "published": "2026-12-28T17:14:44Z",
+      "updated": "2026-12-28T17:14:44Z",
+      "authors": [
+        "E. Torrente-Lujan"
+      ],
+      "categories": [
+        "hep-th",
+        "math-ph",
+        "math.AG"
+      ],
+      "primary": "hep-th",
+      "comment": "",
+      "url": "https://arxiv.org/abs/2612.45167",
+      "score": 22.74,
+      "group": "Physics"
+    },
+    {
+      "id": "2612.44998",
+      "title": "Nonexistence of smooth stationary vacuum multi-black-hole configurations",
+      "summary": "In this note, we remove the assumption of the bifurcate surface connectedness from the uniqueness theorem of Huang--Li--Li--Zhu \\cite{HLLZ} for smooth, asymptotically flat, stationary vacuum black holes with non-degenerate horizons. With several black holes, there is a potential topological obstruction to the exactness of the closed two-form arising in the Einstein--Maxwell Harrison transformation. We avoid this obstruction by using an electric Harrison transformation of the Einstein--Maxwell--dilaton--axion system that preserves the stationary connection one-form. Our rigidity argument uses the positive mass theorem through Bray's mass-capacity inequality, with equality forced by the transformed field equations.",
+      "published": "2026-12-28T15:20:09Z",
+      "updated": "2026-12-28T15:20:09Z",
+      "authors": [
+        "Yishen Huang",
+        "Jiongyue Li",
+        "Junbin Li",
+        "Xi-Ping Zhu"
+      ],
+      "categories": [
+        "gr-qc",
+        "math-ph",
+        "math.AP",
+        "math.DG"
+      ],
+      "primary": "gr-qc",
+      "comment": "29 pages",
+      "url": "https://arxiv.org/abs/2612.44998",
+      "score": 21.08,
+      "group": "Physics"
+    },
+    {
+      "id": "2612.44958",
+      "title": "Learning Fermion-to-Qubit Mappings with Stochastic Invertible Circuits",
+      "summary": "The choice of fermion-to-qubit mapping can substantially affect the resources required to simulate a fermionic Hamiltonian on a quantum computer. We formulate mapping design as a discrete learning problem in which the encoding is tailored to the Hamiltonian and the connectivity of the target device. Starting from a reference encoding, we learn a probability distribution over finite-depth controlled-NOT (CNOT) circuits. Every sampled circuit defines an exact mapping and preserves the computational-basis representation of occupation-number states. Unbiased stochastic gradient estimation allows us to optimize non-differentiable mapping objectives, while bit-parallel propagation of Pauli operators enables efficient evaluation of large batches of candidate mappings. We benchmark the approach on two-dimensional Fermi-Hubbard systems with up to 1,250 fermionic modes and molecular Hamiltonians containing up to 183,029 Pauli terms. The learned mappings reduce mean Pauli weight by 1.6-9.5% across all investigated Hubbard lattice sizes and improve upon the best available reference mapping for six of seven molecules in each of two basis sets. Optimizing a connectivity-aware routing objective reduces compiled CNOT counts by 9.3-20.6% across the four Hubbard circuit benchmarks on grid and heavy-hex layouts. The corresponding changes in two-qubit depth depend on the hardware topology. These results demonstrate that gradient-based learning over exact discrete encodings can adapt fermion-to-qubit mappings to both Hamiltonian structure and downstream circuit requirements.",
+      "published": "2026-12-28T14:52:23Z",
+      "updated": "2026-12-28T14:52:23Z",
+      "authors": [
+        "Thilo R. Müller",
+        "Patrick McClure",
+        "Sergii Strelchuk"
+      ],
+      "categories": [
+        "quant-ph",
+        "cs.LG"
+      ],
+      "primary": "quant-ph",
+      "comment": "63 pages, 9 figures, 21 tables",
+      "url": "https://arxiv.org/abs/2612.44958",
+      "score": 21.04,
+      "group": "Physics"
+    },
+    {
+      "id": "2612.44879",
+      "title": "Quasinormal modes and quasi-bound states of a Schwarzschild black hole in the Minimal Theory of Massive Gravity",
+      "summary": "We study axial perturbations with $\\ell\\geq2$ of the Schwarzschild solution on the self-accelerating branch of the Minimal Theory of Massive Gravity. The reduced equations couple a propagating tensor mode to an instantaneous sector, which requires a boundary condition at infinity in addition to horizon regularity and the radiative condition. We exclude the independent algebraic $r^{-\\ell}$ tail of the instantaneous field, construct the frequency-domain boundary problem and distinguish its quasinormal modes from spatially decaying quasi-bound states. We find that a Schwarzschild-connected quasinormal frequency can enter the upper half-plane on a spatially growing sheet without becoming a physical instability. In contrast, the growing quasi-bound states which we find on the retarded decaying branch have positive imaginary part, establishing linear mode instability of the specified exterior problem. Furthermore, their small-mass spectrum has a complex hydrogen-like parameter and a leading growth rate proportional to the cube of the tensor mass in horizon units. We derive the corresponding general-relativistic construction in Painlevé-Gullstrand coordinates and explain the singular nature of the quasi-bound-state limit. We discuss the implications of these instabilities for constraining the effective tensor mass using primordial and astrophysical black holes, taking into account both the growth timescale and the spatial extent of the unstable modes.",
+      "published": "2026-12-28T14:02:13Z",
+      "updated": "2026-12-28T14:02:13Z",
+      "authors": [
+        "Antonio De Felice",
+        "Shinji Mukohyama",
+        "Hugo Roussille"
+      ],
+      "categories": [
+        "gr-qc",
+        "astro-ph.CO",
+        "hep-th"
+      ],
+      "primary": "gr-qc",
+      "comment": "16+8 pages, 7 figures",
+      "url": "https://arxiv.org/abs/2612.44879",
+      "score": 19.47,
+      "group": "Physics"
+    },
+    {
+      "id": "2612.45173",
+      "title": "Minimum description length estimation for stochastic processes: resolvability on path space",
+      "summary": "We develop a unified minimum description length (MDL) framework for statistical estimation from a \\emph{single trajectory} of a stochastic process. Our starting point is a general oracle inequality whose risk is measured by the Rényi divergence of order one half, defined directly through the Hellinger affinity. Unlike classical information-domination approaches, the result requires only one assumption: the model penalty satisfies the Kraft inequality at level one half. The proof relies on a Kraft-weighted uniform Chernoff argument on path space and avoids the resubstitution fallacy that arises naturally for data-dependent likelihood estimators. The resulting theorem provides a common resolvability principle for a broad range of stochastic-process models. We derive explicit oracle inequalities for inhomogeneous Poisson processes, Cox processes, finite-state Markov chains and diffusion models. For each class, the associated Rényi geometry admits an explicit representation: an exact affinity identity for Poisson processes, its conditional counterpart for Cox processes, a Perron--Frobenius characterization for Markov chains, and a midpoint change-of-measure representation for diffusions. The framework further extends beyond countable model classes through hierarchical metric-entropy constructions, yielding adaptive estimators that attain minimax rates over Hölder classes without requiring prior knowledge of the underlying smoothness. Each closed-form identity is verified numerically. The algorithmic counterpart of the framework --- exact computation over the quantised classes, compression redundancy, consistent family selection and a full benchmark campaign --- is developed in a companion paper.",
+      "published": "2026-12-28T17:16:10Z",
+      "updated": "2026-12-28T17:16:10Z",
+      "authors": [
+        "Jocelyn Nembé"
+      ],
+      "categories": [
+        "math.ST"
+      ],
+      "primary": "math.ST",
+      "comment": "",
+      "url": "https://arxiv.org/abs/2612.45173",
+      "score": 28.74,
+      "group": "Math"
+    },
+    {
+      "id": "2612.45167",
+      "title": "Why Physics Did Not Prove the Riemann Hypothesis: Lessons from 2026. Research Outlook",
+      "summary": "The Riemann hypothesis was proved in November and December 2026 in three Lean developments. We ask how the techniques of these proofs can be used in physics, with two aims: the design of a second proof by physical arguments, in the style of the earlier attempts or along new lines, and the derivation of results in physics that need not be related to the hypothesis. We review the proofs and the attempts made from physics. As their authors and expositors describe them, the proofs work with auxiliary objects in the manner of Stepanov and Bombieri, and we separate six techniques in them: a one-sided target, Chebyshev's principle, divisibility, amplification, cost control and nondegeneracy. For the first aim we find that a Hilbert-Pólya operator exists once the hypothesis is known, so that a spectral proof needs an a priori positivity. This positivity is narrow: by a theorem of Connes and Kastoris the infimum of Weil's form on a range of scales of length $L$ is at most of the order of $\\exp(-4πe^{L})$, up to powers of $e^L$. A design along new lines needs physical sources of divisibility at the primes and of cost control, which we do not know. At present we find no second proof by physical arguments. For the second aim we identify arguments of physics that already use some of the techniques, in the conformal bootstrap, in the area law for spin chains and in topological phases, and we state four transfer problems. One result uses the new theorems: in the primon gas of a number field, a central zero of order $m_0$ of the zeta function moves the threshold of Alkan's invariant from $2$ to $2 + 8m_0$. Two appendices contain the exact part of the thermodynamic dictionary of arithmetic tensor geometry and no-go results for a class of Hamiltonians on the primon Fock space.",
+      "published": "2026-12-28T17:14:44Z",
+      "updated": "2026-12-28T17:14:44Z",
+      "authors": [
+        "E. Torrente-Lujan"
+      ],
+      "categories": [
+        "hep-th",
+        "math-ph",
+        "math.AG"
+      ],
+      "primary": "hep-th",
+      "comment": "",
+      "url": "https://arxiv.org/abs/2612.45167",
+      "score": 22.74,
+      "group": "Math"
+    },
+    {
+      "id": "2612.45123",
+      "title": "Sampling from the antiferromagnetic Potts model via masked diffusions and belief propagation",
+      "summary": "Masked diffusions provide a general scheme for sampling high-dimensional discrete distributions, using an oracle that approximates the conditional distribution of each coordinate given previously sampled coordinates. We apply this approach to the problem of sampling low-temperature configurations of the $q$-state antiferromagnetic Potts model on the sparse random graph $G\\sim \\mathcal{G}(N,γ/N)$. We use a finite-window oracle to approximate the conditional marginals, implemented via $O(1)$ iterations of belief propagation. This results in an algorithm with complexity $O(N)$. We prove that the algorithm succeeds with high probability if $γ\\le q(\\log q -c_1)$, and fails for $γ\\ge q(\\log q +c_2)$, for suitable ($q$-independent) constants $c_1,c_2$. Our proofs make use of general theorems from our companion paper (arXiv:2612.06473). These theorems establish that failure/success of masked diffusions (for a general class of Gibbs measures on random graphs) are asymptotically equivalent to reconstruction/non-reconstruction in an associated tree model, in which a fraction of the vertices is unmasked (`pinned'). This reconstruction phase transition can also be interpreted as divergence of a `point-to-set' correlation length. In particular, we establish that the threshold for masked diffusion is close to, but separated from, the tree `reconstruction/dynamical threshold' $γ_{r}(q)=q(\\log q+\\log\\log q+O(1))$, which is believed to coincide with the threshold for polynomial-time sampling.",
+      "published": "2026-12-28T16:39:06Z",
+      "updated": "2026-12-28T16:39:06Z",
+      "authors": [
+        "Brice Huang",
+        "Rupert Li",
+        "Andrea Montanari"
+      ],
+      "categories": [
+        "math.PR",
+        "stat.ML"
+      ],
+      "primary": "math.PR",
+      "comment": "64 pages; 5 pdf figures",
+      "url": "https://arxiv.org/abs/2612.45123",
+      "score": 21.19,
+      "group": "Math"
+    },
+    {
+      "id": "2612.44998",
+      "title": "Nonexistence of smooth stationary vacuum multi-black-hole configurations",
+      "summary": "In this note, we remove the assumption of the bifurcate surface connectedness from the uniqueness theorem of Huang--Li--Li--Zhu \\cite{HLLZ} for smooth, asymptotically flat, stationary vacuum black holes with non-degenerate horizons. With several black holes, there is a potential topological obstruction to the exactness of the closed two-form arising in the Einstein--Maxwell Harrison transformation. We avoid this obstruction by using an electric Harrison transformation of the Einstein--Maxwell--dilaton--axion system that preserves the stationary connection one-form. Our rigidity argument uses the positive mass theorem through Bray's mass-capacity inequality, with equality forced by the transformed field equations.",
+      "published": "2026-12-28T15:20:09Z",
+      "updated": "2026-12-28T15:20:09Z",
+      "authors": [
+        "Yishen Huang",
+        "Jiongyue Li",
+        "Junbin Li",
+        "Xi-Ping Zhu"
+      ],
+      "categories": [
+        "gr-qc",
+        "math-ph",
+        "math.AP",
+        "math.DG"
+      ],
+      "primary": "gr-qc",
+      "comment": "29 pages",
+      "url": "https://arxiv.org/abs/2612.44998",
+      "score": 21.08,
+      "group": "Math"
+    },
+    {
+      "id": "2612.44991",
+      "title": "Underdamped Mirror Langevin Algorithms",
+      "summary": "We study the iteration complexity of underdamped mirror Langevin sampling on convex domains with Hessian metrics. The underdamped mirror Langevin diffusion (UMLD) considered here specializes the interior Riemannian Langevin dynamics (Eberle and Lörler (2026) J. Funct. Anal., 291(9), 111605) to Hessian metrics. For Legendre mirrors with controlled metric variation and targets with positive lower relative curvature, we prove exponential convergence of the underdamped mirror Langevin diffusion and contraction of a randomized position chain. To implement UMLD in practice, we propose and study a novel discretization scheme, underdamped mirror Langevin algorithm (UMLA). In isometric coordinates, our UMLA integrates a piecewise affine potential exactly along each randomized trajectory without an acceptance test. At fixed dimension and relative condition number $κ=M/m$, UMLA reaches any fixed intrinsic Wasserstein tolerance in $\\mathcal O(\\logκ)$ iterations for five coupled families. For Gaussian, Beta and binary entropy targets, the mirror Langevin algorithm (MLA) with uniformly bounded deterministic scalar step sizes requires $Ω(κ)$ iterations at the same accuracy from the same initial laws. For Beta and binary entropy, UMLA reaches any sufficiently small fixed Euclidean tolerance in $\\mathcal O(1)$ iterations, while MLA requires $Ω(κ)$. In experiments on two-dimensional coupled targets, a $100$-dimensional Gaussian, the uniform law on a $100$-dimensional box and a $30$-dimensional Bayesian logistic regression posterior based on real data, UMLA reaches the empirical intrinsic and Euclidean transport tolerances in substantially fewer outer iterations than MLA. For the logistic regression posterior, the transport estimates use orthogonal projections.",
+      "published": "2026-12-28T15:12:32Z",
+      "updated": "2026-12-28T15:12:32Z",
+      "authors": [
+        "Xiaoyu Wang",
+        "Yingli Wang",
+        "Lingjiong Zhu"
+      ],
+      "categories": [
+        "stat.ML",
+        "cs.LG",
+        "math.PR"
+      ],
+      "primary": "stat.ML",
+      "comment": "80 figures, 8 figures",
+      "url": "https://arxiv.org/abs/2612.44991",
+      "score": 19.57,
+      "group": "Math"
+    },
+    {
+      "id": "2612.44673",
+      "title": "Hüsler--Reiss meet Black--Scholes",
+      "summary": "A Hüsler--Reiss distribution is uniquely determined within its family by its bivariate margins. We ask whether these margins also determine the joint distribution among all max-stable distributions with the same univariate margins. The answer depends on the geometry of the variogram. Represent its entries as squared Euclidean distances between points whose affine span has dimension $q\\ge1$. We show that the margins of order $q+1$ determine the joint distribution uniquely, whereas those of order $q$ leave infinitely many possibilities, even if all extremal coefficients are known. The uniqueness proof uses the connection between the Hüsler--Reiss distribution and the Black--Scholes formula for European call options. At unit forward price, integrating the excess of the undiscounted call price over intrinsic value with respect to log strike gives a relative entropy. For a Hüsler--Reiss pair it equals half the squared distance between the two points. This connection also leads to an identification problem in financial mathematics. For two assets, the prices of individual calls and exchange options at all strikes determine the joint distribution at maturity under the pricing measure if they agree with those of a one-factor Black--Scholes model. In contrast, if the Gaussian log returns in the reference model have a nonsingular covariance matrix, the same option prices do not even determine the price of a call on the maximum of the two assets. We also derive sharp bounds on stable tail dependence functions in terms of extremal coefficients and discuss their interpretation in statistical decision theory.",
+      "published": "2026-12-28T11:26:43Z",
+      "updated": "2026-12-28T11:26:43Z",
+      "authors": [
+        "Ilya Molchanov",
+        "Michael Schmutz"
+      ],
+      "categories": [
+        "math.PR",
+        "math.ST",
+        "q-fin.MF"
+      ],
+      "primary": "math.PR",
+      "comment": "30 pages",
+      "url": "https://arxiv.org/abs/2612.44673",
+      "score": 22.25,
+      "group": "Econ"
+    },
+    {
+      "id": "2612.44333",
+      "title": "QuantitativeFinance-Bench: Benchmarking AI Agents on Real-World Quantitative Finance Tasks",
+      "summary": "Evaluating language models on quantitative finance tasks is challenging because such tasks require simultaneous mathematical rigor, domain expertise, and data engineering in a single executable artifact. We introduce QuantitativeFinance-Bench (QF-Bench), an execution-grounded benchmark for the computational core of professional quantitative finance. We have four main contributions. First, we curate 86 practitioner-authored tasks spanning derivatives pricing, fixed income, credit, risk management, factor research, backtesting, microstructure, and financial NLP. Each task is executed in a network-isolated Docker container with real financial data. Second, we introduce a hierarchical verification framework with more than 3,300 assertions across 86 tasks. These assertions encode domain-specific checks, including no-arbitrage bounds, put-call parity, and convergence diagnostics that are not captured by generic code-level tests. Third, we define Finance-Zero, a non-agentic baseline for difficulty calibration, and introduce automated error attribution for Computation, Convention, and Mislabeling errors. Fourth, we evaluate 38 Finance-Zero base-model configurations and 9 production CLI-agent configurations, finding that the best system achieves 61.7% pass@1 while the single-call baseline reaches 42.6%. A run passes only when all required deliverables and verifier checkpoints succeed.",
+      "published": "2026-12-28T06:38:34Z",
+      "updated": "2026-12-28T06:38:34Z",
+      "authors": [
+        "Zeyu Cao",
+        "Jessica Zhao",
+        "Ke Bai",
+        "Zhikang Dong",
+        "Shaosai Huang",
+        "Xiangning Lin",
+        "Yizhuo He",
+        "Yunfei Zhang",
+        "Jingyi Jia",
+        "Pawel Polak",
+        "Raphael Douady",
+        "Boqin Yuan",
+        "Hanwen Xing",
+        "Julien Yu",
+        "Minxuan Hu",
+        "Xin Lan",
+        "Youting Wang",
+        "Ziheng Chen",
+        "Guanming Liu",
+        "Yang Zhao",
+        "Wentao Gao",
+        "Jacqueline J. Pang",
+        "Peixuan Liu",
+        "Rui Lu",
+        "Shenbo Xu",
+        "Mingjun Sun",
+        "Yinchen Wu",
+        "Xiangyi Li",
+        "Zhihao Ouyang"
+      ],
+      "categories": [
+        "cs.AI",
+        "q-fin.GN"
+      ],
+      "primary": "cs.AI",
+      "comment": "",
+      "url": "https://arxiv.org/abs/2612.44333",
+      "score": 23.35,
+      "group": "Econ"
+    },
+    {
+      "id": "2612.43874",
+      "title": "Multiplicity and Uniqueness of Nash Equilibria in Strategic Risk Sharing",
+      "summary": "Anthropelos and Kardaras (2017, Finance and Stochastics 21(3):815-865) left open whether Nash equilibria in CARA risk-sharing games are unique with three or more agents. On finite state spaces we classify: with at most three agents or at most two states the equilibrium is unique for all risk tolerances and beliefs, while with at least four agents and three states there are risk tolerances for which a nonempty open set of beliefs gives at least three equilibria. With three agents uniqueness holds on any probability space. With equal risk tolerances the equilibrium is unique for four agents; for five or more, uniqueness fails on finite state spaces with enough states. Uniqueness rests on positivity of the Jacobian determinant and a degree argument, for three agents with computer-assisted polynomial certificates; non-uniqueness rests on exact rational witnesses. Almost every belief with an equilibrium of negative index has an odd number, at least three, of equilibria. As belief disagreement is scaled up from zero, uniqueness cannot be lost before an equilibrium becomes degenerate.",
+      "published": "2026-12-27T18:55:33Z",
+      "updated": "2026-12-27T18:55:33Z",
+      "authors": [
+        "Sebastian Sonntag"
+      ],
+      "categories": [
+        "q-fin.MF",
+        "cs.GT",
+        "econ.TH"
+      ],
+      "primary": "q-fin.MF",
+      "comment": "36 pages. Classification of uniqueness on finite state spaces; uniqueness for three agents on general probability spaces and for four with equal risk tolerances; non-uniqueness for five or more equal-tolerance agents with enough states. Ancillary files: verification scripts. Lean 4: https://github.com/sebthedoc/risk-sharing-nonuniqueness (v1.4.0)",
+      "url": "https://arxiv.org/abs/2612.43874",
+      "score": 17.88,
+      "group": "Econ"
+    },
+    {
+      "id": "2612.43699",
+      "title": "Model-free fundamental theorems with European and American options",
+      "summary": "We establish a model-free fundamental theorem of asset pricing in finite discrete time for arbitrary families of European and American options with bounded continuous payoffs. Absence of weak arbitrage is equivalent to the existence of a nonnegative martingale $S$ on a probability space $(Ω,\\mathcal{F},(\\mathcal{F}_t),\\mathbb{P})$ satisfying $p^e=\\mathbb{E}_{\\mathbb{P}}[f^e(S)]$, $p^a=\\sup_τ\\mathbb{E}_{\\mathbb{P}}[g^a_τ(S)]$ simultaneously for all contracts. Here $f^e$ and $g^a$ denote discounted payoffs of European and American options, $p^e$ and $p^a$ the respective market prices, and the supremum runs over admissible stopping times. We also characterize which stock-price laws admit an information structure consistent with all quoted European and American prices. American option prices depend on both the stock-price law and the information available for exercise. We therefore work in the space of filtered processes, which allows both the probability space and the filtration to vary and makes optimal-stopping values continuous in the adapted topology. We first treat the case of finitely many options by a separation argument and then pass to arbitrary families by compactness in the adapted weak topology.",
+      "published": "2026-12-27T15:35:25Z",
+      "updated": "2026-12-27T15:35:25Z",
+      "authors": [
+        "Beatrice Acciaio",
+        "Mathias Beiglböck",
+        "Evgeny Kolosov",
+        "Gudmund Pammer"
+      ],
+      "categories": [
+        "q-fin.MF",
+        "math.PR"
+      ],
+      "primary": "q-fin.MF",
+      "comment": "16 pages",
+      "url": "https://arxiv.org/abs/2612.43699",
+      "score": 16.1,
+      "group": "Econ"
+    },
+    {
+      "id": "2612.43535",
+      "title": "What Backtests Cannot See",
+      "summary": "Can a backtest show whether indirect links in a financial network are worth trading? We prove a limit for comparisons of risk- and cost-adjusted performance. In a network model with quadratic trading costs, the signal-to-noise ratio of the comparison between a truncated signal and the full one is at most proportional to the square root of the utility lost by truncation. A sharp version covers every trading strategy and identifies the best experiment, a small position in the average state at the end of walks one edge longer than the truncation. The required sample grows geometrically with depth in either case. Coefficient tests of propagation and pricing do not have this problem. In a simulated weak network they detect the second edge in 98 percent of samples after five years. A backtest with known parameters detects it in 7 percent after fifty years. We study stocks, industries, crypto perpetuals, hourly data and stock volatility. Propagation is significant in seven of eight settings. In the seven return settings even the best experiment would need at least ten times the available data. Only in volatility is the second edge clearly priced. There the network improves one-day forecasts beyond a standard benchmark. A test fixed in advance confirms this in pooled data from six other markets, also beyond sector effects, although gains are small and not significant in every market. Return strategies built on the signals show no reliable profit after costs.",
+      "published": "2026-12-27T13:18:18Z",
+      "updated": "2026-12-27T13:18:18Z",
+      "authors": [
+        "Marcell Molnár"
+      ],
+      "categories": [
+        "stat.AP",
+        "q-fin.RM",
+        "q-fin.ST"
+      ],
+      "primary": "stat.AP",
+      "comment": "",
+      "url": "https://arxiv.org/abs/2612.43535",
+      "score": 14.41,
+      "group": "Econ"
+    },
+    {
+      "id": "2612.43316",
+      "title": "Who Watches the Trader? A Control Architecture and Factorial Simulation for LLM/Agentic AI Safety in Financial Decision-Making",
+      "summary": "LLM agents are moving from summarising markets to acting in them, so a manipulated or stale-data trading agent can create irreversible financial positions. We propose WATCHER, a seven-layer control architecture--Witness, Authorize, Throttle, Corroborate, Halt, Evaluate, Record--in which safety-critical controls are enforced outside the LLM in deterministic code. We define a factorial evaluation protocol crossing control configurations with clean, fake-headline injection, and stale-data-plus-volatility scenarios, and run it in a reproducible synthetic simulation (2,000 Monte Carlo paths per cell, 252 days each; no real LLM, market data, or capital). Controls are failure-mode specific: source corroboration cut injection-following from 100% to 30.7%, while limits and halts bounded damage. Full WATCHER reduced mean maximum drawdown under injection from 13.95% to 4.94% and daily 95% VaR from 1.51% to 0.59%, with a leverage-matched baseline showing composition adds value beyond deleveraging. Safety has a measurable price, mostly in upside: clean mean return 5.59% vs 11.76% unguarded, but Sharpe 0.92 vs 0.78. We argue this safety budget should be reported as a first-class result in financial agent evaluations.",
+      "published": "2026-12-27T07:19:10Z",
+      "updated": "2026-12-27T07:19:10Z",
+      "authors": [
+        "Naresh Tiwari"
+      ],
+      "categories": [
+        "cs.CY",
+        "cs.AI",
+        "q-fin.TR"
+      ],
+      "primary": "cs.CY",
+      "comment": "",
+      "url": "https://arxiv.org/abs/2612.43316",
+      "score": 16.91,
+      "group": "Econ"
+    },
+    {
+      "id": "2612.42836",
+      "title": "When Every Bank Falls at Once: Common Shocks, Training Seeds, and Graph Attention in Bank-Stock Panels",
+      "summary": "Attention weights in graph neural networks are increasingly read as monitoring signals, yet the events a monitor exists to catch, such as a market-wide fall, often reach every node at once. This paper characterises how additive graph attention responds to such common shocks. We show that the response is governed by a single scalar determined by the trained attention weights and the direction of the shock. Under an exact common shift, its sign fixes whether attention concentrates or flattens, for a shift of any size and for every Schur-concave measure of concentration, while the magnitude of the response depends in addition on how attention mass is distributed across the regimes of the activation. Because training can reach either sign at comparable loss, independently trained models with similar forecasting error can read the same shock in opposite directions. We further show that divergence-based readouts depend on their reference distribution and need not follow concentration, derive a bound under which the results survive shocks that are only approximately common, and establish a contraction result for layer normalisation that offers an explanation for the weakening of the mechanism in the later blocks of deep networks. Preregistered tests on server metrics and bank-stock panels support the sign rule in shallow models and locate its limits in deep ones. The analysis yields a diagnostic that is computed from the weights before deployment, and it motivates validating attention-based monitors across shock directions, training seeds and network blocks rather than by average accuracy alone.",
+      "published": "2026-12-26T14:25:57Z",
+      "updated": "2026-12-26T14:25:57Z",
+      "authors": [
+        "Alejandro Rodriguez Dominguez"
+      ],
+      "categories": [
+        "cs.LG",
+        "q-fin.RM"
+      ],
+      "primary": "cs.LG",
+      "comment": "29 pages, 11 tables, 4 figures",
+      "url": "https://arxiv.org/abs/2612.42836",
+      "score": 14.0,
+      "group": "Econ"
+    },
+    {
+      "id": "2612.42523",
+      "title": "A Survey of AI Agents in Financial Fraud Detection",
+      "summary": "Financial fraud detection requires institutions to assess risk, investigate suspicious activity, and adapt detection strategies as fraud patterns evolve. This survey examines how reinforcement learning agents and large language model (LLM) agents support these decisions. We propose a taxonomy that organizes 16 tasks across five domains, including transaction fraud, application and identity fraud, payment scams, merchant and seller fraud, and illicit fund flows. We identify two recurring mechanisms through which agents improve fraud detection and investigation. Within individual cases, agents use intermediate evidence to guide subsequent inquiries and interventions. Across cases, they use historical feedback to refine detection rules and optimize predictive models. We compare representative approaches against their respective baselines and examine commonly used benchmarks, labeling strategies, and evaluation metrics. Our analysis identifies reported improvements in detection accuracy, intervention timing, and investigative efficiency. However, evidence of their impact on actual financial losses remains limited. We discuss open research challenges in evaluating agent performance under realistic operational constraints.",
+      "published": "2026-12-26T04:08:52Z",
+      "updated": "2026-12-26T04:08:52Z",
+      "authors": [
+        "Nan Jiang",
+        "Yunbai Zhang",
+        "Yuhan Ren",
+        "Heze Ma"
+      ],
+      "categories": [
+        "q-fin.GN"
+      ],
+      "primary": "q-fin.GN",
+      "comment": "18 pages, 10 figures, 3 tables",
+      "url": "https://arxiv.org/abs/2612.42523",
+      "score": 23.64,
+      "group": "Econ"
+    },
+    {
+      "id": "2612.42477",
+      "title": "Minimising Portfolio Tail Risk via Extreme-Value Distributionally Robust Optimisation",
+      "summary": "We study the interplay between the nominal distribution and the Wasserstein radius in distributionally robust portfolio optimisation at extreme risk levels. Assuming that asset losses have heavy tails, we characterise how optimal portfolio allocations depend on the relative rates at which the tail probability and Wasserstein radius vanish. In particular, we identify a regime in which portfolio choice becomes asymptotically independent of the nominal distribution. We further show that misspecification of extremal dependence can lead to persistently suboptimal allocations even under oracle calibration of the radius. Motivated by these findings, we use extreme value theory to extrapolate the joint tail of asset losses and construct a nominal distribution tailored to the target risk level. The resulting portfolios are asymptotically optimal in relative terms, even when the expected number of observations in the target tail tends to zero. Under a second-order tail condition, we quantify the effects of extrapolation and robustification on portfolio choice and derive a central limit theorem that provides a statistical basis for data-driven calibration of the Wasserstein radius.",
+      "published": "2026-12-26T02:12:13Z",
+      "updated": "2026-12-26T02:12:13Z",
+      "authors": [
+        "Samarth Pardhi",
+        "Anand Deo"
+      ],
+      "categories": [
+        "q-fin.PM",
+        "math.OC",
+        "math.PR",
+        "q-fin.RM"
+      ],
+      "primary": "q-fin.PM",
+      "comment": "",
+      "url": "https://arxiv.org/abs/2612.42477",
+      "score": 12.98,
+      "group": "Econ"
+    },
+    {
+      "id": "2612.37911",
+      "title": "SHARP: Structured Hierarchical Agentic Reasoning for Corporate Bond Pricing",
+      "summary": "Corporate bond pricing is challenging due to wide variations in bond liquidity and high sensitivity to market volatility. We introduce a multi-agent LLM pipeline, SHARP, that adapts to a bond's liquidity and the prevailing market volatility in two ways: spatially, it routes through a hierarchy of pricing agents which look at trades from bonds in progressively broader cohorts, stopping when an agent's elicited confidence crosses a threshold; temporally, each agent selects its lookback window and time-decay profile based on trade density and market conditions. Each SHARP agent has the following features: a structured chain-of-thought (CoT) schema that forces it to declare numerical intermediates before committing to a final prediction, joint yield-spread predictions that provide a complementary reasoning signal, and inputs of past prediction errors that are used for online calibration. We evaluate SHARP on TRACE corporate bond trades from February to May 2026---all beyond the training cutoffs of LLMs that we use. SHARP generally outperforms LightGBM, Chronos-2, a single-agent CoT-LLM, and Last Trade across liquidity tiers and market regimes. Relative to Chronos-2 and the same-backbone CoT-LLM, the largest improvements occur for the least-liquid bonds; relative to LightGBM, the improvement is larger in the volatile period; and relative to Last Trade, SHARP has higher prediction coverage, especially for the least-liquid bonds. In addition to improved predictive accuracy and coverage, SHARP produces a trace of structured evidence, intermediate calculations, adjustments, and rationales underlying each prediction, enabling systematic analysis of the pricing process.",
+      "published": "2026-12-22T20:48:27Z",
+      "updated": "2026-12-22T20:48:27Z",
+      "authors": [
+        "Ni Ma",
+        "Chen-Tse Tsai",
+        "Yeu-Chern Harn",
+        "Chirag Gupta",
+        "Prabhanjan Kambadur",
+        "Ioana Baldini",
+        "David Rosenberg",
+        "Camilo Ortiz"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.MA",
+        "q-fin.CP",
+        "q-fin.PR"
+      ],
+      "primary": "cs.AI",
+      "comment": "",
+      "url": "https://arxiv.org/abs/2612.37911",
+      "score": 13.5,
+      "group": "Econ"
+    }
+  ]
+}

@@ -1,0 +1,228 @@
+{
+  "auto": true,
+  "autoReason": "模型调用失败: HTTP Error 500: Internal Server Error",
+  "headline": "arXiv 今日精选：自动摘要模式",
+  "overview": "今天选出 20 篇数学、理论物理与量化经济新投稿。中文精读模型本次未成功调用（模型调用失败: HTTP Error 500: Internal Server Error），这里仅保留原文标题与摘要要点，供快速浏览。",
+  "observations": [
+    "本篇为自动兜底版本，未经过模型润色；可稍后重新运行生成完整中文精读。"
+  ],
+  "papers": {
+    "2612.45188": {
+      "titleZh": "Complex Nature of Time-like Entanglement Entropy",
+      "why": "We clarify the quantum-information-theoretic meaning of the complex-valued time-like entanglement entropy (TEE).",
+      "points": [
+        "We clarify the quantum-information-theoretic meaning of the complex-valued time-like entanglement entropy (TEE).",
+        "For a subsystem $A$ at two times related by a unitary evolution, we prove that the imaginary part of TEE is bounded by the geometric mean of the initial and final entanglement negativities.",
+        "This bound is saturated when the unitary is local, implying that the imaginary part of TEE measures causal influence in the presence of quantum entanglement between $A$ and its complement $B$."
+      ],
+      "keywords": [
+        "hep-th"
+      ]
+    },
+    "2612.45167": {
+      "titleZh": "Why Physics Did Not Prove the Riemann Hypothesis: Lessons from 2026. Research Outlook",
+      "why": "The Riemann hypothesis was proved in November and December 2026 in three Lean developments.",
+      "points": [
+        "The Riemann hypothesis was proved in November and December 2026 in three Lean developments.",
+        "We ask how the techniques of these proofs can be used in physics, with two aims: the design of a second proof by physical arguments, in the style of the earlier attempts or along new lines, and the derivation of results in physics that need not be related to the hypothesis.",
+        "We review the proofs and the attempts made from physics."
+      ],
+      "keywords": [
+        "hep-th"
+      ]
+    },
+    "2612.44998": {
+      "titleZh": "Nonexistence of smooth stationary vacuum multi-black-hole configurations",
+      "why": "In this note, we remove the assumption of the bifurcate surface connectedness from the uniqueness theorem of Huang--Li--Li--Zhu \\cite{HLLZ} for smooth, asymptotically flat, stationary vacuum black holes with non-degenerate horizons.",
+      "points": [
+        "In this note, we remove the assumption of the bifurcate surface connectedness from the uniqueness theorem of Huang--Li--Li--Zhu \\cite{HLLZ} for smooth, asymptotically flat, stationary vacuum black holes with non-degenerate horizons.",
+        "With several black holes, there is a potential topological obstruction to the exactness of the closed two-form arising in the Einstein--Maxwell Harrison transformation.",
+        "We avoid this obstruction by using an electric Harrison transformation of the Einstein--Maxwell--dilaton--axion system that preserves the stationary connection one-form."
+      ],
+      "keywords": [
+        "gr-qc"
+      ]
+    },
+    "2612.44958": {
+      "titleZh": "Learning Fermion-to-Qubit Mappings with Stochastic Invertible Circuits",
+      "why": "The choice of fermion-to-qubit mapping can substantially affect the resources required to simulate a fermionic Hamiltonian on a quantum computer.",
+      "points": [
+        "The choice of fermion-to-qubit mapping can substantially affect the resources required to simulate a fermionic Hamiltonian on a quantum computer.",
+        "We formulate mapping design as a discrete learning problem in which the encoding is tailored to the Hamiltonian and the connectivity of the target device.",
+        "Starting from a reference encoding, we learn a probability distribution over finite-depth controlled-NOT (CNOT) circuits."
+      ],
+      "keywords": [
+        "quant-ph"
+      ]
+    },
+    "2612.44879": {
+      "titleZh": "Quasinormal modes and quasi-bound states of a Schwarzschild black hole in the Minimal Theory of Massive Gravity",
+      "why": "We study axial perturbations with $\\ell\\geq2$ of the Schwarzschild solution on the self-accelerating branch of the Minimal Theory of Massive Gravity.",
+      "points": [
+        "We study axial perturbations with $\\ell\\geq2$ of the Schwarzschild solution on the self-accelerating branch of the Minimal Theory of Massive Gravity.",
+        "The reduced equations couple a propagating tensor mode to an instantaneous sector, which requires a boundary condition at infinity in addition to horizon regularity and the radiative condition.",
+        "We exclude the independent algebraic $r^{-\\ell}$ tail of the instantaneous field, construct the frequency-domain boundary problem and distinguish its quasinormal modes from spatially decaying quasi-bound states."
+      ],
+      "keywords": [
+        "gr-qc"
+      ]
+    },
+    "2612.45173": {
+      "titleZh": "Minimum description length estimation for stochastic processes: resolvability on path space",
+      "why": "We develop a unified minimum description length (MDL) framework for statistical estimation from a \\emph{single trajectory} of a stochastic process.",
+      "points": [
+        "We develop a unified minimum description length (MDL) framework for statistical estimation from a \\emph{single trajectory} of a stochastic process.",
+        "Our starting point is a general oracle inequality whose risk is measured by the Rényi divergence of order one half, defined directly through the Hellinger affinity.",
+        "Unlike classical information-domination approaches, the result requires only one assumption: the model penalty satisfies the Kraft inequality at level one half."
+      ],
+      "keywords": [
+        "math.ST"
+      ]
+    },
+    "2612.45123": {
+      "titleZh": "Sampling from the antiferromagnetic Potts model via masked diffusions and belief propagation",
+      "why": "Masked diffusions provide a general scheme for sampling high-dimensional discrete distributions, using an oracle that approximates the conditional distribution of each coordinate given previously sampled coordinates.",
+      "points": [
+        "Masked diffusions provide a general scheme for sampling high-dimensional discrete distributions, using an oracle that approximates the conditional distribution of each coordinate given previously sampled coordinates.",
+        "We apply this approach to the problem of sampling low-temperature configurations of the $q$-state antiferromagnetic Potts model on the sparse random graph $G\\sim \\mathcal{G}(N,γ/N)$.",
+        "We use a finite-window oracle to approximate the conditional marginals, implemented via $O(1)$ iterations of belief propagation."
+      ],
+      "keywords": [
+        "math.PR"
+      ]
+    },
+    "2612.44991": {
+      "titleZh": "Underdamped Mirror Langevin Algorithms",
+      "why": "We study the iteration complexity of underdamped mirror Langevin sampling on convex domains with Hessian metrics.",
+      "points": [
+        "We study the iteration complexity of underdamped mirror Langevin sampling on convex domains with Hessian metrics.",
+        "The underdamped mirror Langevin diffusion (UMLD) considered here specializes the interior Riemannian Langevin dynamics (Eberle and Lörler (2026) J.",
+        "Funct."
+      ],
+      "keywords": [
+        "stat.ML"
+      ]
+    },
+    "2612.44673": {
+      "titleZh": "Hüsler--Reiss meet Black--Scholes",
+      "why": "A Hüsler--Reiss distribution is uniquely determined within its family by its bivariate margins.",
+      "points": [
+        "A Hüsler--Reiss distribution is uniquely determined within its family by its bivariate margins.",
+        "We ask whether these margins also determine the joint distribution among all max-stable distributions with the same univariate margins.",
+        "The answer depends on the geometry of the variogram."
+      ],
+      "keywords": [
+        "math.PR"
+      ]
+    },
+    "2612.44333": {
+      "titleZh": "QuantitativeFinance-Bench: Benchmarking AI Agents on Real-World Quantitative Finance Tasks",
+      "why": "Evaluating language models on quantitative finance tasks is challenging because such tasks require simultaneous mathematical rigor, domain expertise, and data engineering in a single executable artifact.",
+      "points": [
+        "Evaluating language models on quantitative finance tasks is challenging because such tasks require simultaneous mathematical rigor, domain expertise, and data engineering in a single executable artifact.",
+        "We introduce QuantitativeFinance-Bench (QF-Bench), an execution-grounded benchmark for the computational core of professional quantitative finance.",
+        "We have four main contributions."
+      ],
+      "keywords": [
+        "cs.AI"
+      ]
+    },
+    "2612.43874": {
+      "titleZh": "Multiplicity and Uniqueness of Nash Equilibria in Strategic Risk Sharing",
+      "why": "Anthropelos and Kardaras (2017, Finance and Stochastics 21(3):815-865) left open whether Nash equilibria in CARA risk-sharing games are unique with three or more agents.",
+      "points": [
+        "Anthropelos and Kardaras (2017, Finance and Stochastics 21(3):815-865) left open whether Nash equilibria in CARA risk-sharing games are unique with three or more agents.",
+        "On finite state spaces we classify: with at most three agents or at most two states the equilibrium is unique for all risk tolerances and beliefs, while with at least four agents and three states there are risk tolerances for which a nonempty open set of beliefs gives at least three equilibria.",
+        "With three agents uniqueness holds on any probability space."
+      ],
+      "keywords": [
+        "q-fin.MF"
+      ]
+    },
+    "2612.43699": {
+      "titleZh": "Model-free fundamental theorems with European and American options",
+      "why": "We establish a model-free fundamental theorem of asset pricing in finite discrete time for arbitrary families of European and American options with bounded continuous payoffs.",
+      "points": [
+        "We establish a model-free fundamental theorem of asset pricing in finite discrete time for arbitrary families of European and American options with bounded continuous payoffs.",
+        "Absence of weak arbitrage is equivalent to the existence of a nonnegative martingale $S$ on a probability space $(Ω,\\mathcal{F},(\\mathcal{F}_t),\\mathbb{P})$ satisfying $p^e=\\mathbb{E}_{\\mathbb{P}}[f^e(S)]$, $p^a=\\sup_τ\\mathbb{E}_{\\mathbb{P}}[g^a_τ(S)]$ simultaneously for all contracts.",
+        "Here $f^e$ and $g^a$ denote discounted payoffs of European and American options, $p^e$ and $p^a$ the respective market prices, and the supremum runs over admissible stopping times."
+      ],
+      "keywords": [
+        "q-fin.MF"
+      ]
+    },
+    "2612.43535": {
+      "titleZh": "What Backtests Cannot See",
+      "why": "Can a backtest show whether indirect links in a financial network are worth trading?",
+      "points": [
+        "Can a backtest show whether indirect links in a financial network are worth trading?",
+        "We prove a limit for comparisons of risk- and cost-adjusted performance.",
+        "In a network model with quadratic trading costs, the signal-to-noise ratio of the comparison between a truncated signal and the full one is at most proportional to the square root of the utility lost by truncation."
+      ],
+      "keywords": [
+        "stat.AP"
+      ]
+    },
+    "2612.43316": {
+      "titleZh": "Who Watches the Trader? A Control Architecture and Factorial Simulation for LLM/Agentic AI Safety in Financial Decision-Making",
+      "why": "LLM agents are moving from summarising markets to acting in them, so a manipulated or stale-data trading agent can create irreversible financial positions.",
+      "points": [
+        "LLM agents are moving from summarising markets to acting in them, so a manipulated or stale-data trading agent can create irreversible financial positions.",
+        "We propose WATCHER, a seven-layer control architecture--Witness, Authorize, Throttle, Corroborate, Halt, Evaluate, Record--in which safety-critical controls are enforced outside the LLM in deterministic code.",
+        "We define a factorial evaluation protocol crossing control configurations with clean, fake-headline injection, and stale-data-plus-volatility scenarios, and run it in a reproducible synthetic simulation (2,000 Monte Carlo paths per cell, 252 days each; no real LLM, market data, or capital)."
+      ],
+      "keywords": [
+        "cs.CY"
+      ]
+    },
+    "2612.42836": {
+      "titleZh": "When Every Bank Falls at Once: Common Shocks, Training Seeds, and Graph Attention in Bank-Stock Panels",
+      "why": "Attention weights in graph neural networks are increasingly read as monitoring signals, yet the events a monitor exists to catch, such as a market-wide fall, often reach every node at once.",
+      "points": [
+        "Attention weights in graph neural networks are increasingly read as monitoring signals, yet the events a monitor exists to catch, such as a market-wide fall, often reach every node at once.",
+        "This paper characterises how additive graph attention responds to such common shocks.",
+        "We show that the response is governed by a single scalar determined by the trained attention weights and the direction of the shock."
+      ],
+      "keywords": [
+        "cs.LG"
+      ]
+    },
+    "2612.42523": {
+      "titleZh": "A Survey of AI Agents in Financial Fraud Detection",
+      "why": "Financial fraud detection requires institutions to assess risk, investigate suspicious activity, and adapt detection strategies as fraud patterns evolve.",
+      "points": [
+        "Financial fraud detection requires institutions to assess risk, investigate suspicious activity, and adapt detection strategies as fraud patterns evolve.",
+        "This survey examines how reinforcement learning agents and large language model (LLM) agents support these decisions.",
+        "We propose a taxonomy that organizes 16 tasks across five domains, including transaction fraud, application and identity fraud, payment scams, merchant and seller fraud, and illicit fund flows."
+      ],
+      "keywords": [
+        "q-fin.GN"
+      ]
+    },
+    "2612.42477": {
+      "titleZh": "Minimising Portfolio Tail Risk via Extreme-Value Distributionally Robust Optimisation",
+      "why": "We study the interplay between the nominal distribution and the Wasserstein radius in distributionally robust portfolio optimisation at extreme risk levels.",
+      "points": [
+        "We study the interplay between the nominal distribution and the Wasserstein radius in distributionally robust portfolio optimisation at extreme risk levels.",
+        "Assuming that asset losses have heavy tails, we characterise how optimal portfolio allocations depend on the relative rates at which the tail probability and Wasserstein radius vanish.",
+        "In particular, we identify a regime in which portfolio choice becomes asymptotically independent of the nominal distribution."
+      ],
+      "keywords": [
+        "q-fin.PM"
+      ]
+    },
+    "2612.37911": {
+      "titleZh": "SHARP: Structured Hierarchical Agentic Reasoning for Corporate Bond Pricing",
+      "why": "Corporate bond pricing is challenging due to wide variations in bond liquidity and high sensitivity to market volatility.",
+      "points": [
+        "Corporate bond pricing is challenging due to wide variations in bond liquidity and high sensitivity to market volatility.",
+        "We introduce a multi-agent LLM pipeline, SHARP, that adapts to a bond's liquidity and the prevailing market volatility in two ways: spatially, it routes through a hierarchy of pricing agents which look at trades from bonds in progressively broader cohorts, stopping when an agent's elicited confidence crosses a threshold; temporally, each agent selects its lookback window and time-decay profile based on trade density and market conditions.",
+        "Each SHARP agent has the following features: a structured chain-of-thought (CoT) schema that forces it to declare numerical intermediates before committing to a final prediction, joint yield-spread predictions that provide a complementary reasoning signal, and inputs of past prediction errors that are used for online calibration."
+      ],
+      "keywords": [
+        "cs.AI"
+      ]
+    }
+  },
+  "date": "2026-12-29"
+}
