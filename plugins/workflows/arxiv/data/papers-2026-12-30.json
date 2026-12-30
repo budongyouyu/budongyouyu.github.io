@@ -1,0 +1,902 @@
+{
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-30T15:58:52",
+  "pool": 40,
+  "perGroup": 5,
+  "groups": {
+    "Math": [
+      {
+        "id": "2612.47159",
+        "title": "The generic splitting type and Terao's conjecture for arrangements of at most twenty lines",
+        "summary": "Let $\\mathcal A$ be an arrangement of $d$ distinct lines in the complex projective plane and let $T_{\\mathbb P^2}(-\\log\\mathcal A)$ be its bundle of logarithmic vector fields. We give a computer-assisted proof that, for $d\\le20$, the splitting type of this bundle on a general line depends only on the intersection lattice of $\\mathcal A$. This implies Terao's freeness conjecture for arrangements of at most twenty lines. The bound is optimal for a statement of this form, since there are two arrangements of $21$ lines with isomorphic lattices and generic splitting types $(9,11)$ and $(10,10)$. For any number of lines, it follows that the generic splitting type is determined by the lattice whenever the smaller generic exponent of one realization is at most eight, and that Terao's conjecture holds for free arrangements whose smaller exponent is at most nine. The proof starts from our theorem for at most eighteen lines. At nineteen lines, a counterexample would consist of two realizations of the same lattice with generic splitting types $(8,10)$ and $(9,9)$, and the first would carry a logarithmic vector field of degree eight whose scheme of zeros has length $ν=B-98$, where $B$ is the total weight of the lattice. Chern class computations give $ν\\ge1$, and Bogomolov-Sommese vanishing on the blow-up of the multiple points gives $ν\\le10$. Small defects $ν$ are excluded by an exhaustive enumeration of admissible lattices and exact algebraic tests of realizability, large multiplicities by the polar curve of a pencil, and the defects $ν=8,9,10$ by a local and global study of the residual quintic in the inflection divisor of the vector field. Twenty lines reduce to nineteen, because a discrepancy at twenty lines would persist after at least nineteen of the twenty deletions.",
+        "published": "2026-12-29T18:50:44Z",
+        "updated": "2026-12-29T18:50:44Z",
+        "authors": [
+          "Cristian Anghel",
+          "Rares Stan"
+        ],
+        "categories": [
+          "math.AG",
+          "math.CO"
+        ],
+        "primary": "math.AG",
+        "comment": "83 pages; the ancillary files contain the programs, certificates and transcripts (see anc/README.md)",
+        "url": "https://arxiv.org/abs/2612.47159",
+        "score": 21.41,
+        "group": "Math"
+      },
+      {
+        "id": "2612.47148",
+        "title": "Which Noise Levels Matter in Diffusion on Discrete Data? Learning and Sampling via Log-Sobolev Inequalities",
+        "summary": "Diffusion models denoise data across many noise levels. Which levels must be learned accurately, and how do errors at different levels affect generation? We answer both questions for discrete sequences satisfying a discrete log-Sobolev inequality (LSI) with constant $C$. When scores come from a single model law, we prove that Gaussian score error at one low level can be exponentially small while model and data remain far apart, whereas integrating it over a finite band controls the KL divergence at its lower end. Guaranteeing total variation control of the clean laws requires reaching the rounding scale, with variance inversely logarithmic in sequence length, while the upper end stops at the single-letter scale independently of length, with truncation cost linear in $C$. Under uniform replacement noise, we prove that any single sufficiently low level suffices. For reverse samplers with arbitrary scores, we prove that errors above a dimension-free scale receive decaying weights and that, at any fixed positive stopping level, uniformly bounded sampler-side errors add KL error at most logarithmic in $C$, uniformly over starting levels. The single-level exponent is sharp in high dimension; for bits, the band endpoints, truncation cost, and leading logarithmic KL constants are optimal. Our Gaussian bounds rest on a dimension-free Euclidean LSI for Gaussian convolutions of any sequence law with finite $C$. Although nontrivial discrete laws satisfy no Euclidean LSI and their support diameters can grow as the square root of sequence length, noise at the single-letter scale already couples the mixture. We prove this via a universal channel comparison: for every sequence law, Gaussian noise reveals no more in mean-squared estimation than uniform replacement noise at a matching level, reducing Euclidean entropy contraction to the discrete space.",
+        "published": "2026-12-29T18:44:15Z",
+        "updated": "2026-12-29T18:44:15Z",
+        "authors": [
+          "Yi Han",
+          "Hai-Xiao Wang"
+        ],
+        "categories": [
+          "stat.ML",
+          "cs.LG",
+          "math.PR",
+          "math.ST"
+        ],
+        "primary": "stat.ML",
+        "comment": "67 pages, 11 figures",
+        "url": "https://arxiv.org/abs/2612.47148",
+        "score": 21.4,
+        "group": "Math"
+      },
+      {
+        "id": "2612.47142",
+        "title": "Uniform functional inequalities, Wasserstein and entropic contraction for Langevin diffusion without global dissipativity",
+        "summary": "We study the overdamped Langevin diffusion on $\\mathbb{R}^d$ whose potential is uniformly semiconvex and whose drift need not be globally dissipative but is dissipative for sufficiently separated pairs of points. At every fixed positive temperature, we prove that its transition laws satisfy dimension-free Poincaré and log-Sobolev inequalities with constants uniform in time and starting point. A key ingredient of our proof is a coupling of the target Langevin diffusion with a reference Langevin diffusion driven by a strongly convex potential, under which the distance between the two processes remains uniformly bounded. Combining this coupling with quantitative comparisons of the target transition laws from different starting points, we transfer the uniform Poincaré and log-Sobolev inequalities from the reference diffusion to the target diffusion. Using a hypercontractivity estimate implied by the uniform log-Sobolev inequality, we establish exponentially decaying reverse transport inequalities for relative entropy and Rényi entropy of every order $α>1$ between transition laws, with quadratic dependence on the distance between initial points. We also show that the transition laws satisfy a uniform Gaussian-type isoperimetric inequality. Combining this inequality with the Rényi entropy estimates, we obtain an exponentially decaying $L^1$ gradient estimate for the Langevin semigroup. By Kuwada's duality, this yields exponential contraction in $W_p$ for every $1\\leq p\\leq\\infty$, with a common prefactor and rate independent of both $p$ and the dimension $d$.",
+        "published": "2026-12-29T18:41:57Z",
+        "updated": "2026-12-29T18:41:57Z",
+        "authors": [
+          "Yulong Lu"
+        ],
+        "categories": [
+          "math.PR",
+          "math.AP",
+          "math.FA"
+        ],
+        "primary": "math.PR",
+        "comment": "",
+        "url": "https://arxiv.org/abs/2612.47142",
+        "score": 22.89,
+        "group": "Math"
+      },
+      {
+        "id": "2612.47054",
+        "title": "An $n^{O(\\log\\log n)}$-Time Algorithm for Strongly Regular Graph Isomorphism",
+        "summary": "We propose a deterministic algorithm that decides isomorphism of strongly regular graphs on $n$ vertices in time $n^{O(\\log\\log n)}$. For isomorphic inputs it returns an isomorphism and generators of the automorphism group within the same bound. This improves on the $n^{O(\\log n)}$ running time obtained in our resolution of two conjectures of Babai (arXiv:2612.24914). Both structural bounds behind that algorithm are asymptotically tight. Binary symplectic graphs have $n^{Θ(\\log n)}$ automorphisms, and even rigid strongly regular graphs can have Weisfeiler-Leman dimension $Θ(\\log n)$. The new algorithm compares sets of vertices before determining how their individual members move. Its main structural tool is a Restriction-or-Linear-Structure dichotomy in the spirit of Babai's Split-or-Johnson. A local search either finds a set of blocks of intermediate size or partitions a large set of blocks into smaller classes whose labels move under a single linear map. A key step is to recognize equal differences from correlations among four columns of the adjacency matrix before the characteristic of the field is known. An idea from statistical mechanics helps bound the cost of the search. We sample two independent rows subject to the same observations and use their overlaps to bound the conditional entropy of the remaining word. To control the recursion on linear maps, we encode sparse sets of vectors by pairwise independent binary columns with a fixed tag. Each successive sparse comparison reduces the logarithm of the ambient space size by a fixed factor. For sparse graphs we either recover an incidence structure and apply the dichotomy to generated subsystems or use overlapping lists of neighbors to grow a large connected component in $O(\\log\\log n)$ rounds.",
+        "published": "2026-12-29T17:55:46Z",
+        "updated": "2026-12-29T17:55:46Z",
+        "authors": [
+          "Rana Dbouk",
+          "Joe Germany",
+          "Amer E. Mouawad",
+          "Sara Najem"
+        ],
+        "categories": [
+          "cs.DS",
+          "cs.CC",
+          "math.CO",
+          "math.GR"
+        ],
+        "primary": "cs.DS",
+        "comment": "273 pages. We are making this preliminary version of the manuscript available for dissemination and to invite feedback from the community. The introduction provides an overview of the main ideas and the structural insights underlying the improvement in the running time",
+        "url": "https://arxiv.org/abs/2612.47054",
+        "score": 21.33,
+        "group": "Math"
+      },
+      {
+        "id": "2612.47010",
+        "title": "Holograms of matrix configurations",
+        "summary": "We consider traceless Hermitian N by N matrices, one for each direction of space. Nine such matrices are the coordinates of N D0-branes in flat space. In linearised supergravity the multipoles of the static field outside their charge are traces of powers of the matrices contracted with complex null vectors. Those up to order N fix all others, and we call them the hologram. We prove that for four or more matrices the hologram determines a generic configuration up to complex conjugation and a change of basis. So it also fixes moments without a field of their own, such as the size, which for two or three D0-branes is minus nine times the lowest eigenvalue of the quadrupole. This is holography without quantum theory. The reason is geometric. For three or four generic matrices the hologram leaves out only the eigenvectors of the contracted matrices, which form a line bundle on the space of the eigenvalues. For three this space is a Riemann surface with handles, the bundle can change, and families share one hologram. For four it is simply connected, the bundle cannot change continuously, and only two bundles belong to matrices. In quantum theory a state of finite energy is spread over many configurations, each with its own hologram, and the exceptions, such as fuzzy spheres, have probability zero. In the BFSS model the hologram consists of half-BPS traces. We prove that at every finite N those of one instant fix every gauge-invariant function of the matrices that is even under complex conjugation, and that for SU(N) those of orders two and three generate all observables during an arbitrarily short time. The hologram belongs to the individual configurations, while a classical geometry, in the conjectured duality with gravity, belongs to the state as a whole.",
+        "published": "2026-12-29T17:38:46Z",
+        "updated": "2026-12-29T17:38:46Z",
+        "authors": [
+          "Michal Fabinger"
+        ],
+        "categories": [
+          "hep-th",
+          "math.AG"
+        ],
+        "primary": "hep-th",
+        "comment": "102 pages (37 pages of main text, 60 pages of appendices), 6 figures",
+        "url": "https://arxiv.org/abs/2612.47010",
+        "score": 27.31,
+        "group": "Math"
+      }
+    ],
+    "Physics": [
+      {
+        "id": "2612.47010",
+        "title": "Holograms of matrix configurations",
+        "summary": "We consider traceless Hermitian N by N matrices, one for each direction of space. Nine such matrices are the coordinates of N D0-branes in flat space. In linearised supergravity the multipoles of the static field outside their charge are traces of powers of the matrices contracted with complex null vectors. Those up to order N fix all others, and we call them the hologram. We prove that for four or more matrices the hologram determines a generic configuration up to complex conjugation and a change of basis. So it also fixes moments without a field of their own, such as the size, which for two or three D0-branes is minus nine times the lowest eigenvalue of the quadrupole. This is holography without quantum theory. The reason is geometric. For three or four generic matrices the hologram leaves out only the eigenvectors of the contracted matrices, which form a line bundle on the space of the eigenvalues. For three this space is a Riemann surface with handles, the bundle can change, and families share one hologram. For four it is simply connected, the bundle cannot change continuously, and only two bundles belong to matrices. In quantum theory a state of finite energy is spread over many configurations, each with its own hologram, and the exceptions, such as fuzzy spheres, have probability zero. In the BFSS model the hologram consists of half-BPS traces. We prove that at every finite N those of one instant fix every gauge-invariant function of the matrices that is even under complex conjugation, and that for SU(N) those of orders two and three generate all observables during an arbitrarily short time. The hologram belongs to the individual configurations, while a classical geometry, in the conjectured duality with gravity, belongs to the state as a whole.",
+        "published": "2026-12-29T17:38:46Z",
+        "updated": "2026-12-29T17:38:46Z",
+        "authors": [
+          "Michal Fabinger"
+        ],
+        "categories": [
+          "hep-th",
+          "math.AG"
+        ],
+        "primary": "hep-th",
+        "comment": "102 pages (37 pages of main text, 60 pages of appendices), 6 figures",
+        "url": "https://arxiv.org/abs/2612.47010",
+        "score": 27.31,
+        "group": "Physics"
+      },
+      {
+        "id": "2612.46995",
+        "title": "Quantum polarization in the full natural regime",
+        "summary": "The complexity class Quantum Statistical Zero-Knowledge ($\\sf QSZK$) consists of promise problems that admit quantum interactive proof systems with the statistical zero-knowledge property, where closeness is measured by the trace distance. The Quantum State Distinguishability Problem (QSD), introduced by Watrous (FOCS 2002), is thus widely regarded as the canonical $\\sf QSZK$-complete problem. For more than two decades, the $\\sf QSZK$ containment for ${\\rm QSD}[a,b]$ in the constant-parameter regime was known only for $a^2>b$. Very recently, this containment was strengthened to cover the natural regime $a>b$ in Hu and Liu (STACS 2027, to appear), and the same approach automatically extends to the shrinking gaps $a(n)-b(n)\\geq 1/O(\\log{n})$. In this work, we establish that ${\\rm QSD}[a,b]$ is in $\\sf QSZK$ throughout the full natural regime, where $a(n)-b(n)\\geq 1/{\\rm poly}(n)$. To this end, we give a Karp reduction to the Quantum Entropy Difference Problem (QED), introduced by Ben-Aroya, Schwartz, and Ta-Shma (ToC, 2010). Our approach connects both sides of the reduction via log-determinants: Coulson's integral formula yields a positive combination of log-determinants approximating the trace distance, while the directional derivative of the von Neumann entropy recovers a log-determinant for QED. Combining quantum decoupling for dimension scaling with a Schur complement, we approximately implement each log-determinant as a QED instance.",
+        "published": "2026-12-29T17:26:17Z",
+        "updated": "2026-12-29T17:26:17Z",
+        "authors": [
+          "Yupan Liu"
+        ],
+        "categories": [
+          "quant-ph",
+          "cs.CC",
+          "cs.CR"
+        ],
+        "primary": "quant-ph",
+        "comment": "20 pages, 2 figures, 2 tables",
+        "url": "https://arxiv.org/abs/2612.46995",
+        "score": 25.79,
+        "group": "Physics"
+      },
+      {
+        "id": "2612.46981",
+        "title": "On Parameterized Families of Critical Lattice Systems",
+        "summary": "The topological classification of parameterized families of Hamiltonians has so far been studied mainly in gapped quantum systems, where their nontriviality can be detected by Berry phases and their many-body generalization, higher Berry phases. In this work, we extend this perspective to critical systems and construct topologically nontrivial families of gapless Hamiltonians with a fixed infrared conformal field theory. Our construction starts from a critical lattice model with a continuous onsite symmetry $G$. Using symmetry interpolation, we construct a $ΣG$-parameterized family of critical Hamiltonians. We then introduce a spatial texture along the suspension direction, which converts the bulk family into a $G$-parameterized family of conformal defects in the infrared theory. To diagnose the topology of the original bulk family, we define higher Berry phases for the family of conformal defects as a natural generalization of the higher Berry phase for conformal boundary conditions. A nontrivial higher Berry invariant provides a diagnostic of the nontriviality of the original gapless family. We first present a prototypical example of a family of gapless systems based on the critical Ising model and explain its nontriviality in terms of a defect pumping phenomenon. We then illustrate general framework with the antiferromagnetic Heisenberg spin chain, for which symmetry interpolation produces an $S^{4}$-family whose infrared theory is the $SU(2)_1$ WZW model. We explicitly construct the corresponding $SU(2)$-family of conformal defects and show that its higher Berry phase is nontrivial. Our results provide a framework for probing the topology of gapless families through the topological data carried by their infrared defects.",
+        "published": "2026-12-29T17:14:53Z",
+        "updated": "2026-12-29T17:14:53Z",
+        "authors": [
+          "Shuhei Ohyama",
+          "Akira Furusaki"
+        ],
+        "categories": [
+          "cond-mat.str-el",
+          "hep-th",
+          "quant-ph"
+        ],
+        "primary": "cond-mat.str-el",
+        "comment": "41 pages, 7 figures",
+        "url": "https://arxiv.org/abs/2612.46981",
+        "score": 22.77,
+        "group": "Physics"
+      },
+      {
+        "id": "2612.46943",
+        "title": "The sine-Gordon model at fixed dimensionless temperature and the sign-switching $Λ_{\\rm s}$ cosmology",
+        "summary": "Motivated by observational data, the standard model of cosmology had been extended recently by a sign switching cosmological constant $Λ_s$. A way to understand such approach was provided by a thermal Renormalization Group (RG) approach for asymptotically safe quantum gravity. In this work we test this thermal RG method on the two-dimensional sine-Gordon (SG) model with the goal of exploring the analogy with the $Λ_{\\rm s}$ cosmology. It is well know that at zero-temperature the SG model undergoes a topological (quantum) phase transition and that at fixed, finite temperature -- where the time-like dimension is compactified forming a circle with a radius $R = 1/T$ in natural units -- due to the Mermin-Wagner-Coleman theorem the model does not have a phase transition. We show that if the radius is not kept constant but scales with the momentum $k$ over the thermal RG flow, by fixing the dimensionless temperature $τ= T/k$ the SG model has a phase transition. We draw an analogy between the two phases of the SG model and the asymptotically safe quantum gravity with a sign change of the cosmological constant. The analogy is further discussed in its similarities and differences.",
+        "published": "2026-12-29T16:59:20Z",
+        "updated": "2026-12-29T16:59:20Z",
+        "authors": [
+          "I. G. Márián",
+          "E. N. Nyergesy",
+          "J. J. Flórez Rodas",
+          "A. Trombettoni",
+          "I. Nándori"
+        ],
+        "categories": [
+          "gr-qc",
+          "hep-th"
+        ],
+        "primary": "gr-qc",
+        "comment": "13 pages, 11 figures",
+        "url": "https://arxiv.org/abs/2612.46943",
+        "score": 21.25,
+        "group": "Physics"
+      },
+      {
+        "id": "2612.46847",
+        "title": "Exact Dynamical Hall Response of a Quantum-Simulated Yang Monopole",
+        "summary": "A Yang monopole in five-dimensional parameter space is a point singularity of a non-Abelian SU(2) Berry gauge field, characterized by a quantized second Chern number. Its curvature can be probed by the dynamical Hall response, as proposed theoretically by Kolodrubetz [Phys. Rev. Lett. 117, 015301 (2016)] and demonstrated experimentally in a four-level atomic quantum simulator by Sugawa et al. [Science 360, 1429 (2018)]. These two protocols, however, differ. In the theoretical instantaneous-eigenstate protocol, one prepares an instantaneous eigenstate and turns on the parameter sweep smoothly. The local transverse force then yields the Berry curvature in linear response. In the experimental time-evolved-state protocol, one prepares a polarized state, abruptly starts a constant-rate sweep, and averages the resulting oscillatory force over the sweep. In this work, we derive the exact dynamical Hall response for uniform circular sweeps at constant gap. On a great circle, the two protocols agree in the linear-response limit, and a single calibration factor enables exact reconstruction of three noncommuting non-Abelian Berry curvature matrices beyond linear response. We also derive distinct scaling laws for the estimated second Chern number as detuning shifts the Yang monopole relative to the four-sphere and drives a topological transition. This exact solution shows how dynamical Hall measurements can probe non-Abelian quantum geometry within and beyond linear response, offering an analysis method to extract geometric and topological quantities via quantum dynamics.",
+        "published": "2026-12-29T15:58:50Z",
+        "updated": "2026-12-29T15:58:50Z",
+        "authors": [
+          "Zhenyu Cai",
+          "Jinlong Yu"
+        ],
+        "categories": [
+          "cond-mat.quant-gas",
+          "quant-ph"
+        ],
+        "primary": "cond-mat.quant-gas",
+        "comment": "16 pages, 7 figures",
+        "url": "https://arxiv.org/abs/2612.46847",
+        "score": 21.17,
+        "group": "Physics"
+      }
+    ],
+    "Econ": [
+      {
+        "id": "2612.47177",
+        "title": "Stochastic control without dynamic programming: direct optimization over combinations of path features",
+        "summary": "Many control and reinforcement learning problems aim to steer a state $X$ along an optimal trajectory, and requiring $X$ to follow a Markovian stochastic differential equation is only one way to do so. Instead, we parameterize the state $X$ via a bounded linear operator acting on controls that weight exogenous, possibly non-Markovian features chosen offline. This formulation covers Volterra integral and signature features. When the nested operator ranges are dense in a prescribed closed subspace of $\\overline{\\mathcal{H}}_T^2(\\mathbb{R}^{d})$ - the space of $\\mathbb{R}^{d}$-valued square-integrable progressively measurable processes on $[0,T]$ (including the full space) - our formulation asymptotically achieves the minimal expected running and terminal cost for convex, coercive losses on that subspace. By contrast, for quadratic tracking starting away from an attainable constant target, a controlled diffusion in a family sharing a common drift-diffusion domination condition suffer a strict gap even when optimizing the drift and diffusion coefficients over the family. For smooth convex running and terminal costs, our formulation makes the state linear in the control and the objective convex; at fixed resolution, exact forward-backward splitting achieves $\\varepsilon>0$ objective accuracy in $\\mathcal{O}(\\varepsilon^{-1})$ iterations (and geometric convergence under a strongly convex penalty) without dynamic programming. We numerically evaluate our framework on a flat linear-quadratic problem which admits a closed-form solution, and on a signal-adaptive liquidation problem in mathematical finance, comparing against an approximate dynamic programming benchmark.",
+        "published": "2026-12-29T18:56:14Z",
+        "updated": "2026-12-29T18:56:14Z",
+        "authors": [
+          "Anastasis Kratsios",
+          "Chong Liu",
+          "Giulia Livieri",
+          "Philipp Schmocker"
+        ],
+        "categories": [
+          "math.OC",
+          "q-fin.MF"
+        ],
+        "primary": "math.OC",
+        "comment": "42 pages, 2 figures, 1 table",
+        "url": "https://arxiv.org/abs/2612.47177",
+        "score": 24.41,
+        "group": "Econ"
+      },
+      {
+        "id": "2612.47039",
+        "title": "TickSSM 4: Bounded-Drive Oscillatory State Space Models for Full Limit Order Book Microstructure Forecasting",
+        "summary": "Trade-only continuous-time state space models (SSMs) offer O(1) streaming memory on irregular financial streams but miss multi-level limit order book (LOB) liquidity, oscillatory order-flow dynamics, bounded unseen-asset stability, and spread-crossing execution realism. We introduce TickSSM 4, a compact L2+trade model family (Nano 178.6K, Micro 389.0K, and Base 1.43M requiring 11.4 to 72.0 KB of O(1) FP32 state), built around four components: a scale-invariant 10-level L2 + book-delta (ΔB_t) spatial encoder; a Bounded-Drive Oscillatory ZOH block pairing real exponential and 2x2 damped rotary complex modes under a convex tanh drive that provably guarantees |s_t^{(r)}| <= 1 and ||z_t^{(c)}||_2 <= \\sqrt{2} (cutting unseen-asset peak state norm 10.1x from 9.63 to 0.96); a residual hybrid GRU with exact Log-HAR anchoring; and an execution-aware multi-horizon head accelerated by fused FP32 Triton kernels (21x to 52x faster than PyTorch loops, 0.00 carry error). On 3.53M Near-OOT events (Jun 2025, unseen DOGE/XRP), all three tiers beat HAR-L2, 74-feature LightGBM-L2 (+670.8 bps), Ridge-L2, frozen 3.54M TickSSM 3 (-554.7 bps), and matched DeepLOB-GRU (+782.0 bps) on 60s net-of-spread PnL, reaching +1,015.0 bps (Base) and +992.1 bps (Nano INT8). Under 4 to 6 month Far-OOT stress (8.37M events, unseen SUI/AVAX), every baseline turns negative (-398 to -813 bps) while TickSSM 4 Base INT8 stays profitable (+344.4 bps, QLIKE 0.210). On 21-month OOT 60-day SUIUSDT, Base achieves +0.816 pooled VolIC and 0.346 QLIKE (3.42x lower than TickSSM 3).",
+        "published": "2026-12-29T17:49:21Z",
+        "updated": "2026-12-29T17:49:21Z",
+        "authors": [
+          "Anubhav Pandey"
+        ],
+        "categories": [
+          "q-fin.TR",
+          "cs.AI",
+          "cs.LG",
+          "q-fin.RM"
+        ],
+        "primary": "q-fin.TR",
+        "comment": "17 pages, 7 figures, 7 tables. Code: https://github.com/koderAP/tickssm-4 ; Models: https://huggingface.co/collections/koderAP/tickssm-4",
+        "url": "https://arxiv.org/abs/2612.47039",
+        "score": 15.32,
+        "group": "Econ"
+      },
+      {
+        "id": "2612.46667",
+        "title": "CompanySim: Beyond Industry Taxonomies with Open Embeddings for Comparable-Company Retrieval",
+        "summary": "Industry codes miss most economically comparable companies: in US SEC filings, 66.5% of board-selected compensation peers and 56.4% of M&A fairness-opinion peers cross four-digit SIC boundaries. We introduce CompanySim, an open-weight 8B embedding model for comparable-company retrieval trained solely on public data: compensation peers, short and long company descriptions in English and German, and industry classifications. Fine-tuning on industry codes alone triggers what we call the Taxonomy Trap: classification rises, but cross-industry peer retrieval, German-English transfer, and market alignment fall below the base model. Joint training across all signals avoids this trade-off. On held-out US firms, CompanySim lifts compensation-peer NDCG@10 from 21.9% to 35.5% and beats Hoberg-Phillips ETNIC-3 and OpenAI's text-embedding-3-large on audited M&A peers, factor-adjusted return comovement, institutional co-holdings, and cross-sectional EV/Sales explanatory power. These retrospective market gains persist when peer labels are restricted to pre-2021 filings. Outside static public-filing networks, CompanySim generalizes to peer recovery and return comovement for post-2020 US IPOs and to German-language descriptions of private equity portfolio companies.",
+        "published": "2026-12-29T14:21:36Z",
+        "updated": "2026-12-29T14:21:36Z",
+        "authors": [
+          "Sebastian Erhardt"
+        ],
+        "categories": [
+          "cs.IR",
+          "cs.CL",
+          "q-fin.CP",
+          "q-fin.GN"
+        ],
+        "primary": "cs.IR",
+        "comment": "29 pages (19 pages main text, 3 pages references, 7 pages appendix), 8 figures, 17 tables",
+        "url": "https://arxiv.org/abs/2612.46667",
+        "score": 15.03,
+        "group": "Econ"
+      },
+      {
+        "id": "2612.46405",
+        "title": "Evaluation of post hoc explanations: fusing fidelity, explainability and robustness",
+        "summary": "Post hoc explanation methods are usually compared on a single criterion that needs no ground truth, yet the method that looks best on one criterion is often not the best on another. We propose a multi-criteria evaluation that measures fidelity to the true explanation, explainability and robustness on one rank-based scale, as areas under rank graduation curves (AURGA, AURGE and AURGR), and compares all weightings of the three criteria with a mean-variance efficient frontier, as in Markowitz portfolio theory. The frontier shows, for any weighting a user may choose, which methods are worth considering and which are dominated, and a known truth shows what the truth-free criteria actually reward. We apply the approach to credit scoring, a high-risk use under the EU AI Act. Simulated loan portfolios with correlated predictors, look-alike features, nonlinear effects and interactions provide exact explanations; six models, from scorecards to gradient boosting and a neural network, are explained by seven methods: interventional and conditional SHAP, KernelSHAP, LIME, permutation importance, Shapley-Lorenz values and Rank Graduation Explainability. The three criteria are only weakly related, and the method that is best on one of them is best on their equally weighted combination in only 19-50% of cases. Interventional SHAP is the most faithful method and is efficient when fidelity weighs most; explainability favours methods that concentrate importance on few variables, more than the true explanation does; LIME is the most robust and is efficient for 75% of the weightings; KernelSHAP is never efficient. These conclusions hold for noise of 0.2 to 5 standard deviations. On public credit-card data, LIME and Shapley-Lorenz values lead the truth-free frontier. Explanation methods should be benchmarked on all criteria together, with fidelity to a known truth among them.",
+        "published": "2026-12-29T11:16:49Z",
+        "updated": "2026-12-29T11:16:49Z",
+        "authors": [
+          "Mehdi Borjkhani",
+          "Hadi Borjkhani",
+          "Paolo Giudici"
+        ],
+        "categories": [
+          "stat.ML",
+          "cs.LG",
+          "q-fin.RM"
+        ],
+        "primary": "stat.ML",
+        "comment": "31 pages, 13 figures, 5 tables",
+        "url": "https://arxiv.org/abs/2612.46405",
+        "score": 19.27,
+        "group": "Econ"
+      },
+      {
+        "id": "2612.45911",
+        "title": "Real Returns, Misleading Lessons: Experience Mirage in Financial LLM Agents",
+        "summary": "We identify experience mirage in financial large language model (LLM) agents: even real trading experiences can provide unreliable or harmful guidance. Combining statistical analyses with controlled interventions, our multi-year evaluations across six memory methods, three LLMs, and three market datasets show that this problem arises during both memory formation and memory reuse. During memory formation, trading returns reflect both market movements and trading actions. Agents may remember a profitable rebalance as a success even when it earned less than leaving holdings unchanged. During memory reuse, a lesson from a trade that outperformed its reference can lower the next decision's net return, even when the agent sees current market conditions and past reuse outcomes. Controlled experiments show that models can accurately select useful experiences when the rules for applying them are clear or can be learned from sufficient examples. In real markets, however, models still struggle to identify which experiences benefit current decisions, even when they state the conditions for reuse and check whether the current context matches. Stronger reasoning also does not consistently improve returns: it sometimes avoids harmful choices but can reduce returns by missing more profitable opportunities. Reliable financial memory requires correctly evaluating past actions and judging whether their lessons apply to current decisions. Our source code is available at https://github.com/AgenticFinLab/Experience-Mirage .",
+        "published": "2026-12-29T04:27:27Z",
+        "updated": "2026-12-29T04:27:27Z",
+        "authors": [
+          "Yuxuan Zhao",
+          "Sijia Chen"
+        ],
+        "categories": [
+          "cs.AI",
+          "q-fin.PM"
+        ],
+        "primary": "cs.AI",
+        "comment": "39 pages, 15 figures. Code and experimental results are available at https://github.com/AgenticFinLab/Experience-Mirage",
+        "url": "https://arxiv.org/abs/2612.45911",
+        "score": 26.21,
+        "group": "Econ"
+      },
+      {
+        "id": "2612.44938",
+        "title": "Émery generative adversarial networks",
+        "summary": "We develop a generative adversarial framework for approximating semimartingales in the Émery topology using parametrized families of generators and discriminators defined in terms of neural networks. To characterize the resulting optimization problem, we construct two families of metrics inducing the Émery topology, one of which is based solely on terminal values of stochastic integrals. We show that the supremum defining each metric may be taken over the same countable family of elementary predictable discriminators with coefficients represented by feedforward neural networks. For any driving semimartingale, we use such networks to construct a dense sequence of generators in the corresponding space of stochastic integrals. Under additional assumptions on the driving semimartingale, we identify a linear projection onto this space that is simultaneously optimal for all the metrics considered and characterize the irreducible approximation error via the total variation of the difference between a semimartingale and its projection. Furthermore, we derive disintegration formulas expressing distances and optimal approximation errors under initial enlargement of the filtration as averages of their conditional counterparts. Numerical experiments with a stochastic volatility model illustrate how the approximation error depends on the information available to the generators and on the underlying filtration.",
+        "published": "2026-12-28T14:42:01Z",
+        "updated": "2026-12-28T14:42:01Z",
+        "authors": [
+          "Aleksandar Arandjelović"
+        ],
+        "categories": [
+          "math.PR",
+          "q-fin.MF",
+          "stat.ML"
+        ],
+        "primary": "math.PR",
+        "comment": "",
+        "url": "https://arxiv.org/abs/2612.44938",
+        "score": 20.56,
+        "group": "Econ"
+      },
+      {
+        "id": "2612.44673",
+        "title": "Hüsler--Reiss meet Black--Scholes",
+        "summary": "A Hüsler--Reiss distribution is uniquely determined within its family by its bivariate margins. We ask whether these margins also determine the joint distribution among all max-stable distributions with the same univariate margins. The answer depends on the geometry of the variogram. Represent its entries as squared Euclidean distances between points whose affine span has dimension $q\\ge1$. We show that the margins of order $q+1$ determine the joint distribution uniquely, whereas those of order $q$ leave infinitely many possibilities, even if all extremal coefficients are known. The uniqueness proof uses the connection between the Hüsler--Reiss distribution and the Black--Scholes formula for European call options. At unit forward price, integrating the excess of the undiscounted call price over intrinsic value with respect to log strike gives a relative entropy. For a Hüsler--Reiss pair it equals half the squared distance between the two points. This connection also leads to an identification problem in financial mathematics. For two assets, the prices of individual calls and exchange options at all strikes determine the joint distribution at maturity under the pricing measure if they agree with those of a one-factor Black--Scholes model. In contrast, if the Gaussian log returns in the reference model have a nonsingular covariance matrix, the same option prices do not even determine the price of a call on the maximum of the two assets. We also derive sharp bounds on stable tail dependence functions in terms of extremal coefficients and discuss their interpretation in statistical decision theory.",
+        "published": "2026-12-28T11:26:43Z",
+        "updated": "2026-12-28T11:26:43Z",
+        "authors": [
+          "Ilya Molchanov",
+          "Michael Schmutz"
+        ],
+        "categories": [
+          "math.PR",
+          "math.ST",
+          "q-fin.MF"
+        ],
+        "primary": "math.PR",
+        "comment": "30 pages",
+        "url": "https://arxiv.org/abs/2612.44673",
+        "score": 20.29,
+        "group": "Econ"
+      },
+      {
+        "id": "2612.44333",
+        "title": "QuantitativeFinance-Bench: Benchmarking AI Agents on Real-World Quantitative Finance Tasks",
+        "summary": "Evaluating language models on quantitative finance tasks is challenging because such tasks require simultaneous mathematical rigor, domain expertise, and data engineering in a single executable artifact. We introduce QuantitativeFinance-Bench (QF-Bench), an execution-grounded benchmark for the computational core of professional quantitative finance. We have four main contributions. First, we curate 86 practitioner-authored tasks spanning derivatives pricing, fixed income, credit, risk management, factor research, backtesting, microstructure, and financial NLP. Each task is executed in a network-isolated Docker container with real financial data. Second, we introduce a hierarchical verification framework with more than 3,300 assertions across 86 tasks. These assertions encode domain-specific checks, including no-arbitrage bounds, put-call parity, and convergence diagnostics that are not captured by generic code-level tests. Third, we define Finance-Zero, a non-agentic baseline for difficulty calibration, and introduce automated error attribution for Computation, Convention, and Mislabeling errors. Fourth, we evaluate 38 Finance-Zero base-model configurations and 9 production CLI-agent configurations, finding that the best system achieves 61.7% pass@1 while the single-call baseline reaches 42.6%. A run passes only when all required deliverables and verifier checkpoints succeed.",
+        "published": "2026-12-28T06:38:34Z",
+        "updated": "2026-12-28T06:38:34Z",
+        "authors": [
+          "Zeyu Cao",
+          "Jessica Zhao",
+          "Ke Bai",
+          "Zhikang Dong",
+          "Shaosai Huang",
+          "Xiangning Lin",
+          "Yizhuo He",
+          "Yunfei Zhang",
+          "Jingyi Jia",
+          "Pawel Polak",
+          "Raphael Douady",
+          "Boqin Yuan",
+          "Hanwen Xing",
+          "Julien Yu",
+          "Minxuan Hu",
+          "Xin Lan",
+          "Youting Wang",
+          "Ziheng Chen",
+          "Guanming Liu",
+          "Yang Zhao",
+          "Wentao Gao",
+          "Jacqueline J. Pang",
+          "Peixuan Liu",
+          "Rui Lu",
+          "Shenbo Xu",
+          "Mingjun Sun",
+          "Yinchen Wu",
+          "Xiangyi Li",
+          "Zhihao Ouyang"
+        ],
+        "categories": [
+          "cs.AI",
+          "q-fin.GN"
+        ],
+        "primary": "cs.AI",
+        "comment": "",
+        "url": "https://arxiv.org/abs/2612.44333",
+        "score": 21.39,
+        "group": "Econ"
+      },
+      {
+        "id": "2612.43874",
+        "title": "Multiplicity and Uniqueness of Nash Equilibria in Strategic Risk Sharing",
+        "summary": "Anthropelos and Kardaras (2017, Finance and Stochastics 21(3):815-865) left open whether Nash equilibria in CARA risk-sharing games are unique with three or more agents. On finite state spaces we classify: with at most three agents or at most two states the equilibrium is unique for all risk tolerances and beliefs, while with at least four agents and three states there are risk tolerances for which a nonempty open set of beliefs gives at least three equilibria. With three agents uniqueness holds on any probability space. With equal risk tolerances the equilibrium is unique for four agents; for five or more, uniqueness fails on finite state spaces with enough states. Uniqueness rests on positivity of the Jacobian determinant and a degree argument, for three agents with computer-assisted polynomial certificates; non-uniqueness rests on exact rational witnesses. Almost every belief with an equilibrium of negative index has an odd number, at least three, of equilibria. As belief disagreement is scaled up from zero, uniqueness cannot be lost before an equilibrium becomes degenerate.",
+        "published": "2026-12-27T18:55:33Z",
+        "updated": "2026-12-27T18:55:33Z",
+        "authors": [
+          "Sebastian Sonntag"
+        ],
+        "categories": [
+          "q-fin.MF",
+          "cs.GT",
+          "econ.TH"
+        ],
+        "primary": "q-fin.MF",
+        "comment": "36 pages. Classification of uniqueness on finite state spaces; uniqueness for three agents on general probability spaces and for four with equal risk tolerances; non-uniqueness for five or more equal-tolerance agents with enough states. Ancillary files: verification scripts. Lean 4: https://github.com/sebthedoc/risk-sharing-nonuniqueness (v1.4.0)",
+        "url": "https://arxiv.org/abs/2612.43874",
+        "score": 15.91,
+        "group": "Econ"
+      },
+      {
+        "id": "2612.42523",
+        "title": "A Survey of AI Agents in Financial Fraud Detection",
+        "summary": "Financial fraud detection requires institutions to assess risk, investigate suspicious activity, and adapt detection strategies as fraud patterns evolve. This survey examines how reinforcement learning agents and large language model (LLM) agents support these decisions. We propose a taxonomy that organizes 16 tasks across five domains, including transaction fraud, application and identity fraud, payment scams, merchant and seller fraud, and illicit fund flows. We identify two recurring mechanisms through which agents improve fraud detection and investigation. Within individual cases, agents use intermediate evidence to guide subsequent inquiries and interventions. Across cases, they use historical feedback to refine detection rules and optimize predictive models. We compare representative approaches against their respective baselines and examine commonly used benchmarks, labeling strategies, and evaluation metrics. Our analysis identifies reported improvements in detection accuracy, intervention timing, and investigative efficiency. However, evidence of their impact on actual financial losses remains limited. We discuss open research challenges in evaluating agent performance under realistic operational constraints.",
+        "published": "2026-12-26T04:08:52Z",
+        "updated": "2026-12-26T04:08:52Z",
+        "authors": [
+          "Nan Jiang",
+          "Yunbai Zhang",
+          "Yuhan Ren",
+          "Heze Ma"
+        ],
+        "categories": [
+          "q-fin.GN"
+        ],
+        "primary": "q-fin.GN",
+        "comment": "18 pages, 10 figures, 3 tables",
+        "url": "https://arxiv.org/abs/2612.42523",
+        "score": 21.68,
+        "group": "Econ"
+      }
+    ]
+  },
+  "selected": [
+    {
+      "id": "2612.47010",
+      "title": "Holograms of matrix configurations",
+      "summary": "We consider traceless Hermitian N by N matrices, one for each direction of space. Nine such matrices are the coordinates of N D0-branes in flat space. In linearised supergravity the multipoles of the static field outside their charge are traces of powers of the matrices contracted with complex null vectors. Those up to order N fix all others, and we call them the hologram. We prove that for four or more matrices the hologram determines a generic configuration up to complex conjugation and a change of basis. So it also fixes moments without a field of their own, such as the size, which for two or three D0-branes is minus nine times the lowest eigenvalue of the quadrupole. This is holography without quantum theory. The reason is geometric. For three or four generic matrices the hologram leaves out only the eigenvectors of the contracted matrices, which form a line bundle on the space of the eigenvalues. For three this space is a Riemann surface with handles, the bundle can change, and families share one hologram. For four it is simply connected, the bundle cannot change continuously, and only two bundles belong to matrices. In quantum theory a state of finite energy is spread over many configurations, each with its own hologram, and the exceptions, such as fuzzy spheres, have probability zero. In the BFSS model the hologram consists of half-BPS traces. We prove that at every finite N those of one instant fix every gauge-invariant function of the matrices that is even under complex conjugation, and that for SU(N) those of orders two and three generate all observables during an arbitrarily short time. The hologram belongs to the individual configurations, while a classical geometry, in the conjectured duality with gravity, belongs to the state as a whole.",
+      "published": "2026-12-29T17:38:46Z",
+      "updated": "2026-12-29T17:38:46Z",
+      "authors": [
+        "Michal Fabinger"
+      ],
+      "categories": [
+        "hep-th",
+        "math.AG"
+      ],
+      "primary": "hep-th",
+      "comment": "102 pages (37 pages of main text, 60 pages of appendices), 6 figures",
+      "url": "https://arxiv.org/abs/2612.47010",
+      "score": 27.31,
+      "group": "Physics"
+    },
+    {
+      "id": "2612.46995",
+      "title": "Quantum polarization in the full natural regime",
+      "summary": "The complexity class Quantum Statistical Zero-Knowledge ($\\sf QSZK$) consists of promise problems that admit quantum interactive proof systems with the statistical zero-knowledge property, where closeness is measured by the trace distance. The Quantum State Distinguishability Problem (QSD), introduced by Watrous (FOCS 2002), is thus widely regarded as the canonical $\\sf QSZK$-complete problem. For more than two decades, the $\\sf QSZK$ containment for ${\\rm QSD}[a,b]$ in the constant-parameter regime was known only for $a^2>b$. Very recently, this containment was strengthened to cover the natural regime $a>b$ in Hu and Liu (STACS 2027, to appear), and the same approach automatically extends to the shrinking gaps $a(n)-b(n)\\geq 1/O(\\log{n})$. In this work, we establish that ${\\rm QSD}[a,b]$ is in $\\sf QSZK$ throughout the full natural regime, where $a(n)-b(n)\\geq 1/{\\rm poly}(n)$. To this end, we give a Karp reduction to the Quantum Entropy Difference Problem (QED), introduced by Ben-Aroya, Schwartz, and Ta-Shma (ToC, 2010). Our approach connects both sides of the reduction via log-determinants: Coulson's integral formula yields a positive combination of log-determinants approximating the trace distance, while the directional derivative of the von Neumann entropy recovers a log-determinant for QED. Combining quantum decoupling for dimension scaling with a Schur complement, we approximately implement each log-determinant as a QED instance.",
+      "published": "2026-12-29T17:26:17Z",
+      "updated": "2026-12-29T17:26:17Z",
+      "authors": [
+        "Yupan Liu"
+      ],
+      "categories": [
+        "quant-ph",
+        "cs.CC",
+        "cs.CR"
+      ],
+      "primary": "quant-ph",
+      "comment": "20 pages, 2 figures, 2 tables",
+      "url": "https://arxiv.org/abs/2612.46995",
+      "score": 25.79,
+      "group": "Physics"
+    },
+    {
+      "id": "2612.46981",
+      "title": "On Parameterized Families of Critical Lattice Systems",
+      "summary": "The topological classification of parameterized families of Hamiltonians has so far been studied mainly in gapped quantum systems, where their nontriviality can be detected by Berry phases and their many-body generalization, higher Berry phases. In this work, we extend this perspective to critical systems and construct topologically nontrivial families of gapless Hamiltonians with a fixed infrared conformal field theory. Our construction starts from a critical lattice model with a continuous onsite symmetry $G$. Using symmetry interpolation, we construct a $ΣG$-parameterized family of critical Hamiltonians. We then introduce a spatial texture along the suspension direction, which converts the bulk family into a $G$-parameterized family of conformal defects in the infrared theory. To diagnose the topology of the original bulk family, we define higher Berry phases for the family of conformal defects as a natural generalization of the higher Berry phase for conformal boundary conditions. A nontrivial higher Berry invariant provides a diagnostic of the nontriviality of the original gapless family. We first present a prototypical example of a family of gapless systems based on the critical Ising model and explain its nontriviality in terms of a defect pumping phenomenon. We then illustrate general framework with the antiferromagnetic Heisenberg spin chain, for which symmetry interpolation produces an $S^{4}$-family whose infrared theory is the $SU(2)_1$ WZW model. We explicitly construct the corresponding $SU(2)$-family of conformal defects and show that its higher Berry phase is nontrivial. Our results provide a framework for probing the topology of gapless families through the topological data carried by their infrared defects.",
+      "published": "2026-12-29T17:14:53Z",
+      "updated": "2026-12-29T17:14:53Z",
+      "authors": [
+        "Shuhei Ohyama",
+        "Akira Furusaki"
+      ],
+      "categories": [
+        "cond-mat.str-el",
+        "hep-th",
+        "quant-ph"
+      ],
+      "primary": "cond-mat.str-el",
+      "comment": "41 pages, 7 figures",
+      "url": "https://arxiv.org/abs/2612.46981",
+      "score": 22.77,
+      "group": "Physics"
+    },
+    {
+      "id": "2612.46943",
+      "title": "The sine-Gordon model at fixed dimensionless temperature and the sign-switching $Λ_{\\rm s}$ cosmology",
+      "summary": "Motivated by observational data, the standard model of cosmology had been extended recently by a sign switching cosmological constant $Λ_s$. A way to understand such approach was provided by a thermal Renormalization Group (RG) approach for asymptotically safe quantum gravity. In this work we test this thermal RG method on the two-dimensional sine-Gordon (SG) model with the goal of exploring the analogy with the $Λ_{\\rm s}$ cosmology. It is well know that at zero-temperature the SG model undergoes a topological (quantum) phase transition and that at fixed, finite temperature -- where the time-like dimension is compactified forming a circle with a radius $R = 1/T$ in natural units -- due to the Mermin-Wagner-Coleman theorem the model does not have a phase transition. We show that if the radius is not kept constant but scales with the momentum $k$ over the thermal RG flow, by fixing the dimensionless temperature $τ= T/k$ the SG model has a phase transition. We draw an analogy between the two phases of the SG model and the asymptotically safe quantum gravity with a sign change of the cosmological constant. The analogy is further discussed in its similarities and differences.",
+      "published": "2026-12-29T16:59:20Z",
+      "updated": "2026-12-29T16:59:20Z",
+      "authors": [
+        "I. G. Márián",
+        "E. N. Nyergesy",
+        "J. J. Flórez Rodas",
+        "A. Trombettoni",
+        "I. Nándori"
+      ],
+      "categories": [
+        "gr-qc",
+        "hep-th"
+      ],
+      "primary": "gr-qc",
+      "comment": "13 pages, 11 figures",
+      "url": "https://arxiv.org/abs/2612.46943",
+      "score": 21.25,
+      "group": "Physics"
+    },
+    {
+      "id": "2612.46847",
+      "title": "Exact Dynamical Hall Response of a Quantum-Simulated Yang Monopole",
+      "summary": "A Yang monopole in five-dimensional parameter space is a point singularity of a non-Abelian SU(2) Berry gauge field, characterized by a quantized second Chern number. Its curvature can be probed by the dynamical Hall response, as proposed theoretically by Kolodrubetz [Phys. Rev. Lett. 117, 015301 (2016)] and demonstrated experimentally in a four-level atomic quantum simulator by Sugawa et al. [Science 360, 1429 (2018)]. These two protocols, however, differ. In the theoretical instantaneous-eigenstate protocol, one prepares an instantaneous eigenstate and turns on the parameter sweep smoothly. The local transverse force then yields the Berry curvature in linear response. In the experimental time-evolved-state protocol, one prepares a polarized state, abruptly starts a constant-rate sweep, and averages the resulting oscillatory force over the sweep. In this work, we derive the exact dynamical Hall response for uniform circular sweeps at constant gap. On a great circle, the two protocols agree in the linear-response limit, and a single calibration factor enables exact reconstruction of three noncommuting non-Abelian Berry curvature matrices beyond linear response. We also derive distinct scaling laws for the estimated second Chern number as detuning shifts the Yang monopole relative to the four-sphere and drives a topological transition. This exact solution shows how dynamical Hall measurements can probe non-Abelian quantum geometry within and beyond linear response, offering an analysis method to extract geometric and topological quantities via quantum dynamics.",
+      "published": "2026-12-29T15:58:50Z",
+      "updated": "2026-12-29T15:58:50Z",
+      "authors": [
+        "Zhenyu Cai",
+        "Jinlong Yu"
+      ],
+      "categories": [
+        "cond-mat.quant-gas",
+        "quant-ph"
+      ],
+      "primary": "cond-mat.quant-gas",
+      "comment": "16 pages, 7 figures",
+      "url": "https://arxiv.org/abs/2612.46847",
+      "score": 21.17,
+      "group": "Physics"
+    },
+    {
+      "id": "2612.47159",
+      "title": "The generic splitting type and Terao's conjecture for arrangements of at most twenty lines",
+      "summary": "Let $\\mathcal A$ be an arrangement of $d$ distinct lines in the complex projective plane and let $T_{\\mathbb P^2}(-\\log\\mathcal A)$ be its bundle of logarithmic vector fields. We give a computer-assisted proof that, for $d\\le20$, the splitting type of this bundle on a general line depends only on the intersection lattice of $\\mathcal A$. This implies Terao's freeness conjecture for arrangements of at most twenty lines. The bound is optimal for a statement of this form, since there are two arrangements of $21$ lines with isomorphic lattices and generic splitting types $(9,11)$ and $(10,10)$. For any number of lines, it follows that the generic splitting type is determined by the lattice whenever the smaller generic exponent of one realization is at most eight, and that Terao's conjecture holds for free arrangements whose smaller exponent is at most nine. The proof starts from our theorem for at most eighteen lines. At nineteen lines, a counterexample would consist of two realizations of the same lattice with generic splitting types $(8,10)$ and $(9,9)$, and the first would carry a logarithmic vector field of degree eight whose scheme of zeros has length $ν=B-98$, where $B$ is the total weight of the lattice. Chern class computations give $ν\\ge1$, and Bogomolov-Sommese vanishing on the blow-up of the multiple points gives $ν\\le10$. Small defects $ν$ are excluded by an exhaustive enumeration of admissible lattices and exact algebraic tests of realizability, large multiplicities by the polar curve of a pencil, and the defects $ν=8,9,10$ by a local and global study of the residual quintic in the inflection divisor of the vector field. Twenty lines reduce to nineteen, because a discrepancy at twenty lines would persist after at least nineteen of the twenty deletions.",
+      "published": "2026-12-29T18:50:44Z",
+      "updated": "2026-12-29T18:50:44Z",
+      "authors": [
+        "Cristian Anghel",
+        "Rares Stan"
+      ],
+      "categories": [
+        "math.AG",
+        "math.CO"
+      ],
+      "primary": "math.AG",
+      "comment": "83 pages; the ancillary files contain the programs, certificates and transcripts (see anc/README.md)",
+      "url": "https://arxiv.org/abs/2612.47159",
+      "score": 21.41,
+      "group": "Math"
+    },
+    {
+      "id": "2612.47148",
+      "title": "Which Noise Levels Matter in Diffusion on Discrete Data? Learning and Sampling via Log-Sobolev Inequalities",
+      "summary": "Diffusion models denoise data across many noise levels. Which levels must be learned accurately, and how do errors at different levels affect generation? We answer both questions for discrete sequences satisfying a discrete log-Sobolev inequality (LSI) with constant $C$. When scores come from a single model law, we prove that Gaussian score error at one low level can be exponentially small while model and data remain far apart, whereas integrating it over a finite band controls the KL divergence at its lower end. Guaranteeing total variation control of the clean laws requires reaching the rounding scale, with variance inversely logarithmic in sequence length, while the upper end stops at the single-letter scale independently of length, with truncation cost linear in $C$. Under uniform replacement noise, we prove that any single sufficiently low level suffices. For reverse samplers with arbitrary scores, we prove that errors above a dimension-free scale receive decaying weights and that, at any fixed positive stopping level, uniformly bounded sampler-side errors add KL error at most logarithmic in $C$, uniformly over starting levels. The single-level exponent is sharp in high dimension; for bits, the band endpoints, truncation cost, and leading logarithmic KL constants are optimal. Our Gaussian bounds rest on a dimension-free Euclidean LSI for Gaussian convolutions of any sequence law with finite $C$. Although nontrivial discrete laws satisfy no Euclidean LSI and their support diameters can grow as the square root of sequence length, noise at the single-letter scale already couples the mixture. We prove this via a universal channel comparison: for every sequence law, Gaussian noise reveals no more in mean-squared estimation than uniform replacement noise at a matching level, reducing Euclidean entropy contraction to the discrete space.",
+      "published": "2026-12-29T18:44:15Z",
+      "updated": "2026-12-29T18:44:15Z",
+      "authors": [
+        "Yi Han",
+        "Hai-Xiao Wang"
+      ],
+      "categories": [
+        "stat.ML",
+        "cs.LG",
+        "math.PR",
+        "math.ST"
+      ],
+      "primary": "stat.ML",
+      "comment": "67 pages, 11 figures",
+      "url": "https://arxiv.org/abs/2612.47148",
+      "score": 21.4,
+      "group": "Math"
+    },
+    {
+      "id": "2612.47142",
+      "title": "Uniform functional inequalities, Wasserstein and entropic contraction for Langevin diffusion without global dissipativity",
+      "summary": "We study the overdamped Langevin diffusion on $\\mathbb{R}^d$ whose potential is uniformly semiconvex and whose drift need not be globally dissipative but is dissipative for sufficiently separated pairs of points. At every fixed positive temperature, we prove that its transition laws satisfy dimension-free Poincaré and log-Sobolev inequalities with constants uniform in time and starting point. A key ingredient of our proof is a coupling of the target Langevin diffusion with a reference Langevin diffusion driven by a strongly convex potential, under which the distance between the two processes remains uniformly bounded. Combining this coupling with quantitative comparisons of the target transition laws from different starting points, we transfer the uniform Poincaré and log-Sobolev inequalities from the reference diffusion to the target diffusion. Using a hypercontractivity estimate implied by the uniform log-Sobolev inequality, we establish exponentially decaying reverse transport inequalities for relative entropy and Rényi entropy of every order $α>1$ between transition laws, with quadratic dependence on the distance between initial points. We also show that the transition laws satisfy a uniform Gaussian-type isoperimetric inequality. Combining this inequality with the Rényi entropy estimates, we obtain an exponentially decaying $L^1$ gradient estimate for the Langevin semigroup. By Kuwada's duality, this yields exponential contraction in $W_p$ for every $1\\leq p\\leq\\infty$, with a common prefactor and rate independent of both $p$ and the dimension $d$.",
+      "published": "2026-12-29T18:41:57Z",
+      "updated": "2026-12-29T18:41:57Z",
+      "authors": [
+        "Yulong Lu"
+      ],
+      "categories": [
+        "math.PR",
+        "math.AP",
+        "math.FA"
+      ],
+      "primary": "math.PR",
+      "comment": "",
+      "url": "https://arxiv.org/abs/2612.47142",
+      "score": 22.89,
+      "group": "Math"
+    },
+    {
+      "id": "2612.47054",
+      "title": "An $n^{O(\\log\\log n)}$-Time Algorithm for Strongly Regular Graph Isomorphism",
+      "summary": "We propose a deterministic algorithm that decides isomorphism of strongly regular graphs on $n$ vertices in time $n^{O(\\log\\log n)}$. For isomorphic inputs it returns an isomorphism and generators of the automorphism group within the same bound. This improves on the $n^{O(\\log n)}$ running time obtained in our resolution of two conjectures of Babai (arXiv:2612.24914). Both structural bounds behind that algorithm are asymptotically tight. Binary symplectic graphs have $n^{Θ(\\log n)}$ automorphisms, and even rigid strongly regular graphs can have Weisfeiler-Leman dimension $Θ(\\log n)$. The new algorithm compares sets of vertices before determining how their individual members move. Its main structural tool is a Restriction-or-Linear-Structure dichotomy in the spirit of Babai's Split-or-Johnson. A local search either finds a set of blocks of intermediate size or partitions a large set of blocks into smaller classes whose labels move under a single linear map. A key step is to recognize equal differences from correlations among four columns of the adjacency matrix before the characteristic of the field is known. An idea from statistical mechanics helps bound the cost of the search. We sample two independent rows subject to the same observations and use their overlaps to bound the conditional entropy of the remaining word. To control the recursion on linear maps, we encode sparse sets of vectors by pairwise independent binary columns with a fixed tag. Each successive sparse comparison reduces the logarithm of the ambient space size by a fixed factor. For sparse graphs we either recover an incidence structure and apply the dichotomy to generated subsystems or use overlapping lists of neighbors to grow a large connected component in $O(\\log\\log n)$ rounds.",
+      "published": "2026-12-29T17:55:46Z",
+      "updated": "2026-12-29T17:55:46Z",
+      "authors": [
+        "Rana Dbouk",
+        "Joe Germany",
+        "Amer E. Mouawad",
+        "Sara Najem"
+      ],
+      "categories": [
+        "cs.DS",
+        "cs.CC",
+        "math.CO",
+        "math.GR"
+      ],
+      "primary": "cs.DS",
+      "comment": "273 pages. We are making this preliminary version of the manuscript available for dissemination and to invite feedback from the community. The introduction provides an overview of the main ideas and the structural insights underlying the improvement in the running time",
+      "url": "https://arxiv.org/abs/2612.47054",
+      "score": 21.33,
+      "group": "Math"
+    },
+    {
+      "id": "2612.47010",
+      "title": "Holograms of matrix configurations",
+      "summary": "We consider traceless Hermitian N by N matrices, one for each direction of space. Nine such matrices are the coordinates of N D0-branes in flat space. In linearised supergravity the multipoles of the static field outside their charge are traces of powers of the matrices contracted with complex null vectors. Those up to order N fix all others, and we call them the hologram. We prove that for four or more matrices the hologram determines a generic configuration up to complex conjugation and a change of basis. So it also fixes moments without a field of their own, such as the size, which for two or three D0-branes is minus nine times the lowest eigenvalue of the quadrupole. This is holography without quantum theory. The reason is geometric. For three or four generic matrices the hologram leaves out only the eigenvectors of the contracted matrices, which form a line bundle on the space of the eigenvalues. For three this space is a Riemann surface with handles, the bundle can change, and families share one hologram. For four it is simply connected, the bundle cannot change continuously, and only two bundles belong to matrices. In quantum theory a state of finite energy is spread over many configurations, each with its own hologram, and the exceptions, such as fuzzy spheres, have probability zero. In the BFSS model the hologram consists of half-BPS traces. We prove that at every finite N those of one instant fix every gauge-invariant function of the matrices that is even under complex conjugation, and that for SU(N) those of orders two and three generate all observables during an arbitrarily short time. The hologram belongs to the individual configurations, while a classical geometry, in the conjectured duality with gravity, belongs to the state as a whole.",
+      "published": "2026-12-29T17:38:46Z",
+      "updated": "2026-12-29T17:38:46Z",
+      "authors": [
+        "Michal Fabinger"
+      ],
+      "categories": [
+        "hep-th",
+        "math.AG"
+      ],
+      "primary": "hep-th",
+      "comment": "102 pages (37 pages of main text, 60 pages of appendices), 6 figures",
+      "url": "https://arxiv.org/abs/2612.47010",
+      "score": 27.31,
+      "group": "Math"
+    },
+    {
+      "id": "2612.47177",
+      "title": "Stochastic control without dynamic programming: direct optimization over combinations of path features",
+      "summary": "Many control and reinforcement learning problems aim to steer a state $X$ along an optimal trajectory, and requiring $X$ to follow a Markovian stochastic differential equation is only one way to do so. Instead, we parameterize the state $X$ via a bounded linear operator acting on controls that weight exogenous, possibly non-Markovian features chosen offline. This formulation covers Volterra integral and signature features. When the nested operator ranges are dense in a prescribed closed subspace of $\\overline{\\mathcal{H}}_T^2(\\mathbb{R}^{d})$ - the space of $\\mathbb{R}^{d}$-valued square-integrable progressively measurable processes on $[0,T]$ (including the full space) - our formulation asymptotically achieves the minimal expected running and terminal cost for convex, coercive losses on that subspace. By contrast, for quadratic tracking starting away from an attainable constant target, a controlled diffusion in a family sharing a common drift-diffusion domination condition suffer a strict gap even when optimizing the drift and diffusion coefficients over the family. For smooth convex running and terminal costs, our formulation makes the state linear in the control and the objective convex; at fixed resolution, exact forward-backward splitting achieves $\\varepsilon>0$ objective accuracy in $\\mathcal{O}(\\varepsilon^{-1})$ iterations (and geometric convergence under a strongly convex penalty) without dynamic programming. We numerically evaluate our framework on a flat linear-quadratic problem which admits a closed-form solution, and on a signal-adaptive liquidation problem in mathematical finance, comparing against an approximate dynamic programming benchmark.",
+      "published": "2026-12-29T18:56:14Z",
+      "updated": "2026-12-29T18:56:14Z",
+      "authors": [
+        "Anastasis Kratsios",
+        "Chong Liu",
+        "Giulia Livieri",
+        "Philipp Schmocker"
+      ],
+      "categories": [
+        "math.OC",
+        "q-fin.MF"
+      ],
+      "primary": "math.OC",
+      "comment": "42 pages, 2 figures, 1 table",
+      "url": "https://arxiv.org/abs/2612.47177",
+      "score": 24.41,
+      "group": "Econ"
+    },
+    {
+      "id": "2612.47039",
+      "title": "TickSSM 4: Bounded-Drive Oscillatory State Space Models for Full Limit Order Book Microstructure Forecasting",
+      "summary": "Trade-only continuous-time state space models (SSMs) offer O(1) streaming memory on irregular financial streams but miss multi-level limit order book (LOB) liquidity, oscillatory order-flow dynamics, bounded unseen-asset stability, and spread-crossing execution realism. We introduce TickSSM 4, a compact L2+trade model family (Nano 178.6K, Micro 389.0K, and Base 1.43M requiring 11.4 to 72.0 KB of O(1) FP32 state), built around four components: a scale-invariant 10-level L2 + book-delta (ΔB_t) spatial encoder; a Bounded-Drive Oscillatory ZOH block pairing real exponential and 2x2 damped rotary complex modes under a convex tanh drive that provably guarantees |s_t^{(r)}| <= 1 and ||z_t^{(c)}||_2 <= \\sqrt{2} (cutting unseen-asset peak state norm 10.1x from 9.63 to 0.96); a residual hybrid GRU with exact Log-HAR anchoring; and an execution-aware multi-horizon head accelerated by fused FP32 Triton kernels (21x to 52x faster than PyTorch loops, 0.00 carry error). On 3.53M Near-OOT events (Jun 2025, unseen DOGE/XRP), all three tiers beat HAR-L2, 74-feature LightGBM-L2 (+670.8 bps), Ridge-L2, frozen 3.54M TickSSM 3 (-554.7 bps), and matched DeepLOB-GRU (+782.0 bps) on 60s net-of-spread PnL, reaching +1,015.0 bps (Base) and +992.1 bps (Nano INT8). Under 4 to 6 month Far-OOT stress (8.37M events, unseen SUI/AVAX), every baseline turns negative (-398 to -813 bps) while TickSSM 4 Base INT8 stays profitable (+344.4 bps, QLIKE 0.210). On 21-month OOT 60-day SUIUSDT, Base achieves +0.816 pooled VolIC and 0.346 QLIKE (3.42x lower than TickSSM 3).",
+      "published": "2026-12-29T17:49:21Z",
+      "updated": "2026-12-29T17:49:21Z",
+      "authors": [
+        "Anubhav Pandey"
+      ],
+      "categories": [
+        "q-fin.TR",
+        "cs.AI",
+        "cs.LG",
+        "q-fin.RM"
+      ],
+      "primary": "q-fin.TR",
+      "comment": "17 pages, 7 figures, 7 tables. Code: https://github.com/koderAP/tickssm-4 ; Models: https://huggingface.co/collections/koderAP/tickssm-4",
+      "url": "https://arxiv.org/abs/2612.47039",
+      "score": 15.32,
+      "group": "Econ"
+    },
+    {
+      "id": "2612.46667",
+      "title": "CompanySim: Beyond Industry Taxonomies with Open Embeddings for Comparable-Company Retrieval",
+      "summary": "Industry codes miss most economically comparable companies: in US SEC filings, 66.5% of board-selected compensation peers and 56.4% of M&A fairness-opinion peers cross four-digit SIC boundaries. We introduce CompanySim, an open-weight 8B embedding model for comparable-company retrieval trained solely on public data: compensation peers, short and long company descriptions in English and German, and industry classifications. Fine-tuning on industry codes alone triggers what we call the Taxonomy Trap: classification rises, but cross-industry peer retrieval, German-English transfer, and market alignment fall below the base model. Joint training across all signals avoids this trade-off. On held-out US firms, CompanySim lifts compensation-peer NDCG@10 from 21.9% to 35.5% and beats Hoberg-Phillips ETNIC-3 and OpenAI's text-embedding-3-large on audited M&A peers, factor-adjusted return comovement, institutional co-holdings, and cross-sectional EV/Sales explanatory power. These retrospective market gains persist when peer labels are restricted to pre-2021 filings. Outside static public-filing networks, CompanySim generalizes to peer recovery and return comovement for post-2020 US IPOs and to German-language descriptions of private equity portfolio companies.",
+      "published": "2026-12-29T14:21:36Z",
+      "updated": "2026-12-29T14:21:36Z",
+      "authors": [
+        "Sebastian Erhardt"
+      ],
+      "categories": [
+        "cs.IR",
+        "cs.CL",
+        "q-fin.CP",
+        "q-fin.GN"
+      ],
+      "primary": "cs.IR",
+      "comment": "29 pages (19 pages main text, 3 pages references, 7 pages appendix), 8 figures, 17 tables",
+      "url": "https://arxiv.org/abs/2612.46667",
+      "score": 15.03,
+      "group": "Econ"
+    },
+    {
+      "id": "2612.46405",
+      "title": "Evaluation of post hoc explanations: fusing fidelity, explainability and robustness",
+      "summary": "Post hoc explanation methods are usually compared on a single criterion that needs no ground truth, yet the method that looks best on one criterion is often not the best on another. We propose a multi-criteria evaluation that measures fidelity to the true explanation, explainability and robustness on one rank-based scale, as areas under rank graduation curves (AURGA, AURGE and AURGR), and compares all weightings of the three criteria with a mean-variance efficient frontier, as in Markowitz portfolio theory. The frontier shows, for any weighting a user may choose, which methods are worth considering and which are dominated, and a known truth shows what the truth-free criteria actually reward. We apply the approach to credit scoring, a high-risk use under the EU AI Act. Simulated loan portfolios with correlated predictors, look-alike features, nonlinear effects and interactions provide exact explanations; six models, from scorecards to gradient boosting and a neural network, are explained by seven methods: interventional and conditional SHAP, KernelSHAP, LIME, permutation importance, Shapley-Lorenz values and Rank Graduation Explainability. The three criteria are only weakly related, and the method that is best on one of them is best on their equally weighted combination in only 19-50% of cases. Interventional SHAP is the most faithful method and is efficient when fidelity weighs most; explainability favours methods that concentrate importance on few variables, more than the true explanation does; LIME is the most robust and is efficient for 75% of the weightings; KernelSHAP is never efficient. These conclusions hold for noise of 0.2 to 5 standard deviations. On public credit-card data, LIME and Shapley-Lorenz values lead the truth-free frontier. Explanation methods should be benchmarked on all criteria together, with fidelity to a known truth among them.",
+      "published": "2026-12-29T11:16:49Z",
+      "updated": "2026-12-29T11:16:49Z",
+      "authors": [
+        "Mehdi Borjkhani",
+        "Hadi Borjkhani",
+        "Paolo Giudici"
+      ],
+      "categories": [
+        "stat.ML",
+        "cs.LG",
+        "q-fin.RM"
+      ],
+      "primary": "stat.ML",
+      "comment": "31 pages, 13 figures, 5 tables",
+      "url": "https://arxiv.org/abs/2612.46405",
+      "score": 19.27,
+      "group": "Econ"
+    },
+    {
+      "id": "2612.45911",
+      "title": "Real Returns, Misleading Lessons: Experience Mirage in Financial LLM Agents",
+      "summary": "We identify experience mirage in financial large language model (LLM) agents: even real trading experiences can provide unreliable or harmful guidance. Combining statistical analyses with controlled interventions, our multi-year evaluations across six memory methods, three LLMs, and three market datasets show that this problem arises during both memory formation and memory reuse. During memory formation, trading returns reflect both market movements and trading actions. Agents may remember a profitable rebalance as a success even when it earned less than leaving holdings unchanged. During memory reuse, a lesson from a trade that outperformed its reference can lower the next decision's net return, even when the agent sees current market conditions and past reuse outcomes. Controlled experiments show that models can accurately select useful experiences when the rules for applying them are clear or can be learned from sufficient examples. In real markets, however, models still struggle to identify which experiences benefit current decisions, even when they state the conditions for reuse and check whether the current context matches. Stronger reasoning also does not consistently improve returns: it sometimes avoids harmful choices but can reduce returns by missing more profitable opportunities. Reliable financial memory requires correctly evaluating past actions and judging whether their lessons apply to current decisions. Our source code is available at https://github.com/AgenticFinLab/Experience-Mirage .",
+      "published": "2026-12-29T04:27:27Z",
+      "updated": "2026-12-29T04:27:27Z",
+      "authors": [
+        "Yuxuan Zhao",
+        "Sijia Chen"
+      ],
+      "categories": [
+        "cs.AI",
+        "q-fin.PM"
+      ],
+      "primary": "cs.AI",
+      "comment": "39 pages, 15 figures. Code and experimental results are available at https://github.com/AgenticFinLab/Experience-Mirage",
+      "url": "https://arxiv.org/abs/2612.45911",
+      "score": 26.21,
+      "group": "Econ"
+    },
+    {
+      "id": "2612.44938",
+      "title": "Émery generative adversarial networks",
+      "summary": "We develop a generative adversarial framework for approximating semimartingales in the Émery topology using parametrized families of generators and discriminators defined in terms of neural networks. To characterize the resulting optimization problem, we construct two families of metrics inducing the Émery topology, one of which is based solely on terminal values of stochastic integrals. We show that the supremum defining each metric may be taken over the same countable family of elementary predictable discriminators with coefficients represented by feedforward neural networks. For any driving semimartingale, we use such networks to construct a dense sequence of generators in the corresponding space of stochastic integrals. Under additional assumptions on the driving semimartingale, we identify a linear projection onto this space that is simultaneously optimal for all the metrics considered and characterize the irreducible approximation error via the total variation of the difference between a semimartingale and its projection. Furthermore, we derive disintegration formulas expressing distances and optimal approximation errors under initial enlargement of the filtration as averages of their conditional counterparts. Numerical experiments with a stochastic volatility model illustrate how the approximation error depends on the information available to the generators and on the underlying filtration.",
+      "published": "2026-12-28T14:42:01Z",
+      "updated": "2026-12-28T14:42:01Z",
+      "authors": [
+        "Aleksandar Arandjelović"
+      ],
+      "categories": [
+        "math.PR",
+        "q-fin.MF",
+        "stat.ML"
+      ],
+      "primary": "math.PR",
+      "comment": "",
+      "url": "https://arxiv.org/abs/2612.44938",
+      "score": 20.56,
+      "group": "Econ"
+    },
+    {
+      "id": "2612.44673",
+      "title": "Hüsler--Reiss meet Black--Scholes",
+      "summary": "A Hüsler--Reiss distribution is uniquely determined within its family by its bivariate margins. We ask whether these margins also determine the joint distribution among all max-stable distributions with the same univariate margins. The answer depends on the geometry of the variogram. Represent its entries as squared Euclidean distances between points whose affine span has dimension $q\\ge1$. We show that the margins of order $q+1$ determine the joint distribution uniquely, whereas those of order $q$ leave infinitely many possibilities, even if all extremal coefficients are known. The uniqueness proof uses the connection between the Hüsler--Reiss distribution and the Black--Scholes formula for European call options. At unit forward price, integrating the excess of the undiscounted call price over intrinsic value with respect to log strike gives a relative entropy. For a Hüsler--Reiss pair it equals half the squared distance between the two points. This connection also leads to an identification problem in financial mathematics. For two assets, the prices of individual calls and exchange options at all strikes determine the joint distribution at maturity under the pricing measure if they agree with those of a one-factor Black--Scholes model. In contrast, if the Gaussian log returns in the reference model have a nonsingular covariance matrix, the same option prices do not even determine the price of a call on the maximum of the two assets. We also derive sharp bounds on stable tail dependence functions in terms of extremal coefficients and discuss their interpretation in statistical decision theory.",
+      "published": "2026-12-28T11:26:43Z",
+      "updated": "2026-12-28T11:26:43Z",
+      "authors": [
+        "Ilya Molchanov",
+        "Michael Schmutz"
+      ],
+      "categories": [
+        "math.PR",
+        "math.ST",
+        "q-fin.MF"
+      ],
+      "primary": "math.PR",
+      "comment": "30 pages",
+      "url": "https://arxiv.org/abs/2612.44673",
+      "score": 20.29,
+      "group": "Econ"
+    },
+    {
+      "id": "2612.44333",
+      "title": "QuantitativeFinance-Bench: Benchmarking AI Agents on Real-World Quantitative Finance Tasks",
+      "summary": "Evaluating language models on quantitative finance tasks is challenging because such tasks require simultaneous mathematical rigor, domain expertise, and data engineering in a single executable artifact. We introduce QuantitativeFinance-Bench (QF-Bench), an execution-grounded benchmark for the computational core of professional quantitative finance. We have four main contributions. First, we curate 86 practitioner-authored tasks spanning derivatives pricing, fixed income, credit, risk management, factor research, backtesting, microstructure, and financial NLP. Each task is executed in a network-isolated Docker container with real financial data. Second, we introduce a hierarchical verification framework with more than 3,300 assertions across 86 tasks. These assertions encode domain-specific checks, including no-arbitrage bounds, put-call parity, and convergence diagnostics that are not captured by generic code-level tests. Third, we define Finance-Zero, a non-agentic baseline for difficulty calibration, and introduce automated error attribution for Computation, Convention, and Mislabeling errors. Fourth, we evaluate 38 Finance-Zero base-model configurations and 9 production CLI-agent configurations, finding that the best system achieves 61.7% pass@1 while the single-call baseline reaches 42.6%. A run passes only when all required deliverables and verifier checkpoints succeed.",
+      "published": "2026-12-28T06:38:34Z",
+      "updated": "2026-12-28T06:38:34Z",
+      "authors": [
+        "Zeyu Cao",
+        "Jessica Zhao",
+        "Ke Bai",
+        "Zhikang Dong",
+        "Shaosai Huang",
+        "Xiangning Lin",
+        "Yizhuo He",
+        "Yunfei Zhang",
+        "Jingyi Jia",
+        "Pawel Polak",
+        "Raphael Douady",
+        "Boqin Yuan",
+        "Hanwen Xing",
+        "Julien Yu",
+        "Minxuan Hu",
+        "Xin Lan",
+        "Youting Wang",
+        "Ziheng Chen",
+        "Guanming Liu",
+        "Yang Zhao",
+        "Wentao Gao",
+        "Jacqueline J. Pang",
+        "Peixuan Liu",
+        "Rui Lu",
+        "Shenbo Xu",
+        "Mingjun Sun",
+        "Yinchen Wu",
+        "Xiangyi Li",
+        "Zhihao Ouyang"
+      ],
+      "categories": [
+        "cs.AI",
+        "q-fin.GN"
+      ],
+      "primary": "cs.AI",
+      "comment": "",
+      "url": "https://arxiv.org/abs/2612.44333",
+      "score": 21.39,
+      "group": "Econ"
+    },
+    {
+      "id": "2612.43874",
+      "title": "Multiplicity and Uniqueness of Nash Equilibria in Strategic Risk Sharing",
+      "summary": "Anthropelos and Kardaras (2017, Finance and Stochastics 21(3):815-865) left open whether Nash equilibria in CARA risk-sharing games are unique with three or more agents. On finite state spaces we classify: with at most three agents or at most two states the equilibrium is unique for all risk tolerances and beliefs, while with at least four agents and three states there are risk tolerances for which a nonempty open set of beliefs gives at least three equilibria. With three agents uniqueness holds on any probability space. With equal risk tolerances the equilibrium is unique for four agents; for five or more, uniqueness fails on finite state spaces with enough states. Uniqueness rests on positivity of the Jacobian determinant and a degree argument, for three agents with computer-assisted polynomial certificates; non-uniqueness rests on exact rational witnesses. Almost every belief with an equilibrium of negative index has an odd number, at least three, of equilibria. As belief disagreement is scaled up from zero, uniqueness cannot be lost before an equilibrium becomes degenerate.",
+      "published": "2026-12-27T18:55:33Z",
+      "updated": "2026-12-27T18:55:33Z",
+      "authors": [
+        "Sebastian Sonntag"
+      ],
+      "categories": [
+        "q-fin.MF",
+        "cs.GT",
+        "econ.TH"
+      ],
+      "primary": "q-fin.MF",
+      "comment": "36 pages. Classification of uniqueness on finite state spaces; uniqueness for three agents on general probability spaces and for four with equal risk tolerances; non-uniqueness for five or more equal-tolerance agents with enough states. Ancillary files: verification scripts. Lean 4: https://github.com/sebthedoc/risk-sharing-nonuniqueness (v1.4.0)",
+      "url": "https://arxiv.org/abs/2612.43874",
+      "score": 15.91,
+      "group": "Econ"
+    },
+    {
+      "id": "2612.42523",
+      "title": "A Survey of AI Agents in Financial Fraud Detection",
+      "summary": "Financial fraud detection requires institutions to assess risk, investigate suspicious activity, and adapt detection strategies as fraud patterns evolve. This survey examines how reinforcement learning agents and large language model (LLM) agents support these decisions. We propose a taxonomy that organizes 16 tasks across five domains, including transaction fraud, application and identity fraud, payment scams, merchant and seller fraud, and illicit fund flows. We identify two recurring mechanisms through which agents improve fraud detection and investigation. Within individual cases, agents use intermediate evidence to guide subsequent inquiries and interventions. Across cases, they use historical feedback to refine detection rules and optimize predictive models. We compare representative approaches against their respective baselines and examine commonly used benchmarks, labeling strategies, and evaluation metrics. Our analysis identifies reported improvements in detection accuracy, intervention timing, and investigative efficiency. However, evidence of their impact on actual financial losses remains limited. We discuss open research challenges in evaluating agent performance under realistic operational constraints.",
+      "published": "2026-12-26T04:08:52Z",
+      "updated": "2026-12-26T04:08:52Z",
+      "authors": [
+        "Nan Jiang",
+        "Yunbai Zhang",
+        "Yuhan Ren",
+        "Heze Ma"
+      ],
+      "categories": [
+        "q-fin.GN"
+      ],
+      "primary": "q-fin.GN",
+      "comment": "18 pages, 10 figures, 3 tables",
+      "url": "https://arxiv.org/abs/2612.42523",
+      "score": 21.68,
+      "group": "Econ"
+    }
+  ]
+}
