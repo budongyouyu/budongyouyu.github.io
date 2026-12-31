@@ -1,22 +1,39 @@
 {
   "lastRun": {
-    "date": "2026-12-30 15:59",
+    "date": "2026-12-31 16:03",
     "status": "ok",
-    "duration": "222.6s",
+    "duration": "252.7s",
     "papers": 20,
     "groups": {
       "Math": 5,
       "Physics": 5,
       "Econ": 10
     },
-    "heatNode": "2026-12-29",
+    "heatNode": "2026-12-30",
     "heatFields": 7,
-    "post": "outbox/20261230_155941/post.md",
-    "bundle": "outbox/20261230_155941",
-    "runId": "20261230_155941",
-    "headline": "数学物理与量化金融：今日 arXiv 精选"
+    "post": "outbox/20261231_160304/post.md",
+    "bundle": "outbox/20261231_160304",
+    "runId": "20261231_160304",
+    "headline": "今日arXiv：量子智能体与金融AI成焦点"
   },
   "history": [
+    {
+      "date": "2026-12-31 16:03",
+      "status": "ok",
+      "duration": "",
+      "papers": 20,
+      "groups": {
+        "Math": 5,
+        "Physics": 5,
+        "Econ": 10
+      },
+      "heatNode": "2026-12-30",
+      "heatFields": 7,
+      "post": "outbox/20261231_160304/post.md",
+      "bundle": "outbox/20261231_160304",
+      "runId": "20261231_160304",
+      "headline": "今日arXiv：量子智能体与金融AI成焦点"
+    },
     {
       "date": "2026-12-30 15:59",
       "status": "ok",
@@ -331,21 +348,7 @@
       "post": "content/arxiv/2026-12-12.md",
       "runId": "demo-heat-20261212",
       "headline": "当 AI 份额趋稳，数学与理论物理在降温"
-    },
-    {
-      "date": "2026-12-12 13:34",
-      "status": "ok",
-      "duration": "",
-      "papers": 12,
-      "groups": {
-        "AI": 4,
-        "Math": 4,
-        "Physics": 4
-      },
-      "post": "content/arxiv/2026-12-12.md",
-      "runId": "20261212_133409",
-      "headline": "可证明的量子相，与 3.4% 的 AI 研究基线"
     }
   ],
-  "updatedAt": "2026-12-30T15:59:41"
+  "updatedAt": "2026-12-31T16:03:04"
 }

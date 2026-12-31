@@ -2,6 +2,28 @@
   "schemaVersion": 1,
   "publications": [
     {
+      "workflow": "arxiv-daily",
+      "runId": "20261231_160304",
+      "slug": "arxiv-2026-12-31",
+      "category": "arxiv",
+      "date": "2026-12-31",
+      "file": "arxiv/2026-12-31.md",
+      "title": "2026-12-31 arXiv 研究热度与论文导读｜今日arXiv：量子智能体与金融AI成焦点",
+      "cover": "/assets/published/arxiv-daily/2026-12-31/cover.svg",
+      "publishedAt": "2026-12-31T08:03:04.798Z",
+      "bundle": "plugins/workflows/arxiv/outbox/20261231_160304",
+      "checks": {
+        "papers": 20,
+        "groups": {
+          "Math": 5,
+          "Physics": 5,
+          "Econ": 10
+        },
+        "heatNode": "2026-12-30",
+        "heatFields": 7
+      }
+    },
+    {
       "workflow": "market-quant",
       "runId": "20261231_000225",
       "slug": "market-2026-12-31",
@@ -477,5 +499,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-30T16:02:25.985Z"
+  "updatedAt": "2026-12-31T08:03:04.799Z"
 }

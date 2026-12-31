@@ -1,0 +1,902 @@
+{
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-31T16:02:39",
+  "pool": 40,
+  "perGroup": 5,
+  "groups": {
+    "Math": [
+      {
+        "id": "2612.49095",
+        "title": "Extension of twisted pluricanonical sections on smooth Kähler families",
+        "summary": "In this paper, we prove an extension theorem of pluricanonical sections twisted by holomorphic line bundles equipped with semi-positive singular Hermitian metrics on smooth Kähler families, which gives an affirmative answer to a conjecture of Demailly.",
+        "published": "2026-12-30T18:44:32Z",
+        "updated": "2026-12-30T18:44:32Z",
+        "authors": [
+          "Chenghao Qing",
+          "Xiangyu Zhou",
+          "Langfeng Zhu"
+        ],
+        "categories": [
+          "math.CV",
+          "math.AG",
+          "math.DG"
+        ],
+        "primary": "math.CV",
+        "comment": "",
+        "url": "https://arxiv.org/abs/2612.49095",
+        "score": 19.89,
+        "group": "Math"
+      },
+      {
+        "id": "2612.49094",
+        "title": "Convexity and Schur positivity",
+        "summary": "We prove a Schur positive generalization of the four functions theorem of Halikias, Klartag and Slomka, for a family of operations on partitions indexed by contractions of $\\mathbb{Z}$. This gives a correlation inequality version of Speyer's inequality, formerly the conjecture of Lam, Postnikov and Pylyavskyy. As special cases, we give a new proof of the Ahlswede--Daykin--Schur inequality of Chan, Chen, Pak and Soskin and prove their conjectured Schur positive version of the Klartag--Lehec inequality. As an application, we prove that stable and dual stable Grothendieck polynomials are $L$-log-concave in the Schur order. The proof combines the scalar inequality of Halikias, Klartag and Slomka with Speyer's skeps for Littlewood--Richardson coefficients.",
+        "published": "2026-12-30T18:44:19Z",
+        "updated": "2026-12-30T18:44:19Z",
+        "authors": [
+          "Jike Liu"
+        ],
+        "categories": [
+          "math.CO"
+        ],
+        "primary": "math.CO",
+        "comment": "22 pages, 3 figures",
+        "url": "https://arxiv.org/abs/2612.49094",
+        "score": 22.89,
+        "group": "Math"
+      },
+      {
+        "id": "2612.48979",
+        "title": "Functional CLT for zigzag persistent Betti numbers in dynamic Boolean models",
+        "summary": "In the dynamic Boolean model, random convex grains arrive at the points of a homogeneous Poisson process and remain active for random lifetimes. We use zigzag persistence to track topological features using the nerve of the family of active grains. Under a subcritical connectivity condition ensuring exponential decay of long space-time connections, we prove a functional central limit theorem (CLT) for the two-parameter field of zigzag persistent Betti numbers. As the spatial window grows, the centered counts, divided by the square root of the window volume, converge in the Skorokhod topology to a mean-zero Gaussian field. The proof combines spatial stabilization with a two-parameter tightness criterion of Davydov and Zitikis. As special cases, we also obtain a functional CLT in the monotone model, where all lifetimes are infinite, and a functional CLT for ordinary Betti numbers. In simulations, we assess the Normal approximation in finite windows, investigate its behavior beyond the monotone percolation threshold, and study the power of tests based on persistent Betti numbers to detect clustering and repulsion. We then apply the same tests to real microscopy images of black silicon etched for different durations. Among the spatial models considered, we obtain the closest agreement with the observed Betti numbers for a perturbed square lattice.",
+        "published": "2026-12-30T17:53:52Z",
+        "updated": "2026-12-30T17:53:52Z",
+        "authors": [
+          "Nikolaj N. Lundbye",
+          "Rasmus S. Davidsen",
+          "Christian Hirsch"
+        ],
+        "categories": [
+          "math.PR"
+        ],
+        "primary": "math.PR",
+        "comment": "59 pages, 17 figures, 9 tables",
+        "url": "https://arxiv.org/abs/2612.48979",
+        "score": 19.82,
+        "group": "Math"
+      },
+      {
+        "id": "2612.48916",
+        "title": "On sets with many determined $(d+1)$-rich hyperplanes",
+        "summary": "Let $d\\ge3$. For a finite set $S\\subset\\Bbb P^d(\\Bbb R)$ and $k\\ge d$, we call a hyperplane $H$ determined $k$-rich if it contains exactly $k$ points of $S$ and is spanned by these points. We give a geometric characterization of the real algebraic curves $C$ of degree at most $r$ that support arbitrarily large $n$-point sets determining $Θ(n^d)$ distinct determined $(d+1)$-rich hyperplanes. In fact, it suffices that some set of $n$ points on $C$ determines at least $c_{d,r}n^{d-2/7}$ such hyperplanes. We show that every such curve $C$ contains a geometrically connected subcurve $γ$ of degree $d'+1$ spanning a projective subspace $\\Bbb P^{d'}$, with $d'\\ge2$ and $γ_{\\Bbb C}$ minimal of arithmetic genus one. If $γ$ is reducible, its irreducible components have one of two possible intersection patterns over $\\Bbb C$. Either all components meet at a single common point and nowhere else, or they admit a cyclic ordering in which consecutive components meet in distinct points and no other intersections occur. Our proof combines the Elekes-Szabó theorem, web geometry, and the geometry of algebraic curves contained in quadrics. We give three applications. First, for points on a curve of bounded degree in $\\Bbb R^d$, $d\\ge2$, many determined $(d+2)$-rich hyperspheres force the curve, up to inversion, to contain a subcurve whose span has even dimension $d'$ and whose spherical degree is $d'/2+1$. Second, suppose $d\\ge3$. Under a local general-position assumption, many determined $(d+2)$-rich hyperplanes force the projective closure of the curve to contain $d+2$ concurrent lines. Our final application concerns polynomial interpolation in several variables, a classical topic in approximation theory. For $d\\ge3$ we characterize real algebraic curves in $\\Bbb P^d_{\\Bbb R}$ containing points whose dual hyperplanes define generalized principal lattices of arbitrarily large degree.",
+        "published": "2026-12-30T17:26:32Z",
+        "updated": "2026-12-30T17:26:32Z",
+        "authors": [
+          "Mehdi Makhul",
+          "Konrad J. Swanepoel"
+        ],
+        "categories": [
+          "math.CO",
+          "math.AG",
+          "math.MG"
+        ],
+        "primary": "math.CO",
+        "comment": "69 pages",
+        "url": "https://arxiv.org/abs/2612.48916",
+        "score": 22.78,
+        "group": "Math"
+      },
+      {
+        "id": "2612.48896",
+        "title": "Riemann--Hurwitz and Geometric Singularities via Arithmetic Tensor Geometry",
+        "summary": "Ramification and inseparable genus change both contribute to the variation of genus under finite covers of regular curves. For every finite cover $f\\colon X\\to Y$ of regular projective integral curves over a field $k$, we construct a global loss function $\\mathcal L_f$ satisfying \\[ χ_k(X)=n_sχ_k(Y)-\\mathcal L_f'(0), \\] where $n_s$ is the separable degree and $χ_k$ is the Euler characteristic of the structure sheaf. This extends the classical Riemann--Hurwitz formula to arbitrary finite covers. The correction term $\\mathcal L_f'(0)$ combines ramification and genus change. We show how higher derivatives can distinguish these two contributions. By conductor duality, the higher odd derivatives at zero depend only on $X$ and the inseparable degree $q$. In characteristic $p>0$, the even derivatives at zero recover all nontrivial ramification indices of a tame separable factor, counted with residue degree multiplicities. For geometrically integral $X$ and $q>1$, the higher odd derivatives together with $q$ determine the inseparable genus drop modulo $q(p-1)/2$, a sharp refinement of Tate's genus change theorem. When $q>1+(\\mathcal L_f'(0))^2$, the first two derivatives at zero and $q$ determine the full geometric genus drop. The global loss recovers the geometric delta invariants with multiplicities whenever $2δ_{\\max}<q$. In characteristic two, the first bound is asymptotically sharp and the second is sharp. For $q=2$ and every $m\\ge1$, we construct degree-four covers with identical loss and arithmetic genus $2m$ but geometric genera ranging from $0$ to $m$.",
+        "published": "2026-12-30T17:15:00Z",
+        "updated": "2026-12-30T17:15:00Z",
+        "authors": [
+          "Chongning Wang"
+        ],
+        "categories": [
+          "math.AG",
+          "math.AC",
+          "math.NT"
+        ],
+        "primary": "math.AG",
+        "comment": "27 pages, 2 figures",
+        "url": "https://arxiv.org/abs/2612.48896",
+        "score": 19.77,
+        "group": "Math"
+      }
+    ],
+    "Physics": [
+      {
+        "id": "2612.49146",
+        "title": "Agentic exploration of topological quantum matter",
+        "summary": "Topological quantum matter exhibits anyons with fractional statistics, which has potential applications in topological quantum computation. The fusion and braiding of these anyons are mathematically described by tensor categories and physically verifiable in microscopic lattice models. However, constructing such categories systematically and identifying microscopic interactions that realize a target topological order remain challenging. Here, we couple large language model agents with rule-based verification and numerical investigation to guide method development and candidate construction. We demonstrate the power of this system via several breakthroughs in topological quantum matter. In category research, we resolve an open categorification problem and derive the associated topological orders, in which every non-Abelian anyon type supports qutrit encoding for universal quantum computing by braiding. In lattice research, we address the long-standing challenge of realizing pure chiral Fibonacci topological order with short-range spin interactions. In particular, we identify a candidate realization in a bilayer spin model, supported by finite-size numerical evidence. Our work demonstrates how agentic exploration can advance discovery in topological quantum matter and illustrates a framework for investigating open-ended scientific problems.",
+        "published": "2026-12-30T18:57:32Z",
+        "updated": "2026-12-30T18:57:32Z",
+        "authors": [
+          "Qicheng Tang",
+          "Liangdong Hu",
+          "Naixu Guo",
+          "Wei Zhu",
+          "Jiaqi Cai"
+        ],
+        "categories": [
+          "cond-mat.str-el",
+          "math-ph",
+          "quant-ph"
+        ],
+        "primary": "cond-mat.str-el",
+        "comment": "46 pages, 5 figures, 2 tables, including Methods and Supplementary Information. Comments are welcome",
+        "url": "https://arxiv.org/abs/2612.49146",
+        "score": 28.91,
+        "group": "Physics"
+      },
+      {
+        "id": "2612.49144",
+        "title": "Spacetime states, temporal entanglement and the Unruh effect",
+        "summary": "We study the Unruh effect through spacetime states, operators encoding quantum correlations across space and time. To this end, we first extend the recent framework of spacetime quantum mechanics from inertial to non-inertial observers, exploiting the fact that the spacetime quantization does not single out a preferred time direction. We then address the apparent obstruction posed by the Rindler horizon through two complementary constructions. First, we consider a spacetime state defined on a strip with compactified Euclidean time and show that its normal modes are off-shell. Using their discrete index, we recover Unruh thermality, the thermofield double state as a time-reversed spacetime state, and the usual Unruh modes. Second, we use Lorentz boosts, which generate Rindler time translations within the wedge, to extend the bulk definition of the Rindler spacetime state to all of Minkowski spacetime. Partial traces of this global state reveal how spectral properties and non-Hermiticity encode complementary information about entanglement and causal propagation within and across the Rindler horizons. Finally, we explore spacetime states reduced to worldlines of accelerated observers. We show numerically that the real part of the second Rényi pseudo-entropy grows extensively in proper time when retaining the full trajectory, while saturating when only the endpoints are retained. This extensive scaling coexists with a logarithmic temporal area law as a function of the elapsed time measured by an inertial clock meeting the observer at both endpoints. Taken together, our results show that the standard canonical description of the Unruh effect captures only one aspect of a much richer structure of quantum correlations in spacetime.",
+        "published": "2026-12-30T18:57:16Z",
+        "updated": "2026-12-30T18:57:16Z",
+        "authors": [
+          "L. Manzo",
+          "N. L. Diaz"
+        ],
+        "categories": [
+          "hep-th",
+          "gr-qc",
+          "quant-ph"
+        ],
+        "primary": "hep-th",
+        "comment": "69 pages, 10 figures, 1 table. Comments welcome",
+        "url": "https://arxiv.org/abs/2612.49144",
+        "score": 22.91,
+        "group": "Physics"
+      },
+      {
+        "id": "2612.49135",
+        "title": "Precision test of leading stringy corrections in polarized IKKT holography: a tale of two edges",
+        "summary": "Fuzzy-sphere saddles of the polarized IKKT matrix model are conjectured to be dual to smooth type IIB geometries determined by an electrostatic potential. We test this duality at order $α'^3$, comparing the planar free energy against the recently completed tree-level correction to type IIB supergravity. On the matrix model side, Wiener-Hopf factorization localizes the $ζ(3)$ correction to the edges of each eigenvalue density. On the gravity side, all 31,450 nonzero eight-derivative terms collapse on shell to a total derivative, localizing the $α'^3$ on-shell action to the conductor rims up to a boundary contribution at the asymptotic D-instanton puncture. Both the eigenvalue edges and the conductor rims are branch points of the same holomorphic potential, and the two calculations yield the same residue at each branch point. Using a variational argument and cluster additivity, we argue that boundary and backreaction terms cancel the remaining puncture contribution.",
+        "published": "2026-12-30T18:55:56Z",
+        "updated": "2026-12-30T18:55:56Z",
+        "authors": [
+          "Hewei Frederic Jia"
+        ],
+        "categories": [
+          "hep-th"
+        ],
+        "primary": "hep-th",
+        "comment": "9 pages, 1 figure; companion repository at https://github.com/heweifred/polarized-ikkt-alpha3",
+        "url": "https://arxiv.org/abs/2612.49135",
+        "score": 19.91,
+        "group": "Physics"
+      },
+      {
+        "id": "2612.49122",
+        "title": "Accelerating Neural Quantum States learning with Hamiltonian geometry",
+        "summary": "Neural Quantum States have achieved state-of-the-art accuracy in solving quantum many-body problems. To accelerate calculations, optimization algorithms are undergoing renewed scrutiny. In this work, we design a novel geometry capturing the global shape of the energy landscape to guide the optimization process. We demonstrate the versatility of the resulting Decisional Gradient Descent on discrete spin lattices and continuous nuclear systems, finding more robust and faster convergence than Stochastic Reconfiguration, with up to an order of magnitude fewer iterations for atomic nuclei. This demonstrates its potential to accelerate Neural Quantum States in realistic physics applications.",
+        "published": "2026-12-30T18:52:19Z",
+        "updated": "2026-12-30T18:52:19Z",
+        "authors": [
+          "M. Drissi",
+          "J. Rozalén Sarmiento",
+          "A. Rios"
+        ],
+        "categories": [
+          "nucl-th",
+          "quant-ph"
+        ],
+        "primary": "nucl-th",
+        "comment": "31 pages, 21 figures, 20 tables",
+        "url": "https://arxiv.org/abs/2612.49122",
+        "score": 24.4,
+        "group": "Physics"
+      },
+      {
+        "id": "2612.49071",
+        "title": "A Toda for massive IIA",
+        "summary": "We classify all solutions of massive IIA supergravity on $\\mathrm{AdS}_4\\times M_6$ that preserve at least $\\mathcal{N}=3$ supersymmetry. In particular, we show that the metric and the fluxes can be written in terms of a single function that obeys a deformation of the $\\mathrm{SU}(\\infty)$-Toda equation. Among the separable solutions of this PDE we find a family where $M_6$ has the topology of $\\mathbb{CP}^3$ and that interpolates between ABJM and an $\\mathcal{N}=3$ massive IIA solution on $\\mathrm{AdS}_4\\times S^6/\\mathbb{Z}_2$. Its free energy, at large $N$, matches that of $\\mathcal{N}=3$ Chern-Simons-matter theories $\\mathrm{U}(N)_{k_1}\\times \\mathrm{U}(N)_{k_2}$ whose levels sum to the Romans mass, and we conjecture this family to be their gravity dual; we argue that adding D6-branes wrapping $\\mathrm{AdS}_4\\times \\mathbb{RP}^3$ at one end of the $\\mathbb{CP}^3$ corresponds to adding flavours in the dual field theory. Among non-separable solutions of the PDE, we find that the axisymmetric ones are governed by a deformation of the Joyce equation. Interestingly, we discover that the Page charges only depend on data along the symmetry axis, and that the free energy of these families agrees with that of $\\mathcal{N}=3$ Chern-Simons-matter necklaces $\\mathrm{U}(N)_{k_1}\\times\\cdots\\times \\mathrm{U}(N)_{k_n}$ whose Chern-Simons levels sum to the Romans mass; when the Romans mass is non-zero and $n \\geq 3$, we provide numerical evidence that these solutions exist.",
+        "published": "2026-12-30T18:38:41Z",
+        "updated": "2026-12-30T18:38:41Z",
+        "authors": [
+          "Matteo Kevin Crisafio"
+        ],
+        "categories": [
+          "hep-th"
+        ],
+        "primary": "hep-th",
+        "comment": "57 pages, 6 figures, 4 tables",
+        "url": "https://arxiv.org/abs/2612.49071",
+        "score": 19.88,
+        "group": "Physics"
+      }
+    ],
+    "Econ": [
+      {
+        "id": "2612.48842",
+        "title": "Tail Weight Beyond Volatility:The Lepto Ratio of U.S. Daily Stock Returns, 1926-2026",
+        "summary": "Lepto-regression, a regression tree of a variable on itself, splits sample variance into a macro-variance that no tree of a given depth can exceed and a residual lepto-variance. We study the 1-bit lepto ratio, lepto-variance as a share of total variance, in each of 100 fiscal years of daily U.S. market excess returns, 1926-2026. First, the Gaussian lepto ratio is $1-2/π\\approx 36.34\\%$, the optimal-grouping constant of Cox (1957), and for any distribution, and exactly in any sample, the lepto ratio is bounded above by $1-G^2$, where $G$ is Geary's ratio. Second, the annual lepto ratio is a scale-free measure of tail weight, explained by log-kurtosis ($R^2=0.81$) and better by $1-G^2$ ($R^2=0.93$), but not by volatility, skewness or time. Third, standardizing returns by ex-ante GARCH and GJR-GARCH-$t$ volatility removes only 25-31% of the within-year excess over the Gaussian benchmark, against about 61% of the excess of the pooled 58% ratio: across years the ratio mainly reflects volatility differences, within years fat-tailed, jump-like shocks. The standardized ratios match the fitted Student-$t$ ($ν\\approx 6$) on average but reject it in 22 of 100 years, in both directions: tail shape varies over time.",
+        "published": "2026-12-30T16:49:32Z",
+        "updated": "2026-12-30T16:49:32Z",
+        "authors": [
+          "Vassilis Polimenis"
+        ],
+        "categories": [
+          "q-fin.ST",
+          "econ.EM",
+          "q-fin.RM"
+        ],
+        "primary": "q-fin.ST",
+        "comment": "[13] pages, 5 figures. Presented at [IBA SBS 5th International Conference, Karachi, Nov 2026]",
+        "url": "https://arxiv.org/abs/2612.48842",
+        "score": 16.73,
+        "group": "Econ"
+      },
+      {
+        "id": "2612.48738",
+        "title": "When Labels Are Scarce: Synthetic Supervision for Financial Text Analysis",
+        "summary": "We examine whether synthetic training data can help researchers construct economically informative measures from financial text when human-labelled data are scarce, costly to obtain, or proprietary. We develop a generate-tag-consensus procedure that uses generative language models to construct labelled financial text across six classification tasks. Despite differences in sentence-level classification accuracy, our sentiment classifier and the human-supervised benchmark produce highly correlated measures of executive tone across 27,295 earnings calls and yield similar positive coefficients in separate regressions of three-day abnormal returns. On human-labelled synthetic text, our classifiers outperform the available benchmarks for forward-looking statements and four-category ESG classification. Our findings suggest that synthetic supervision offers a practical approach to constructing reproducible measures from financial text through deterministic inference and highlight the importance of validating these measures in their intended empirical applications.",
+        "published": "2026-12-30T16:07:57Z",
+        "updated": "2026-12-30T16:07:57Z",
+        "authors": [
+          "Eghbal Rahimikia",
+          "Kai Zhang",
+          "Ser-Huang Poon"
+        ],
+        "categories": [
+          "q-fin.GN",
+          "cs.CL",
+          "q-fin.ST",
+          "stat.ML"
+        ],
+        "primary": "q-fin.GN",
+        "comment": "",
+        "url": "https://arxiv.org/abs/2612.48738",
+        "score": 21.17,
+        "group": "Econ"
+      },
+      {
+        "id": "2612.47398",
+        "title": "What the Trading Desk Knows: Knowledge and Practice Gaps in LLM Option Valuation",
+        "summary": "Adding a reference document to the prompt is a common way to fix a language model's errors on technical calculations. We ask what such a document must contain to help. We separate two causes of error: a knowledge gap, where the model does not know the method, and a practice gap, where several valid methods exist and the answer depends on which one a trading desk uses in practice, a choice the question never states. We test claude-opus-5 and gemini-3.1-flash-lite on 65 option-valuation questions covering volatility surfaces, lattice pricing and higher-order Greeks. Each question is asked twice, with and without one inserted document, and graded against a reference answer fixed before any model call. The two models need different things from the document. It closes Flash-Lite's knowledge gaps on the Greek questions, which Opus already answers correctly without it. It closes Opus's practice gaps on the surface and lattice questions, where Opus knows the method but not which convention to use; on the lattice questions Flash-Lite stays wrong either way. Opus's lattice failures are refusals: it finds the gap in the question and names the standard fix, but applies it only once the document states the convention. We also find that a model's own numerical self-check catches a missing formula but often misses a misread question. As models get stronger, what they need from a document shifts from methods to conventions.",
+        "published": "2026-12-29T21:52:23Z",
+        "updated": "2026-12-29T21:52:23Z",
+        "authors": [
+          "Abhinav Arora",
+          "Nandan Seth",
+          "Min Heo",
+          "Neisarg Dave"
+        ],
+        "categories": [
+          "q-fin.ST",
+          "cs.AI",
+          "cs.CL",
+          "q-fin.CP",
+          "q-fin.MF"
+        ],
+        "primary": "q-fin.ST",
+        "comment": "Accepted at the FinFM Workshop, AAAI 2027. 11 pages",
+        "url": "https://arxiv.org/abs/2612.47398",
+        "score": 18.15,
+        "group": "Econ"
+      },
+      {
+        "id": "2612.47386",
+        "title": "A Hilbert space perspective on the virtue of complexity in return prediction",
+        "summary": "Recently, complex models have been applied successfully to return prediction and the construction of trading strategies, with the Sharpe ratio increasing with model complexity. Kelly, Malamud and Zhou (2024) analyse this \\emph{virtue of complexity} through a sequence of finite-dimensional models, and empirically demonstrate the success of trading strategies based on random Fourier features. We show that their theoretical framework has structural limitations. It assumes stochastic coefficients independent of the signals, and a specific scaling of the coefficients and signals with the number of parameters. We prove that, with an additional linear nesting condition, the systematic components of the finite-dimensional models cannot converge in probability, putting in doubt their interpretation as increasingly rich approximations of a true returns model. When we assume an infinite-dimensional model consistent with random feature and kernel methods, we prove that the Sharpe ratios of timing strategies based on ridge regression approximations converge in probability to the supremum of the Sharpe ratios of all linear timing strategies with coefficients in any space over which we minimise in the ridge regression. The result is exact for Gaussian signals and asymptotic in the low signal-to-noise ratio limit. In line with the standard theory of Tikhonov regularisation, and in contrast to the non-vanishing shrinkage of Kelly, Malamud and Zhou (2024), we require the shrinkage to vanish sufficiently slowly as the sample and parameter counts go to infinity, and the parameter count can grow arbitrarily quickly in the sample count. Numerical experiments support our theoretical results.",
+        "published": "2026-12-29T21:33:19Z",
+        "updated": "2026-12-29T21:33:19Z",
+        "authors": [
+          "Philipp Doersek"
+        ],
+        "categories": [
+          "q-fin.PM",
+          "math.PR",
+          "math.ST",
+          "q-fin.ST"
+        ],
+        "primary": "q-fin.PM",
+        "comment": "",
+        "url": "https://arxiv.org/abs/2612.47386",
+        "score": 16.63,
+        "group": "Econ"
+      },
+      {
+        "id": "2612.47177",
+        "title": "Stochastic control without dynamic programming: direct optimization over combinations of path features",
+        "summary": "Many control and reinforcement learning problems aim to steer a state $X$ along an optimal trajectory, and requiring $X$ to follow a Markovian stochastic differential equation is only one way to do so. Instead, we parameterize the state $X$ via a bounded linear operator acting on controls that weight exogenous, possibly non-Markovian features chosen offline. This formulation covers Volterra integral and signature features. When the nested operator ranges are dense in a prescribed closed subspace of $\\overline{\\mathcal{H}}_T^2(\\mathbb{R}^{d})$ - the space of $\\mathbb{R}^{d}$-valued square-integrable progressively measurable processes on $[0,T]$ (including the full space) - our formulation asymptotically achieves the minimal expected running and terminal cost for convex, coercive losses on that subspace. By contrast, for quadratic tracking starting away from an attainable constant target, a controlled diffusion in a family sharing a common drift-diffusion domination condition suffer a strict gap even when optimizing the drift and diffusion coefficients over the family. For smooth convex running and terminal costs, our formulation makes the state linear in the control and the objective convex; at fixed resolution, exact forward-backward splitting achieves $\\varepsilon>0$ objective accuracy in $\\mathcal{O}(\\varepsilon^{-1})$ iterations (and geometric convergence under a strongly convex penalty) without dynamic programming. We numerically evaluate our framework on a flat linear-quadratic problem which admits a closed-form solution, and on a signal-adaptive liquidation problem in mathematical finance, comparing against an approximate dynamic programming benchmark.",
+        "published": "2026-12-29T18:56:14Z",
+        "updated": "2026-12-29T18:56:14Z",
+        "authors": [
+          "Anastasis Kratsios",
+          "Chong Liu",
+          "Giulia Livieri",
+          "Philipp Schmocker"
+        ],
+        "categories": [
+          "math.OC",
+          "q-fin.MF"
+        ],
+        "primary": "math.OC",
+        "comment": "42 pages, 2 figures, 1 table",
+        "url": "https://arxiv.org/abs/2612.47177",
+        "score": 22.41,
+        "group": "Econ"
+      },
+      {
+        "id": "2612.45911",
+        "title": "Real Returns, Misleading Lessons: Experience Mirage in Financial LLM Agents",
+        "summary": "We identify experience mirage in financial large language model (LLM) agents: even real trading experiences can provide unreliable or harmful guidance. Combining statistical analyses with controlled interventions, our multi-year evaluations across six memory methods, three LLMs, and three market datasets show that this problem arises during both memory formation and memory reuse. During memory formation, trading returns reflect both market movements and trading actions. Agents may remember a profitable rebalance as a success even when it earned less than leaving holdings unchanged. During memory reuse, a lesson from a trade that outperformed its reference can lower the next decision's net return, even when the agent sees current market conditions and past reuse outcomes. Controlled experiments show that models can accurately select useful experiences when the rules for applying them are clear or can be learned from sufficient examples. In real markets, however, models still struggle to identify which experiences benefit current decisions, even when they state the conditions for reuse and check whether the current context matches. Stronger reasoning also does not consistently improve returns: it sometimes avoids harmful choices but can reduce returns by missing more profitable opportunities. Reliable financial memory requires correctly evaluating past actions and judging whether their lessons apply to current decisions. Our source code is available at https://github.com/AgenticFinLab/Experience-Mirage .",
+        "published": "2026-12-29T04:27:27Z",
+        "updated": "2026-12-29T04:27:27Z",
+        "authors": [
+          "Yuxuan Zhao",
+          "Sijia Chen"
+        ],
+        "categories": [
+          "cs.AI",
+          "q-fin.PM"
+        ],
+        "primary": "cs.AI",
+        "comment": "39 pages, 15 figures. Code and experimental results are available at https://github.com/AgenticFinLab/Experience-Mirage",
+        "url": "https://arxiv.org/abs/2612.45911",
+        "score": 24.2,
+        "group": "Econ"
+      },
+      {
+        "id": "2612.44938",
+        "title": "Émery generative adversarial networks",
+        "summary": "We develop a generative adversarial framework for approximating semimartingales in the Émery topology using parametrized families of generators and discriminators defined in terms of neural networks. To characterize the resulting optimization problem, we construct two families of metrics inducing the Émery topology, one of which is based solely on terminal values of stochastic integrals. We show that the supremum defining each metric may be taken over the same countable family of elementary predictable discriminators with coefficients represented by feedforward neural networks. For any driving semimartingale, we use such networks to construct a dense sequence of generators in the corresponding space of stochastic integrals. Under additional assumptions on the driving semimartingale, we identify a linear projection onto this space that is simultaneously optimal for all the metrics considered and characterize the irreducible approximation error via the total variation of the difference between a semimartingale and its projection. Furthermore, we derive disintegration formulas expressing distances and optimal approximation errors under initial enlargement of the filtration as averages of their conditional counterparts. Numerical experiments with a stochastic volatility model illustrate how the approximation error depends on the information available to the generators and on the underlying filtration.",
+        "published": "2026-12-28T14:42:01Z",
+        "updated": "2026-12-28T14:42:01Z",
+        "authors": [
+          "Aleksandar Arandjelović"
+        ],
+        "categories": [
+          "math.PR",
+          "q-fin.MF",
+          "stat.ML"
+        ],
+        "primary": "math.PR",
+        "comment": "",
+        "url": "https://arxiv.org/abs/2612.44938",
+        "score": 18.55,
+        "group": "Econ"
+      },
+      {
+        "id": "2612.44673",
+        "title": "Hüsler--Reiss meet Black--Scholes",
+        "summary": "A Hüsler--Reiss distribution is uniquely determined within its family by its bivariate margins. We ask whether these margins also determine the joint distribution among all max-stable distributions with the same univariate margins. The answer depends on the geometry of the variogram. Represent its entries as squared Euclidean distances between points whose affine span has dimension $q\\ge1$. We show that the margins of order $q+1$ determine the joint distribution uniquely, whereas those of order $q$ leave infinitely many possibilities, even if all extremal coefficients are known. The uniqueness proof uses the connection between the Hüsler--Reiss distribution and the Black--Scholes formula for European call options. At unit forward price, integrating the excess of the undiscounted call price over intrinsic value with respect to log strike gives a relative entropy. For a Hüsler--Reiss pair it equals half the squared distance between the two points. This connection also leads to an identification problem in financial mathematics. For two assets, the prices of individual calls and exchange options at all strikes determine the joint distribution at maturity under the pricing measure if they agree with those of a one-factor Black--Scholes model. In contrast, if the Gaussian log returns in the reference model have a nonsingular covariance matrix, the same option prices do not even determine the price of a call on the maximum of the two assets. We also derive sharp bounds on stable tail dependence functions in terms of extremal coefficients and discuss their interpretation in statistical decision theory.",
+        "published": "2026-12-28T11:26:43Z",
+        "updated": "2026-12-28T11:26:43Z",
+        "authors": [
+          "Ilya Molchanov",
+          "Michael Schmutz"
+        ],
+        "categories": [
+          "math.PR",
+          "math.ST",
+          "q-fin.MF"
+        ],
+        "primary": "math.PR",
+        "comment": "30 pages",
+        "url": "https://arxiv.org/abs/2612.44673",
+        "score": 18.28,
+        "group": "Econ"
+      },
+      {
+        "id": "2612.44333",
+        "title": "QuantitativeFinance-Bench: Benchmarking AI Agents on Real-World Quantitative Finance Tasks",
+        "summary": "Evaluating language models on quantitative finance tasks is challenging because such tasks require simultaneous mathematical rigor, domain expertise, and data engineering in a single executable artifact. We introduce QuantitativeFinance-Bench (QF-Bench), an execution-grounded benchmark for the computational core of professional quantitative finance. We have four main contributions. First, we curate 86 practitioner-authored tasks spanning derivatives pricing, fixed income, credit, risk management, factor research, backtesting, microstructure, and financial NLP. Each task is executed in a network-isolated Docker container with real financial data. Second, we introduce a hierarchical verification framework with more than 3,300 assertions across 86 tasks. These assertions encode domain-specific checks, including no-arbitrage bounds, put-call parity, and convergence diagnostics that are not captured by generic code-level tests. Third, we define Finance-Zero, a non-agentic baseline for difficulty calibration, and introduce automated error attribution for Computation, Convention, and Mislabeling errors. Fourth, we evaluate 38 Finance-Zero base-model configurations and 9 production CLI-agent configurations, finding that the best system achieves 61.7% pass@1 while the single-call baseline reaches 42.6%. A run passes only when all required deliverables and verifier checkpoints succeed.",
+        "published": "2026-12-28T06:38:34Z",
+        "updated": "2026-12-28T06:38:34Z",
+        "authors": [
+          "Zeyu Cao",
+          "Jessica Zhao",
+          "Ke Bai",
+          "Zhikang Dong",
+          "Shaosai Huang",
+          "Xiangning Lin",
+          "Yizhuo He",
+          "Yunfei Zhang",
+          "Jingyi Jia",
+          "Pawel Polak",
+          "Raphael Douady",
+          "Boqin Yuan",
+          "Hanwen Xing",
+          "Julien Yu",
+          "Minxuan Hu",
+          "Xin Lan",
+          "Youting Wang",
+          "Ziheng Chen",
+          "Guanming Liu",
+          "Yang Zhao",
+          "Wentao Gao",
+          "Jacqueline J. Pang",
+          "Peixuan Liu",
+          "Rui Lu",
+          "Shenbo Xu",
+          "Mingjun Sun",
+          "Yinchen Wu",
+          "Xiangyi Li",
+          "Zhihao Ouyang"
+        ],
+        "categories": [
+          "cs.AI",
+          "q-fin.GN"
+        ],
+        "primary": "cs.AI",
+        "comment": "",
+        "url": "https://arxiv.org/abs/2612.44333",
+        "score": 19.38,
+        "group": "Econ"
+      },
+      {
+        "id": "2612.42523",
+        "title": "A Survey of AI Agents in Financial Fraud Detection",
+        "summary": "Financial fraud detection requires institutions to assess risk, investigate suspicious activity, and adapt detection strategies as fraud patterns evolve. This survey examines how reinforcement learning agents and large language model (LLM) agents support these decisions. We propose a taxonomy that organizes 16 tasks across five domains, including transaction fraud, application and identity fraud, payment scams, merchant and seller fraud, and illicit fund flows. We identify two recurring mechanisms through which agents improve fraud detection and investigation. Within individual cases, agents use intermediate evidence to guide subsequent inquiries and interventions. Across cases, they use historical feedback to refine detection rules and optimize predictive models. We compare representative approaches against their respective baselines and examine commonly used benchmarks, labeling strategies, and evaluation metrics. Our analysis identifies reported improvements in detection accuracy, intervention timing, and investigative efficiency. However, evidence of their impact on actual financial losses remains limited. We discuss open research challenges in evaluating agent performance under realistic operational constraints.",
+        "published": "2026-12-26T04:08:52Z",
+        "updated": "2026-12-26T04:08:52Z",
+        "authors": [
+          "Nan Jiang",
+          "Yunbai Zhang",
+          "Yuhan Ren",
+          "Heze Ma"
+        ],
+        "categories": [
+          "q-fin.GN"
+        ],
+        "primary": "q-fin.GN",
+        "comment": "18 pages, 10 figures, 3 tables",
+        "url": "https://arxiv.org/abs/2612.42523",
+        "score": 19.68,
+        "group": "Econ"
+      }
+    ]
+  },
+  "selected": [
+    {
+      "id": "2612.49146",
+      "title": "Agentic exploration of topological quantum matter",
+      "summary": "Topological quantum matter exhibits anyons with fractional statistics, which has potential applications in topological quantum computation. The fusion and braiding of these anyons are mathematically described by tensor categories and physically verifiable in microscopic lattice models. However, constructing such categories systematically and identifying microscopic interactions that realize a target topological order remain challenging. Here, we couple large language model agents with rule-based verification and numerical investigation to guide method development and candidate construction. We demonstrate the power of this system via several breakthroughs in topological quantum matter. In category research, we resolve an open categorification problem and derive the associated topological orders, in which every non-Abelian anyon type supports qutrit encoding for universal quantum computing by braiding. In lattice research, we address the long-standing challenge of realizing pure chiral Fibonacci topological order with short-range spin interactions. In particular, we identify a candidate realization in a bilayer spin model, supported by finite-size numerical evidence. Our work demonstrates how agentic exploration can advance discovery in topological quantum matter and illustrates a framework for investigating open-ended scientific problems.",
+      "published": "2026-12-30T18:57:32Z",
+      "updated": "2026-12-30T18:57:32Z",
+      "authors": [
+        "Qicheng Tang",
+        "Liangdong Hu",
+        "Naixu Guo",
+        "Wei Zhu",
+        "Jiaqi Cai"
+      ],
+      "categories": [
+        "cond-mat.str-el",
+        "math-ph",
+        "quant-ph"
+      ],
+      "primary": "cond-mat.str-el",
+      "comment": "46 pages, 5 figures, 2 tables, including Methods and Supplementary Information. Comments are welcome",
+      "url": "https://arxiv.org/abs/2612.49146",
+      "score": 28.91,
+      "group": "Physics"
+    },
+    {
+      "id": "2612.49144",
+      "title": "Spacetime states, temporal entanglement and the Unruh effect",
+      "summary": "We study the Unruh effect through spacetime states, operators encoding quantum correlations across space and time. To this end, we first extend the recent framework of spacetime quantum mechanics from inertial to non-inertial observers, exploiting the fact that the spacetime quantization does not single out a preferred time direction. We then address the apparent obstruction posed by the Rindler horizon through two complementary constructions. First, we consider a spacetime state defined on a strip with compactified Euclidean time and show that its normal modes are off-shell. Using their discrete index, we recover Unruh thermality, the thermofield double state as a time-reversed spacetime state, and the usual Unruh modes. Second, we use Lorentz boosts, which generate Rindler time translations within the wedge, to extend the bulk definition of the Rindler spacetime state to all of Minkowski spacetime. Partial traces of this global state reveal how spectral properties and non-Hermiticity encode complementary information about entanglement and causal propagation within and across the Rindler horizons. Finally, we explore spacetime states reduced to worldlines of accelerated observers. We show numerically that the real part of the second Rényi pseudo-entropy grows extensively in proper time when retaining the full trajectory, while saturating when only the endpoints are retained. This extensive scaling coexists with a logarithmic temporal area law as a function of the elapsed time measured by an inertial clock meeting the observer at both endpoints. Taken together, our results show that the standard canonical description of the Unruh effect captures only one aspect of a much richer structure of quantum correlations in spacetime.",
+      "published": "2026-12-30T18:57:16Z",
+      "updated": "2026-12-30T18:57:16Z",
+      "authors": [
+        "L. Manzo",
+        "N. L. Diaz"
+      ],
+      "categories": [
+        "hep-th",
+        "gr-qc",
+        "quant-ph"
+      ],
+      "primary": "hep-th",
+      "comment": "69 pages, 10 figures, 1 table. Comments welcome",
+      "url": "https://arxiv.org/abs/2612.49144",
+      "score": 22.91,
+      "group": "Physics"
+    },
+    {
+      "id": "2612.49135",
+      "title": "Precision test of leading stringy corrections in polarized IKKT holography: a tale of two edges",
+      "summary": "Fuzzy-sphere saddles of the polarized IKKT matrix model are conjectured to be dual to smooth type IIB geometries determined by an electrostatic potential. We test this duality at order $α'^3$, comparing the planar free energy against the recently completed tree-level correction to type IIB supergravity. On the matrix model side, Wiener-Hopf factorization localizes the $ζ(3)$ correction to the edges of each eigenvalue density. On the gravity side, all 31,450 nonzero eight-derivative terms collapse on shell to a total derivative, localizing the $α'^3$ on-shell action to the conductor rims up to a boundary contribution at the asymptotic D-instanton puncture. Both the eigenvalue edges and the conductor rims are branch points of the same holomorphic potential, and the two calculations yield the same residue at each branch point. Using a variational argument and cluster additivity, we argue that boundary and backreaction terms cancel the remaining puncture contribution.",
+      "published": "2026-12-30T18:55:56Z",
+      "updated": "2026-12-30T18:55:56Z",
+      "authors": [
+        "Hewei Frederic Jia"
+      ],
+      "categories": [
+        "hep-th"
+      ],
+      "primary": "hep-th",
+      "comment": "9 pages, 1 figure; companion repository at https://github.com/heweifred/polarized-ikkt-alpha3",
+      "url": "https://arxiv.org/abs/2612.49135",
+      "score": 19.91,
+      "group": "Physics"
+    },
+    {
+      "id": "2612.49122",
+      "title": "Accelerating Neural Quantum States learning with Hamiltonian geometry",
+      "summary": "Neural Quantum States have achieved state-of-the-art accuracy in solving quantum many-body problems. To accelerate calculations, optimization algorithms are undergoing renewed scrutiny. In this work, we design a novel geometry capturing the global shape of the energy landscape to guide the optimization process. We demonstrate the versatility of the resulting Decisional Gradient Descent on discrete spin lattices and continuous nuclear systems, finding more robust and faster convergence than Stochastic Reconfiguration, with up to an order of magnitude fewer iterations for atomic nuclei. This demonstrates its potential to accelerate Neural Quantum States in realistic physics applications.",
+      "published": "2026-12-30T18:52:19Z",
+      "updated": "2026-12-30T18:52:19Z",
+      "authors": [
+        "M. Drissi",
+        "J. Rozalén Sarmiento",
+        "A. Rios"
+      ],
+      "categories": [
+        "nucl-th",
+        "quant-ph"
+      ],
+      "primary": "nucl-th",
+      "comment": "31 pages, 21 figures, 20 tables",
+      "url": "https://arxiv.org/abs/2612.49122",
+      "score": 24.4,
+      "group": "Physics"
+    },
+    {
+      "id": "2612.49071",
+      "title": "A Toda for massive IIA",
+      "summary": "We classify all solutions of massive IIA supergravity on $\\mathrm{AdS}_4\\times M_6$ that preserve at least $\\mathcal{N}=3$ supersymmetry. In particular, we show that the metric and the fluxes can be written in terms of a single function that obeys a deformation of the $\\mathrm{SU}(\\infty)$-Toda equation. Among the separable solutions of this PDE we find a family where $M_6$ has the topology of $\\mathbb{CP}^3$ and that interpolates between ABJM and an $\\mathcal{N}=3$ massive IIA solution on $\\mathrm{AdS}_4\\times S^6/\\mathbb{Z}_2$. Its free energy, at large $N$, matches that of $\\mathcal{N}=3$ Chern-Simons-matter theories $\\mathrm{U}(N)_{k_1}\\times \\mathrm{U}(N)_{k_2}$ whose levels sum to the Romans mass, and we conjecture this family to be their gravity dual; we argue that adding D6-branes wrapping $\\mathrm{AdS}_4\\times \\mathbb{RP}^3$ at one end of the $\\mathbb{CP}^3$ corresponds to adding flavours in the dual field theory. Among non-separable solutions of the PDE, we find that the axisymmetric ones are governed by a deformation of the Joyce equation. Interestingly, we discover that the Page charges only depend on data along the symmetry axis, and that the free energy of these families agrees with that of $\\mathcal{N}=3$ Chern-Simons-matter necklaces $\\mathrm{U}(N)_{k_1}\\times\\cdots\\times \\mathrm{U}(N)_{k_n}$ whose Chern-Simons levels sum to the Romans mass; when the Romans mass is non-zero and $n \\geq 3$, we provide numerical evidence that these solutions exist.",
+      "published": "2026-12-30T18:38:41Z",
+      "updated": "2026-12-30T18:38:41Z",
+      "authors": [
+        "Matteo Kevin Crisafio"
+      ],
+      "categories": [
+        "hep-th"
+      ],
+      "primary": "hep-th",
+      "comment": "57 pages, 6 figures, 4 tables",
+      "url": "https://arxiv.org/abs/2612.49071",
+      "score": 19.88,
+      "group": "Physics"
+    },
+    {
+      "id": "2612.49095",
+      "title": "Extension of twisted pluricanonical sections on smooth Kähler families",
+      "summary": "In this paper, we prove an extension theorem of pluricanonical sections twisted by holomorphic line bundles equipped with semi-positive singular Hermitian metrics on smooth Kähler families, which gives an affirmative answer to a conjecture of Demailly.",
+      "published": "2026-12-30T18:44:32Z",
+      "updated": "2026-12-30T18:44:32Z",
+      "authors": [
+        "Chenghao Qing",
+        "Xiangyu Zhou",
+        "Langfeng Zhu"
+      ],
+      "categories": [
+        "math.CV",
+        "math.AG",
+        "math.DG"
+      ],
+      "primary": "math.CV",
+      "comment": "",
+      "url": "https://arxiv.org/abs/2612.49095",
+      "score": 19.89,
+      "group": "Math"
+    },
+    {
+      "id": "2612.49094",
+      "title": "Convexity and Schur positivity",
+      "summary": "We prove a Schur positive generalization of the four functions theorem of Halikias, Klartag and Slomka, for a family of operations on partitions indexed by contractions of $\\mathbb{Z}$. This gives a correlation inequality version of Speyer's inequality, formerly the conjecture of Lam, Postnikov and Pylyavskyy. As special cases, we give a new proof of the Ahlswede--Daykin--Schur inequality of Chan, Chen, Pak and Soskin and prove their conjectured Schur positive version of the Klartag--Lehec inequality. As an application, we prove that stable and dual stable Grothendieck polynomials are $L$-log-concave in the Schur order. The proof combines the scalar inequality of Halikias, Klartag and Slomka with Speyer's skeps for Littlewood--Richardson coefficients.",
+      "published": "2026-12-30T18:44:19Z",
+      "updated": "2026-12-30T18:44:19Z",
+      "authors": [
+        "Jike Liu"
+      ],
+      "categories": [
+        "math.CO"
+      ],
+      "primary": "math.CO",
+      "comment": "22 pages, 3 figures",
+      "url": "https://arxiv.org/abs/2612.49094",
+      "score": 22.89,
+      "group": "Math"
+    },
+    {
+      "id": "2612.48979",
+      "title": "Functional CLT for zigzag persistent Betti numbers in dynamic Boolean models",
+      "summary": "In the dynamic Boolean model, random convex grains arrive at the points of a homogeneous Poisson process and remain active for random lifetimes. We use zigzag persistence to track topological features using the nerve of the family of active grains. Under a subcritical connectivity condition ensuring exponential decay of long space-time connections, we prove a functional central limit theorem (CLT) for the two-parameter field of zigzag persistent Betti numbers. As the spatial window grows, the centered counts, divided by the square root of the window volume, converge in the Skorokhod topology to a mean-zero Gaussian field. The proof combines spatial stabilization with a two-parameter tightness criterion of Davydov and Zitikis. As special cases, we also obtain a functional CLT in the monotone model, where all lifetimes are infinite, and a functional CLT for ordinary Betti numbers. In simulations, we assess the Normal approximation in finite windows, investigate its behavior beyond the monotone percolation threshold, and study the power of tests based on persistent Betti numbers to detect clustering and repulsion. We then apply the same tests to real microscopy images of black silicon etched for different durations. Among the spatial models considered, we obtain the closest agreement with the observed Betti numbers for a perturbed square lattice.",
+      "published": "2026-12-30T17:53:52Z",
+      "updated": "2026-12-30T17:53:52Z",
+      "authors": [
+        "Nikolaj N. Lundbye",
+        "Rasmus S. Davidsen",
+        "Christian Hirsch"
+      ],
+      "categories": [
+        "math.PR"
+      ],
+      "primary": "math.PR",
+      "comment": "59 pages, 17 figures, 9 tables",
+      "url": "https://arxiv.org/abs/2612.48979",
+      "score": 19.82,
+      "group": "Math"
+    },
+    {
+      "id": "2612.48916",
+      "title": "On sets with many determined $(d+1)$-rich hyperplanes",
+      "summary": "Let $d\\ge3$. For a finite set $S\\subset\\Bbb P^d(\\Bbb R)$ and $k\\ge d$, we call a hyperplane $H$ determined $k$-rich if it contains exactly $k$ points of $S$ and is spanned by these points. We give a geometric characterization of the real algebraic curves $C$ of degree at most $r$ that support arbitrarily large $n$-point sets determining $Θ(n^d)$ distinct determined $(d+1)$-rich hyperplanes. In fact, it suffices that some set of $n$ points on $C$ determines at least $c_{d,r}n^{d-2/7}$ such hyperplanes. We show that every such curve $C$ contains a geometrically connected subcurve $γ$ of degree $d'+1$ spanning a projective subspace $\\Bbb P^{d'}$, with $d'\\ge2$ and $γ_{\\Bbb C}$ minimal of arithmetic genus one. If $γ$ is reducible, its irreducible components have one of two possible intersection patterns over $\\Bbb C$. Either all components meet at a single common point and nowhere else, or they admit a cyclic ordering in which consecutive components meet in distinct points and no other intersections occur. Our proof combines the Elekes-Szabó theorem, web geometry, and the geometry of algebraic curves contained in quadrics. We give three applications. First, for points on a curve of bounded degree in $\\Bbb R^d$, $d\\ge2$, many determined $(d+2)$-rich hyperspheres force the curve, up to inversion, to contain a subcurve whose span has even dimension $d'$ and whose spherical degree is $d'/2+1$. Second, suppose $d\\ge3$. Under a local general-position assumption, many determined $(d+2)$-rich hyperplanes force the projective closure of the curve to contain $d+2$ concurrent lines. Our final application concerns polynomial interpolation in several variables, a classical topic in approximation theory. For $d\\ge3$ we characterize real algebraic curves in $\\Bbb P^d_{\\Bbb R}$ containing points whose dual hyperplanes define generalized principal lattices of arbitrarily large degree.",
+      "published": "2026-12-30T17:26:32Z",
+      "updated": "2026-12-30T17:26:32Z",
+      "authors": [
+        "Mehdi Makhul",
+        "Konrad J. Swanepoel"
+      ],
+      "categories": [
+        "math.CO",
+        "math.AG",
+        "math.MG"
+      ],
+      "primary": "math.CO",
+      "comment": "69 pages",
+      "url": "https://arxiv.org/abs/2612.48916",
+      "score": 22.78,
+      "group": "Math"
+    },
+    {
+      "id": "2612.48896",
+      "title": "Riemann--Hurwitz and Geometric Singularities via Arithmetic Tensor Geometry",
+      "summary": "Ramification and inseparable genus change both contribute to the variation of genus under finite covers of regular curves. For every finite cover $f\\colon X\\to Y$ of regular projective integral curves over a field $k$, we construct a global loss function $\\mathcal L_f$ satisfying \\[ χ_k(X)=n_sχ_k(Y)-\\mathcal L_f'(0), \\] where $n_s$ is the separable degree and $χ_k$ is the Euler characteristic of the structure sheaf. This extends the classical Riemann--Hurwitz formula to arbitrary finite covers. The correction term $\\mathcal L_f'(0)$ combines ramification and genus change. We show how higher derivatives can distinguish these two contributions. By conductor duality, the higher odd derivatives at zero depend only on $X$ and the inseparable degree $q$. In characteristic $p>0$, the even derivatives at zero recover all nontrivial ramification indices of a tame separable factor, counted with residue degree multiplicities. For geometrically integral $X$ and $q>1$, the higher odd derivatives together with $q$ determine the inseparable genus drop modulo $q(p-1)/2$, a sharp refinement of Tate's genus change theorem. When $q>1+(\\mathcal L_f'(0))^2$, the first two derivatives at zero and $q$ determine the full geometric genus drop. The global loss recovers the geometric delta invariants with multiplicities whenever $2δ_{\\max}<q$. In characteristic two, the first bound is asymptotically sharp and the second is sharp. For $q=2$ and every $m\\ge1$, we construct degree-four covers with identical loss and arithmetic genus $2m$ but geometric genera ranging from $0$ to $m$.",
+      "published": "2026-12-30T17:15:00Z",
+      "updated": "2026-12-30T17:15:00Z",
+      "authors": [
+        "Chongning Wang"
+      ],
+      "categories": [
+        "math.AG",
+        "math.AC",
+        "math.NT"
+      ],
+      "primary": "math.AG",
+      "comment": "27 pages, 2 figures",
+      "url": "https://arxiv.org/abs/2612.48896",
+      "score": 19.77,
+      "group": "Math"
+    },
+    {
+      "id": "2612.48842",
+      "title": "Tail Weight Beyond Volatility:The Lepto Ratio of U.S. Daily Stock Returns, 1926-2026",
+      "summary": "Lepto-regression, a regression tree of a variable on itself, splits sample variance into a macro-variance that no tree of a given depth can exceed and a residual lepto-variance. We study the 1-bit lepto ratio, lepto-variance as a share of total variance, in each of 100 fiscal years of daily U.S. market excess returns, 1926-2026. First, the Gaussian lepto ratio is $1-2/π\\approx 36.34\\%$, the optimal-grouping constant of Cox (1957), and for any distribution, and exactly in any sample, the lepto ratio is bounded above by $1-G^2$, where $G$ is Geary's ratio. Second, the annual lepto ratio is a scale-free measure of tail weight, explained by log-kurtosis ($R^2=0.81$) and better by $1-G^2$ ($R^2=0.93$), but not by volatility, skewness or time. Third, standardizing returns by ex-ante GARCH and GJR-GARCH-$t$ volatility removes only 25-31% of the within-year excess over the Gaussian benchmark, against about 61% of the excess of the pooled 58% ratio: across years the ratio mainly reflects volatility differences, within years fat-tailed, jump-like shocks. The standardized ratios match the fitted Student-$t$ ($ν\\approx 6$) on average but reject it in 22 of 100 years, in both directions: tail shape varies over time.",
+      "published": "2026-12-30T16:49:32Z",
+      "updated": "2026-12-30T16:49:32Z",
+      "authors": [
+        "Vassilis Polimenis"
+      ],
+      "categories": [
+        "q-fin.ST",
+        "econ.EM",
+        "q-fin.RM"
+      ],
+      "primary": "q-fin.ST",
+      "comment": "[13] pages, 5 figures. Presented at [IBA SBS 5th International Conference, Karachi, Nov 2026]",
+      "url": "https://arxiv.org/abs/2612.48842",
+      "score": 16.73,
+      "group": "Econ"
+    },
+    {
+      "id": "2612.48738",
+      "title": "When Labels Are Scarce: Synthetic Supervision for Financial Text Analysis",
+      "summary": "We examine whether synthetic training data can help researchers construct economically informative measures from financial text when human-labelled data are scarce, costly to obtain, or proprietary. We develop a generate-tag-consensus procedure that uses generative language models to construct labelled financial text across six classification tasks. Despite differences in sentence-level classification accuracy, our sentiment classifier and the human-supervised benchmark produce highly correlated measures of executive tone across 27,295 earnings calls and yield similar positive coefficients in separate regressions of three-day abnormal returns. On human-labelled synthetic text, our classifiers outperform the available benchmarks for forward-looking statements and four-category ESG classification. Our findings suggest that synthetic supervision offers a practical approach to constructing reproducible measures from financial text through deterministic inference and highlight the importance of validating these measures in their intended empirical applications.",
+      "published": "2026-12-30T16:07:57Z",
+      "updated": "2026-12-30T16:07:57Z",
+      "authors": [
+        "Eghbal Rahimikia",
+        "Kai Zhang",
+        "Ser-Huang Poon"
+      ],
+      "categories": [
+        "q-fin.GN",
+        "cs.CL",
+        "q-fin.ST",
+        "stat.ML"
+      ],
+      "primary": "q-fin.GN",
+      "comment": "",
+      "url": "https://arxiv.org/abs/2612.48738",
+      "score": 21.17,
+      "group": "Econ"
+    },
+    {
+      "id": "2612.47398",
+      "title": "What the Trading Desk Knows: Knowledge and Practice Gaps in LLM Option Valuation",
+      "summary": "Adding a reference document to the prompt is a common way to fix a language model's errors on technical calculations. We ask what such a document must contain to help. We separate two causes of error: a knowledge gap, where the model does not know the method, and a practice gap, where several valid methods exist and the answer depends on which one a trading desk uses in practice, a choice the question never states. We test claude-opus-5 and gemini-3.1-flash-lite on 65 option-valuation questions covering volatility surfaces, lattice pricing and higher-order Greeks. Each question is asked twice, with and without one inserted document, and graded against a reference answer fixed before any model call. The two models need different things from the document. It closes Flash-Lite's knowledge gaps on the Greek questions, which Opus already answers correctly without it. It closes Opus's practice gaps on the surface and lattice questions, where Opus knows the method but not which convention to use; on the lattice questions Flash-Lite stays wrong either way. Opus's lattice failures are refusals: it finds the gap in the question and names the standard fix, but applies it only once the document states the convention. We also find that a model's own numerical self-check catches a missing formula but often misses a misread question. As models get stronger, what they need from a document shifts from methods to conventions.",
+      "published": "2026-12-29T21:52:23Z",
+      "updated": "2026-12-29T21:52:23Z",
+      "authors": [
+        "Abhinav Arora",
+        "Nandan Seth",
+        "Min Heo",
+        "Neisarg Dave"
+      ],
+      "categories": [
+        "q-fin.ST",
+        "cs.AI",
+        "cs.CL",
+        "q-fin.CP",
+        "q-fin.MF"
+      ],
+      "primary": "q-fin.ST",
+      "comment": "Accepted at the FinFM Workshop, AAAI 2027. 11 pages",
+      "url": "https://arxiv.org/abs/2612.47398",
+      "score": 18.15,
+      "group": "Econ"
+    },
+    {
+      "id": "2612.47386",
+      "title": "A Hilbert space perspective on the virtue of complexity in return prediction",
+      "summary": "Recently, complex models have been applied successfully to return prediction and the construction of trading strategies, with the Sharpe ratio increasing with model complexity. Kelly, Malamud and Zhou (2024) analyse this \\emph{virtue of complexity} through a sequence of finite-dimensional models, and empirically demonstrate the success of trading strategies based on random Fourier features. We show that their theoretical framework has structural limitations. It assumes stochastic coefficients independent of the signals, and a specific scaling of the coefficients and signals with the number of parameters. We prove that, with an additional linear nesting condition, the systematic components of the finite-dimensional models cannot converge in probability, putting in doubt their interpretation as increasingly rich approximations of a true returns model. When we assume an infinite-dimensional model consistent with random feature and kernel methods, we prove that the Sharpe ratios of timing strategies based on ridge regression approximations converge in probability to the supremum of the Sharpe ratios of all linear timing strategies with coefficients in any space over which we minimise in the ridge regression. The result is exact for Gaussian signals and asymptotic in the low signal-to-noise ratio limit. In line with the standard theory of Tikhonov regularisation, and in contrast to the non-vanishing shrinkage of Kelly, Malamud and Zhou (2024), we require the shrinkage to vanish sufficiently slowly as the sample and parameter counts go to infinity, and the parameter count can grow arbitrarily quickly in the sample count. Numerical experiments support our theoretical results.",
+      "published": "2026-12-29T21:33:19Z",
+      "updated": "2026-12-29T21:33:19Z",
+      "authors": [
+        "Philipp Doersek"
+      ],
+      "categories": [
+        "q-fin.PM",
+        "math.PR",
+        "math.ST",
+        "q-fin.ST"
+      ],
+      "primary": "q-fin.PM",
+      "comment": "",
+      "url": "https://arxiv.org/abs/2612.47386",
+      "score": 16.63,
+      "group": "Econ"
+    },
+    {
+      "id": "2612.47177",
+      "title": "Stochastic control without dynamic programming: direct optimization over combinations of path features",
+      "summary": "Many control and reinforcement learning problems aim to steer a state $X$ along an optimal trajectory, and requiring $X$ to follow a Markovian stochastic differential equation is only one way to do so. Instead, we parameterize the state $X$ via a bounded linear operator acting on controls that weight exogenous, possibly non-Markovian features chosen offline. This formulation covers Volterra integral and signature features. When the nested operator ranges are dense in a prescribed closed subspace of $\\overline{\\mathcal{H}}_T^2(\\mathbb{R}^{d})$ - the space of $\\mathbb{R}^{d}$-valued square-integrable progressively measurable processes on $[0,T]$ (including the full space) - our formulation asymptotically achieves the minimal expected running and terminal cost for convex, coercive losses on that subspace. By contrast, for quadratic tracking starting away from an attainable constant target, a controlled diffusion in a family sharing a common drift-diffusion domination condition suffer a strict gap even when optimizing the drift and diffusion coefficients over the family. For smooth convex running and terminal costs, our formulation makes the state linear in the control and the objective convex; at fixed resolution, exact forward-backward splitting achieves $\\varepsilon>0$ objective accuracy in $\\mathcal{O}(\\varepsilon^{-1})$ iterations (and geometric convergence under a strongly convex penalty) without dynamic programming. We numerically evaluate our framework on a flat linear-quadratic problem which admits a closed-form solution, and on a signal-adaptive liquidation problem in mathematical finance, comparing against an approximate dynamic programming benchmark.",
+      "published": "2026-12-29T18:56:14Z",
+      "updated": "2026-12-29T18:56:14Z",
+      "authors": [
+        "Anastasis Kratsios",
+        "Chong Liu",
+        "Giulia Livieri",
+        "Philipp Schmocker"
+      ],
+      "categories": [
+        "math.OC",
+        "q-fin.MF"
+      ],
+      "primary": "math.OC",
+      "comment": "42 pages, 2 figures, 1 table",
+      "url": "https://arxiv.org/abs/2612.47177",
+      "score": 22.41,
+      "group": "Econ"
+    },
+    {
+      "id": "2612.45911",
+      "title": "Real Returns, Misleading Lessons: Experience Mirage in Financial LLM Agents",
+      "summary": "We identify experience mirage in financial large language model (LLM) agents: even real trading experiences can provide unreliable or harmful guidance. Combining statistical analyses with controlled interventions, our multi-year evaluations across six memory methods, three LLMs, and three market datasets show that this problem arises during both memory formation and memory reuse. During memory formation, trading returns reflect both market movements and trading actions. Agents may remember a profitable rebalance as a success even when it earned less than leaving holdings unchanged. During memory reuse, a lesson from a trade that outperformed its reference can lower the next decision's net return, even when the agent sees current market conditions and past reuse outcomes. Controlled experiments show that models can accurately select useful experiences when the rules for applying them are clear or can be learned from sufficient examples. In real markets, however, models still struggle to identify which experiences benefit current decisions, even when they state the conditions for reuse and check whether the current context matches. Stronger reasoning also does not consistently improve returns: it sometimes avoids harmful choices but can reduce returns by missing more profitable opportunities. Reliable financial memory requires correctly evaluating past actions and judging whether their lessons apply to current decisions. Our source code is available at https://github.com/AgenticFinLab/Experience-Mirage .",
+      "published": "2026-12-29T04:27:27Z",
+      "updated": "2026-12-29T04:27:27Z",
+      "authors": [
+        "Yuxuan Zhao",
+        "Sijia Chen"
+      ],
+      "categories": [
+        "cs.AI",
+        "q-fin.PM"
+      ],
+      "primary": "cs.AI",
+      "comment": "39 pages, 15 figures. Code and experimental results are available at https://github.com/AgenticFinLab/Experience-Mirage",
+      "url": "https://arxiv.org/abs/2612.45911",
+      "score": 24.2,
+      "group": "Econ"
+    },
+    {
+      "id": "2612.44938",
+      "title": "Émery generative adversarial networks",
+      "summary": "We develop a generative adversarial framework for approximating semimartingales in the Émery topology using parametrized families of generators and discriminators defined in terms of neural networks. To characterize the resulting optimization problem, we construct two families of metrics inducing the Émery topology, one of which is based solely on terminal values of stochastic integrals. We show that the supremum defining each metric may be taken over the same countable family of elementary predictable discriminators with coefficients represented by feedforward neural networks. For any driving semimartingale, we use such networks to construct a dense sequence of generators in the corresponding space of stochastic integrals. Under additional assumptions on the driving semimartingale, we identify a linear projection onto this space that is simultaneously optimal for all the metrics considered and characterize the irreducible approximation error via the total variation of the difference between a semimartingale and its projection. Furthermore, we derive disintegration formulas expressing distances and optimal approximation errors under initial enlargement of the filtration as averages of their conditional counterparts. Numerical experiments with a stochastic volatility model illustrate how the approximation error depends on the information available to the generators and on the underlying filtration.",
+      "published": "2026-12-28T14:42:01Z",
+      "updated": "2026-12-28T14:42:01Z",
+      "authors": [
+        "Aleksandar Arandjelović"
+      ],
+      "categories": [
+        "math.PR",
+        "q-fin.MF",
+        "stat.ML"
+      ],
+      "primary": "math.PR",
+      "comment": "",
+      "url": "https://arxiv.org/abs/2612.44938",
+      "score": 18.55,
+      "group": "Econ"
+    },
+    {
+      "id": "2612.44673",
+      "title": "Hüsler--Reiss meet Black--Scholes",
+      "summary": "A Hüsler--Reiss distribution is uniquely determined within its family by its bivariate margins. We ask whether these margins also determine the joint distribution among all max-stable distributions with the same univariate margins. The answer depends on the geometry of the variogram. Represent its entries as squared Euclidean distances between points whose affine span has dimension $q\\ge1$. We show that the margins of order $q+1$ determine the joint distribution uniquely, whereas those of order $q$ leave infinitely many possibilities, even if all extremal coefficients are known. The uniqueness proof uses the connection between the Hüsler--Reiss distribution and the Black--Scholes formula for European call options. At unit forward price, integrating the excess of the undiscounted call price over intrinsic value with respect to log strike gives a relative entropy. For a Hüsler--Reiss pair it equals half the squared distance between the two points. This connection also leads to an identification problem in financial mathematics. For two assets, the prices of individual calls and exchange options at all strikes determine the joint distribution at maturity under the pricing measure if they agree with those of a one-factor Black--Scholes model. In contrast, if the Gaussian log returns in the reference model have a nonsingular covariance matrix, the same option prices do not even determine the price of a call on the maximum of the two assets. We also derive sharp bounds on stable tail dependence functions in terms of extremal coefficients and discuss their interpretation in statistical decision theory.",
+      "published": "2026-12-28T11:26:43Z",
+      "updated": "2026-12-28T11:26:43Z",
+      "authors": [
+        "Ilya Molchanov",
+        "Michael Schmutz"
+      ],
+      "categories": [
+        "math.PR",
+        "math.ST",
+        "q-fin.MF"
+      ],
+      "primary": "math.PR",
+      "comment": "30 pages",
+      "url": "https://arxiv.org/abs/2612.44673",
+      "score": 18.28,
+      "group": "Econ"
+    },
+    {
+      "id": "2612.44333",
+      "title": "QuantitativeFinance-Bench: Benchmarking AI Agents on Real-World Quantitative Finance Tasks",
+      "summary": "Evaluating language models on quantitative finance tasks is challenging because such tasks require simultaneous mathematical rigor, domain expertise, and data engineering in a single executable artifact. We introduce QuantitativeFinance-Bench (QF-Bench), an execution-grounded benchmark for the computational core of professional quantitative finance. We have four main contributions. First, we curate 86 practitioner-authored tasks spanning derivatives pricing, fixed income, credit, risk management, factor research, backtesting, microstructure, and financial NLP. Each task is executed in a network-isolated Docker container with real financial data. Second, we introduce a hierarchical verification framework with more than 3,300 assertions across 86 tasks. These assertions encode domain-specific checks, including no-arbitrage bounds, put-call parity, and convergence diagnostics that are not captured by generic code-level tests. Third, we define Finance-Zero, a non-agentic baseline for difficulty calibration, and introduce automated error attribution for Computation, Convention, and Mislabeling errors. Fourth, we evaluate 38 Finance-Zero base-model configurations and 9 production CLI-agent configurations, finding that the best system achieves 61.7% pass@1 while the single-call baseline reaches 42.6%. A run passes only when all required deliverables and verifier checkpoints succeed.",
+      "published": "2026-12-28T06:38:34Z",
+      "updated": "2026-12-28T06:38:34Z",
+      "authors": [
+        "Zeyu Cao",
+        "Jessica Zhao",
+        "Ke Bai",
+        "Zhikang Dong",
+        "Shaosai Huang",
+        "Xiangning Lin",
+        "Yizhuo He",
+        "Yunfei Zhang",
+        "Jingyi Jia",
+        "Pawel Polak",
+        "Raphael Douady",
+        "Boqin Yuan",
+        "Hanwen Xing",
+        "Julien Yu",
+        "Minxuan Hu",
+        "Xin Lan",
+        "Youting Wang",
+        "Ziheng Chen",
+        "Guanming Liu",
+        "Yang Zhao",
+        "Wentao Gao",
+        "Jacqueline J. Pang",
+        "Peixuan Liu",
+        "Rui Lu",
+        "Shenbo Xu",
+        "Mingjun Sun",
+        "Yinchen Wu",
+        "Xiangyi Li",
+        "Zhihao Ouyang"
+      ],
+      "categories": [
+        "cs.AI",
+        "q-fin.GN"
+      ],
+      "primary": "cs.AI",
+      "comment": "",
+      "url": "https://arxiv.org/abs/2612.44333",
+      "score": 19.38,
+      "group": "Econ"
+    },
+    {
+      "id": "2612.42523",
+      "title": "A Survey of AI Agents in Financial Fraud Detection",
+      "summary": "Financial fraud detection requires institutions to assess risk, investigate suspicious activity, and adapt detection strategies as fraud patterns evolve. This survey examines how reinforcement learning agents and large language model (LLM) agents support these decisions. We propose a taxonomy that organizes 16 tasks across five domains, including transaction fraud, application and identity fraud, payment scams, merchant and seller fraud, and illicit fund flows. We identify two recurring mechanisms through which agents improve fraud detection and investigation. Within individual cases, agents use intermediate evidence to guide subsequent inquiries and interventions. Across cases, they use historical feedback to refine detection rules and optimize predictive models. We compare representative approaches against their respective baselines and examine commonly used benchmarks, labeling strategies, and evaluation metrics. Our analysis identifies reported improvements in detection accuracy, intervention timing, and investigative efficiency. However, evidence of their impact on actual financial losses remains limited. We discuss open research challenges in evaluating agent performance under realistic operational constraints.",
+      "published": "2026-12-26T04:08:52Z",
+      "updated": "2026-12-26T04:08:52Z",
+      "authors": [
+        "Nan Jiang",
+        "Yunbai Zhang",
+        "Yuhan Ren",
+        "Heze Ma"
+      ],
+      "categories": [
+        "q-fin.GN"
+      ],
+      "primary": "q-fin.GN",
+      "comment": "18 pages, 10 figures, 3 tables",
+      "url": "https://arxiv.org/abs/2612.42523",
+      "score": 19.68,
+      "group": "Econ"
+    }
+  ]
+}
