@@ -2,6 +2,25 @@
   "schemaVersion": 1,
   "publications": [
     {
+      "workflow": "market-quant",
+      "runId": "20270101_002220",
+      "slug": "market-2027-01-01",
+      "category": "market",
+      "date": "2027-01-01",
+      "file": "market/2027-01-01.md",
+      "title": "2027-01-01 市场量化日报｜指数收涨但广度不足，结构性行情延续",
+      "cover": "/assets/published/market-quant/2027-01-01/cover.svg",
+      "publishedAt": "2026-12-31T16:22:20.251Z",
+      "bundle": "plugins/workflows/market-quant/outbox/20270101_002220",
+      "checks": {
+        "dataDate": "2026-12-31",
+        "sources": 3,
+        "symbols": 14,
+        "regime": "中性偏弱",
+        "score": 43.3
+      }
+    },
+    {
       "workflow": "arxiv-daily",
       "runId": "20261231_160304",
       "slug": "arxiv-2026-12-31",
@@ -499,5 +518,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-31T08:03:04.799Z"
+  "updatedAt": "2026-12-31T16:22:20.251Z"
 }
