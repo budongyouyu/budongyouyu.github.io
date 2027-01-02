@@ -1,8 +1,8 @@
 {
   "lastRun": {
-    "date": "2027-01-01 16:26",
+    "date": "2027-01-02 15:49",
     "status": "ok",
-    "duration": "181.1s",
+    "duration": "188.6s",
     "papers": 20,
     "groups": {
       "Math": 5,
@@ -11,12 +11,29 @@
     },
     "heatNode": "2026-12-31",
     "heatFields": 7,
-    "post": "outbox/20270101_162619/post.md",
-    "bundle": "outbox/20270101_162619",
-    "runId": "20270101_162619",
-    "headline": "BKL猜想获证，金融LLM智能体引反思"
+    "post": "outbox/20270102_154926/post.md",
+    "bundle": "outbox/20270102_154926",
+    "runId": "20270102_154926",
+    "headline": "BKL猜想获证，金融AI治理成焦点"
   },
   "history": [
+    {
+      "date": "2027-01-02 15:49",
+      "status": "ok",
+      "duration": "",
+      "papers": 20,
+      "groups": {
+        "Math": 5,
+        "Physics": 5,
+        "Econ": 10
+      },
+      "heatNode": "2026-12-31",
+      "heatFields": 7,
+      "post": "outbox/20270102_154926/post.md",
+      "bundle": "outbox/20270102_154926",
+      "runId": "20270102_154926",
+      "headline": "BKL猜想获证，金融AI治理成焦点"
+    },
     {
       "date": "2027-01-01 16:26",
       "status": "ok",
@@ -335,22 +352,7 @@
       "bundle": "outbox/arxiv-daily/test-arxiv-bundle",
       "runId": "test-arxiv-bundle",
       "headline": "当 AI 份额趋稳，数学与理论物理在降温"
-    },
-    {
-      "date": "2026-12-12 13:58",
-      "status": "ok",
-      "duration": "",
-      "papers": 10,
-      "groups": {
-        "Math": 5,
-        "Physics": 5
-      },
-      "heatNode": "2026-12-10",
-      "heatFields": 6,
-      "post": "content/arxiv/2026-12-12.md",
-      "runId": "20261212_135716",
-      "headline": "当 AI 份额趋稳，数学与理论物理在降温"
     }
   ],
-  "updatedAt": "2027-01-01T16:26:19"
+  "updatedAt": "2027-01-02T15:49:26"
 }

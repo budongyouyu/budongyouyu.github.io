@@ -1,0 +1,870 @@
+{
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-02T15:49:02",
+  "pool": 40,
+  "perGroup": 5,
+  "groups": {
+    "Math": [
+      {
+        "id": "2612.51153",
+        "title": "KPZ fluctuations of periodic TASEP",
+        "summary": "We develop a new solution method for periodic TASEP, based on an extension of the explicit biorthogonalization method introduced in [MQR21] for TASEP on the line and generalized in [MR23; MR25] to several of its variants. It yields formulas for the fixed-time multipoint distributions of the model with general initial data. A key ingredient is the family of Grothendieck polynomials of Motegi and Sakai, for which we derive a Fredholm determinant representation suited to the study of their asymptotics. We then carry out the asymptotic analysis of our formulas in the relaxation regime corresponding to the ring size $L$ and time $t$ scaling as $t\\sim L^{3/2}$. This leads to an independent proof of the convergence of the multipoint distributions, together with an explicit formula for the limit, which gives the fixed-time finite-dimensional distributions of the periodic KPZ fixed point. In the one-point case with periodic narrow wedge initial condition, the limiting formula coincides with that of Baik and Liu [BL18], while in the multipoint case it takes a different form from those obtained recently in [BLL26]: it is given by a single contour integral of a product of two Fredholm determinants, with the points entering through an extended kernel as for the KPZ fixed point on the line. Based on our formula, we also provide a direct derivation of the convergence of the periodic KPZ fixed point to the KPZ fixed point on the line as the period tends to infinity.",
+        "published": "2026-12-31T18:51:19Z",
+        "updated": "2026-12-31T18:51:19Z",
+        "authors": [
+          "Konstantin Matetski",
+          "Daniel Remenik"
+        ],
+        "categories": [
+          "math.PR",
+          "math-ph"
+        ],
+        "primary": "math.PR",
+        "comment": "",
+        "url": "https://arxiv.org/abs/2612.51153",
+        "score": 16.42,
+        "group": "Math"
+      },
+      {
+        "id": "2612.51146",
+        "title": "Proof of the Belinski-Khalatnikov-Lifshitz conjecture",
+        "summary": "We establish the Belinski-Khalatnikov-Lifshitz (BKL) conjecture for the vacuum Einstein equations. This conjecture describes the generic fate of observers approaching a cosmological singularity. On a spatial ball, we construct a probability measure on initial data with Gevrey regularity by projecting a Gaussian measure onto the set of solutions to the Hamiltonian and momentum constraints. We prove that these data admit a Gevrey-regular Cauchy development in which, with positive probability: a positive fraction (in spatial dimension at least 4) or a maximal-dimensional set (in spatial dimension 3) of future-directed timelike geodesic observers reach a curvature singularity in finite proper time. Along these worldlines the geometry exhibits the predicted BKL behavior and there exists a frame which diagonalizes the spatial metric and has a non-degenerate limit in spatial coordinates transported by the normal flow. In the causal past of each such worldline, the terms involving spatial derivatives become subleading and the geometry is described by successive approximate Kasner epochs and Bianchi II bounces, as predicted by physicists. The BKL map governs the transitions across gravitational bounces, which occur infinitely many times in spatial dimensions between 3 and 9 and only finitely many times in higher dimensions. Moreover, for dimensions 4 to 9, the fraction of observers tends to one when initial data is restricted to be deep in the rolling regime, which we define. We estimate the expected fraction of excluded observers by relying on sensitivity of billiard trajectories to their initial data. For all observers who avoid these non-generic phenomena, our method relies on Gevrey estimates for existence and stability, both at the linearized and nonlinear levels.",
+        "published": "2026-12-31T18:50:38Z",
+        "updated": "2026-12-31T18:50:38Z",
+        "authors": [
+          "Bruno Le Floch",
+          "Philippe G. LeFloch"
+        ],
+        "categories": [
+          "gr-qc",
+          "math.AP"
+        ],
+        "primary": "gr-qc",
+        "comment": "677 pages",
+        "url": "https://arxiv.org/abs/2612.51146",
+        "score": 19.42,
+        "group": "Math"
+      },
+      {
+        "id": "2612.51126",
+        "title": "The Glauber dynamics mixes rapidly on $(Δ+2)$-colorings",
+        "summary": "We prove Jerrum's conjecture for the single-site heat-bath Glauber dynamics on proper vertex colorings. For every finite simple graph on $n$ vertices of maximum degree at most $Δ>0$ and every integer $q \\ge Δ+ 2$, the relaxation time is at most $CnΔ^C$ for an absolute constant $C > 0$, yielding polynomial mixing with an absolute exponent. Conversely, for all $q \\ge Δ+ 2$ and $n \\ge 8q^3/(q-Δ)^2$, there exist bipartite graphs on $n$ vertices of maximum degree at most $Δ$ whose relaxation and mixing times are at least $cnq/(q-Δ)$. In particular, for every sufficiently large $n$, we obtain examples with $q = Δ+ 2$ for which both times are $Ω(n^{4/3})$. To prove the upper bound, we first establish a spectral gap for an auxiliary chain, the \\emph{tree dynamics}. This allows a quick finish to the proof in the $Δ=O(1)$ regime. For larger $Δ$, we first prove a color-availability lower bound. We bound the energy that can come from low-availability vertices via local recolorings. Then, the contribution from the high-availability vertices can be controlled by comparison with the tree dynamics again. The lower bound is from a bipartite construction.",
+        "published": "2026-12-31T18:44:08Z",
+        "updated": "2026-12-31T18:44:08Z",
+        "authors": [
+          "Clayton Mizgerd"
+        ],
+        "categories": [
+          "cs.DS",
+          "math.CO",
+          "math.PR"
+        ],
+        "primary": "cs.DS",
+        "comment": "41 pages, 1 figure",
+        "url": "https://arxiv.org/abs/2612.51126",
+        "score": 17.91,
+        "group": "Math"
+      },
+      {
+        "id": "2612.51080",
+        "title": "$\\mathcal{R}(p,q)-$deformed Bose-Einstein and Fermi-Dirac statistics of two quantum gases of spin $\\left(\\frac{1}{2}\\right)$ type: hypergeometric representation, probability distributions and conditional entropies",
+        "summary": "In our previous study of the $\\mathcal{R}(p,q)-$deformed beta functions of the first and second kind, we established their closed forms and the probability laws that they define. In this article, we show that these two functions describe the statistical physics of two quantum gases with equidistant levels. The function of the first kind is the grand partition function of a Bose gas; that of the second kind is the discrete Mellin transform of the inverse of that of a Fermi gas. When the fugacity fluctuates according to the deformed beta laws, one deformed Pólya urn realizes both gases. The generating functions of the particle numbers are then ${}_{2}φ_{1}$ hypergeometric series with opposite first parameters: the normalization of the fermions is the Chu-Vandermonde summation, that of the bosons the Gauss summation, and conditioning on the fugacity gives Heine's transformation. We compute the laws of prediction and retrodiction, the conditional expectations and covariances, and the uncertainty that remains on the fugacity once all levels have been observed. The fugacity and the particle number form a pair of coupled modes whose partition function is the beta function. A level of the Fermi gas, empty or occupied, has only two states: it is of spin $\\left(\\frac{1}{2}\\right)$ type. Finally, we obtain the conditional and relative Shannon entropies of the two gases, and a deformed entropy that composes like the deformed numbers.",
+        "published": "2026-12-31T18:26:45Z",
+        "updated": "2026-12-31T18:26:45Z",
+        "authors": [
+          "Kawèyim Lankpetre",
+          "Isiaka Aremua",
+          "Joseph Désiré Bukweli Kyemba"
+        ],
+        "categories": [
+          "math-ph",
+          "math.PR",
+          "math.QA",
+          "quant-ph"
+        ],
+        "primary": "math-ph",
+        "comment": "",
+        "url": "https://arxiv.org/abs/2612.51080",
+        "score": 19.39,
+        "group": "Math"
+      },
+      {
+        "id": "2612.51065",
+        "title": "Sharp energy estimates for the elastic confinement problem",
+        "summary": "We construct smooth embedded disks of radius $r_0$ and thickness $2h$ confined in a ball of radius $ηr_0$, for every $0<η<1$ and all sufficiently small $h/r_0$, with stretching at most $C(η)h^2$ and bending at most $C(η)\\log(r_0/h)$. Hence the energy per unit thickness is at most of order $h^2\\log(r_0/h)$, which disproves our conjecture of 2008 that it is of order $h^{5/3}$ for small $η$. Together with the lower bound of Conti and Dondl this gives the optimal energy scaling in the two- and three-dimensional confinement problems. The construction rests on a solution of the von Kármán membrane equation with prescribed mean compression, periodic height and distributional Hessian in weak $L^2$. The interactions with large language models that led to this construction are described in the introduction.",
+        "published": "2026-12-31T18:18:50Z",
+        "updated": "2026-12-31T18:18:50Z",
+        "authors": [
+          "Sergio Conti",
+          "Francesco Maggi"
+        ],
+        "categories": [
+          "math.AP"
+        ],
+        "primary": "math.AP",
+        "comment": "",
+        "url": "https://arxiv.org/abs/2612.51065",
+        "score": 20.87,
+        "group": "Math"
+      }
+    ],
+    "Physics": [
+      {
+        "id": "2612.51198",
+        "title": "Spherical reduction of five-dimensional Chern-Simons gravity with torsion: black holes, cosmology, and semiclassical backreaction",
+        "summary": "We perform a spherical reduction of five-dimensional $SO(4,2)$ Chern-Simons gravity on the three-sphere, treating the vielbein and spin connection as independent fields. In the resulting two-dimensional dilaton theory, axial torsion on the symmetry spheres can remain nonzero when the two-dimensional contorsion vanishes. We classify vacuum solutions admitting a Killing vector and identify the branch containing BTZ-type black holes. We derive the null-shell junction conditions and apply them to BTZ collapse. An ordinary ingoing shell changes the mass parameter while preserving the squared axial torsion $θ^2$. A $δ'$ contribution to the stress tensor permits the infalling contorsion current to change $θ^2$. We classify the solutions with matter according to the components of the contorsion current and examine scalar, spinor, electromagnetic, and ideal-fluid sources. In the sourced branch with nonzero axial torsion and vanishing contorsion current, the trace of the matter stress tensor diverges at a Killing horizon. The BTZ solutions exhibit this stress singularity even though the two-dimensional metric extends smoothly across the horizon. A massive real scalar yields an expanding two-dimensional de Sitter metric, while the internal sphere undergoes successive collapses. Finally, we include Polyakov-Liouville backreaction from a conformal scalar in the Hartle-Hawking state. We solve the reduced semiclassical equations without expanding in Planck's constant and obtain two Killing horizons where the Riemannian scalar curvature and the quantum stress trace diverge. For suitable parameters, the metric, dilaton, and $θ^2$ can be matched continuously across both horizons. The torsion invariant has no common finite limit across either horizon.",
+        "published": "2026-12-31T18:59:54Z",
+        "updated": "2026-12-31T18:59:54Z",
+        "authors": [
+          "Stefan Đorđ ević",
+          "Dušan Đorđ ević"
+        ],
+        "categories": [
+          "hep-th",
+          "gr-qc"
+        ],
+        "primary": "hep-th",
+        "comment": "79 pages, 18 figures, 2 tables",
+        "url": "https://arxiv.org/abs/2612.51198",
+        "score": 19.43,
+        "group": "Physics"
+      },
+      {
+        "id": "2612.51186",
+        "title": "On the Weak Gravity Conjecture in AdS$_5$/CFT$_4$",
+        "summary": "We study the Weak Gravity Conjecture (WGC) in AdS$_5$/CFT$_4$, focusing on its implications for multi-charge systems. We analyze matter-coupled gauged supergravity theories that admit embeddings in string/M-theory, including $U(1)^3$-gauged supergravity. The extremality region of multi-charge black holes in charge-to-mass space is generally nonspherical and is given by the convex hull of its BPS and anti-BPS faces. Remarkably, this determines the extremality bound even for non-BPS black holes. Based on these results, we propose two universal constraints on four-dimensional $\\mathcal N=1$ holographic SCFTs that admit a large $N$ limit in which a weakly coupled Einstein gravity dual emerges. The first imposes an inequality among 't Hooft anomaly coefficients, while the second bounds the flavor-to-R-charge ratios of scalar chiral primaries in terms of these coefficients. We also discuss whether these constraints can be extended to finite $N$.",
+        "published": "2026-12-31T18:57:34Z",
+        "updated": "2026-12-31T18:57:34Z",
+        "authors": [
+          "Sunjin Choi",
+          "Byoungyoon Park"
+        ],
+        "categories": [
+          "hep-th"
+        ],
+        "primary": "hep-th",
+        "comment": "36 pages + appendices, 3 figures",
+        "url": "https://arxiv.org/abs/2612.51186",
+        "score": 20.93,
+        "group": "Physics"
+      },
+      {
+        "id": "2612.51148",
+        "title": "Supervised extrapolation of quantum many-body eigenstates with neural networks",
+        "summary": "Amongst quantum manybody methods exact diagonalization enjoys the unique advantage of producing the exact eigenstates of many-body Hamiltonians when not limited by the exponential growth of the many-body Hilbert space. Here, we investigate the extent to which neural quantum states, trained on exact diagonalization data at computationally affordable sizes of strongly correlated electronic systems, can generalize to larger system sizes that lie beyond the capacity of present-day computing hardware. We develop a class of convolutional neural network quantum states (NQSs) that map each configuration of an interacting fermion system to its signed amplitude in the many-body wavefunction. As a concrete implementation, we apply this method to the one dimensional $t-t'-U$ Hubbard model, and demonstrate the NQS's capacity for approximating the manybody ground-state wavefunction at larger system sizes to within a few percentage infidelity and energy/site errors. As a method for extrapolating the manybody wavefunction itself, we show that the trained NQS can reliably reproduce observables that were not part of its training, and discuss its relevance to learning the excited states of the Hamiltonian.",
+        "published": "2026-12-31T18:50:58Z",
+        "updated": "2026-12-31T18:50:58Z",
+        "authors": [
+          "Shouvik Sur",
+          "Sayan Mitra",
+          "Chandan Setty"
+        ],
+        "categories": [
+          "cond-mat.str-el",
+          "cs.LG",
+          "physics.comp-ph",
+          "quant-ph"
+        ],
+        "primary": "cond-mat.str-el",
+        "comment": "8 pages; 4 figures",
+        "url": "https://arxiv.org/abs/2612.51148",
+        "score": 19.42,
+        "group": "Physics"
+      },
+      {
+        "id": "2612.51146",
+        "title": "Proof of the Belinski-Khalatnikov-Lifshitz conjecture",
+        "summary": "We establish the Belinski-Khalatnikov-Lifshitz (BKL) conjecture for the vacuum Einstein equations. This conjecture describes the generic fate of observers approaching a cosmological singularity. On a spatial ball, we construct a probability measure on initial data with Gevrey regularity by projecting a Gaussian measure onto the set of solutions to the Hamiltonian and momentum constraints. We prove that these data admit a Gevrey-regular Cauchy development in which, with positive probability: a positive fraction (in spatial dimension at least 4) or a maximal-dimensional set (in spatial dimension 3) of future-directed timelike geodesic observers reach a curvature singularity in finite proper time. Along these worldlines the geometry exhibits the predicted BKL behavior and there exists a frame which diagonalizes the spatial metric and has a non-degenerate limit in spatial coordinates transported by the normal flow. In the causal past of each such worldline, the terms involving spatial derivatives become subleading and the geometry is described by successive approximate Kasner epochs and Bianchi II bounces, as predicted by physicists. The BKL map governs the transitions across gravitational bounces, which occur infinitely many times in spatial dimensions between 3 and 9 and only finitely many times in higher dimensions. Moreover, for dimensions 4 to 9, the fraction of observers tends to one when initial data is restricted to be deep in the rolling regime, which we define. We estimate the expected fraction of excluded observers by relying on sensitivity of billiard trajectories to their initial data. For all observers who avoid these non-generic phenomena, our method relies on Gevrey estimates for existence and stability, both at the linearized and nonlinear levels.",
+        "published": "2026-12-31T18:50:38Z",
+        "updated": "2026-12-31T18:50:38Z",
+        "authors": [
+          "Bruno Le Floch",
+          "Philippe G. LeFloch"
+        ],
+        "categories": [
+          "gr-qc",
+          "math.AP"
+        ],
+        "primary": "gr-qc",
+        "comment": "677 pages",
+        "url": "https://arxiv.org/abs/2612.51146",
+        "score": 19.42,
+        "group": "Physics"
+      },
+      {
+        "id": "2612.51138",
+        "title": "Topological Graviton Mass Generation and Chern-Simons Graviton Scattering Amplitudes",
+        "summary": "We study the mechanism of topological mass generation in 3d topologically massive gravity (TMG). We establish a Topological Graviton Equivalence Theorem (TGRET) to uncover this mechanism. We formulate TMG in Weyl-transformed variables by introducing a compensating (unphysical) dilaton field that decouples in unitary gauge. In the Weyl-transformed TMG (WTMG), the massive graviton has one physical degree of freedom, which will be transferred to the dilaton field in the massless limit. We present the BRST quantization of the WTMG and prove the TGRET to all loop orders for the first time. The TGRET connects each $N$-point graviton scattering amplitude to the dilaton amplitude in the high-energy limit. Using the TGRET, we prove in general that the $N$-point Chern-Simons graviton amplitudes ($N \\geqslant 4$) have striking high-energy cancellations that ensure good ultraviolet behavior. In particular, the four-point and five-point graviton amplitudes respectively exhibit substantial high-energy cancellations at tree level, $E^{12}\\to E^1$ and $E^{15}\\to E^0$, in TMG.",
+        "published": "2026-12-31T18:49:20Z",
+        "updated": "2026-12-31T18:49:20Z",
+        "authors": [
+          "Hong-Xu Liu",
+          "Zi-Xuan Yi",
+          "Hong-Jian He"
+        ],
+        "categories": [
+          "hep-th",
+          "cond-mat.str-el",
+          "gr-qc",
+          "hep-ph"
+        ],
+        "primary": "hep-th",
+        "comment": "PLB published version. This Letter is the companion paper of our long paper arXiv:2512.10870 in PRD",
+        "url": "https://arxiv.org/abs/2612.51138",
+        "score": 19.42,
+        "group": "Physics"
+      }
+    ],
+    "Econ": [
+      {
+        "id": "2612.51027",
+        "title": "Nature Protecting Benchmarks",
+        "summary": "Building on the established framework of EU Climate Benchmarks, this report proposes minimum standards for three voluntary nature benchmarks: the Nature Impact Transition Benchmark (NITB), the Nature Protection Benchmark (NPB)and the Sustainable Nature Protection Benchmark (SNPB). The framework establishes measurable targets and progressive reduction pathways to eliminate portfolio exposure to economic activities with insufficiently mitigated negative impacts on biodiversity by 2050. The proposed benchmarks aim to facilitate capital mobilisation at scale, enhance transparency across nature-related investment strategies, manage biodiversity-related financial risks and incentivise companies to mitigate their adverse impacts on nature.",
+        "published": "2026-12-31T18:06:18Z",
+        "updated": "2026-12-31T18:06:18Z",
+        "authors": [
+          "Theodor F. Cojoianu",
+          "Andreas G. F. Hoepner",
+          "Fabiola I. Schneider",
+          "Gabija Zdanceviciute"
+        ],
+        "categories": [
+          "q-fin.RM",
+          "stat.AP"
+        ],
+        "primary": "q-fin.RM",
+        "comment": "33 pages, 2 equations, 3 tables, 5 graphs",
+        "url": "https://arxiv.org/abs/2612.51027",
+        "score": 13.36,
+        "group": "Econ"
+      },
+      {
+        "id": "2612.50578",
+        "title": "A coupled Brenier--Strassen Theorem for martingale transport with price impact",
+        "summary": "We construct optimal couplings and superhedging strategies for the one-period price-impact martingale optimal transport (PIMOT) problem introduced in Baytaktar et al. (2026). In this problem, the martingale constraint is replaced by a penalty on the deviation from martingality. For sufficiently small impact, we establish a Brenier--Strassen type theorem in the spirit of Gozlan and Juillet (2018), whereby every optimal coupling decomposes into a monotone transport to an intermediate law followed by a martingale coupling. Unlike in Gozlan and Juillet, the two optimization problems are coupled: the transport step determines the payoff of the martingale step, whose value in turn affects the choice of the intermediate law. Under additional regularity and dispersion assumptions and the martingale Spence--Mirrlees condition, we characterize the optimal coupling and an optimal superhedge by a coupled system of ordinary differential equations, extending the construction of Henry-Labordere and Touzi (2016). Our main tool is an exchange inequality, which can be interpreted as a monotonicity principle for an adjusted payoff.",
+        "published": "2026-12-31T14:26:46Z",
+        "updated": "2026-12-31T14:26:46Z",
+        "authors": [
+          "Erhan Bayraktar",
+          "Shuoqing Deng",
+          "Daxin Huang",
+          "Dominykas Norgilas"
+        ],
+        "categories": [
+          "math.PR",
+          "math.OC",
+          "q-fin.MF"
+        ],
+        "primary": "math.PR",
+        "comment": "",
+        "url": "https://arxiv.org/abs/2612.50578",
+        "score": 17.55,
+        "group": "Econ"
+      },
+      {
+        "id": "2612.50030",
+        "title": "ChainIT Agentic Complete Commerce: Runtime Provable Identity, Authority, Compliance, and Governed Execution for AI-Initiated Commerce",
+        "summary": "AI agents can now find products, compare terms and initiate payments for the businesses they serve, but a valid signature or API request does not establish that an agent acted within authority a verified person or organization gave it, against current compliance evidence and the exact terms approved. ChainIT Agentic Complete Commerce applies the ChainIT Transaction Truth Architecture to commerce initiated, proposed or coordinated by AI agents acting for verified principals. It separates what an agent is from what it may do, and permission to propose from authority to execute. An Agent Subject Profile identifies the registered workload and its key hierarchy; an Authority Resolution Pactvera (ARP) and an Agent Authority VDT bound the delegation by purpose, counterparties, transaction class, value and period; a Session Authorization Credential permits proposals but not payment; and only a short-lived, single-use Execution Authorization Credential, issued after a final Allow and an atomic reservation against shared limits, allows one exact transaction to be submitted through a qualified adapter. Proposals outside the agent's limits can be routed to independent human approvers without expanding the standing grant, material changes require a new decision, and uncertain submissions are reconciled before any retry. Lifecycle records are appended, never rewritten, and sealed by Valitorum at a defined terminal state. The paper extends these controls from payment to the wider commercial lifecycle, presents the ChainIT Agentic Authority Protocol (CAAP) and the proposed ChainIT Agentic Payment Protocol (CAPP), illustrates the control sequence with a worked procurement example, and separates published architecture, proposed additions, required adversarial tests and deployment governance from claims of operational availability.",
+        "published": "2026-12-31T08:07:43Z",
+        "updated": "2026-12-31T08:07:43Z",
+        "authors": [
+          "Jeremy Blackburn",
+          "Tim Hines",
+          "Matthew Koepp",
+          "Russell Lessard",
+          "Jason Patrick"
+        ],
+        "categories": [
+          "cs.CR",
+          "cs.AI",
+          "q-fin.GN"
+        ],
+        "primary": "cs.CR",
+        "comment": "ChainIT white paper CIT-AC-EWP-1.4. 46 pages, 1 figure, 8 tables. Companion papers: Provable Authority (arxiv:2610.22899), Provable Compliance (arxiv:2610.22913), Transaction Truth (arxiv:2611.24659), Distance from the Truth (arxiv:2611.34696). Project page: https://chainit.com/white-papers/",
+        "url": "https://arxiv.org/abs/2612.50030",
+        "score": 17.03,
+        "group": "Econ"
+      },
+      {
+        "id": "2612.49610",
+        "title": "Volatility Drag in Short-Maturity Options on Leveraged Exchange-Traded Funds",
+        "summary": "This paper studies short-maturity options on leveraged exchange-traded funds (LETFs). Although the effect of volatility drag on LETF returns is well understood, less is known about its impact on option prices. We first establish a new scaling rule that characterizes how leverage shapes the near-the-money implied volatility smile of LETF options as maturity tends to zero. This rule is universal in that it holds regardless of the specific model within a broad class of stochastic volatility models. We then isolate the effect of volatility drag on option prices by introducing a hypothetical benchmark that preserves the LETF's leveraged exposure and financing terms but incurs no drag. Using this benchmark, we quantify how much volatility drag reduces the prices of European, down-and-out barrier, and fixed-strike lookback calls. Our results show that volatility drag can have a substantial impact on option prices even at short maturities.",
+        "published": "2026-12-31T02:28:53Z",
+        "updated": "2026-12-31T02:28:53Z",
+        "authors": [
+          "Juhyep Lee",
+          "Hyungbin Park"
+        ],
+        "categories": [
+          "q-fin.PR",
+          "q-fin.MF"
+        ],
+        "primary": "q-fin.PR",
+        "comment": "",
+        "url": "https://arxiv.org/abs/2612.49610",
+        "score": 15.06,
+        "group": "Econ"
+      },
+      {
+        "id": "2612.49526",
+        "title": "Optimal Retirement and Annuitization via Stochastic Vitality",
+        "summary": "Traditional lifecycle models commonly rely on age-based mortality laws, which do not fully capture uncertainty in individual health dynamics. This paper develops a vitality-based mortality framework in which death occurs when a latent health reserve is depleted, so that mortality risk evolves stochastically over the life cycle. The agent optimally chooses consumption, labor supply, portfolio allocation, and the timing of irreversible annuitization under joint financial and mortality risk, with utility defined over habit-adjusted consumption and leisure. We formulate the joint control and stopping problem as a two-dimensional variational inequality. Freezing the flow term in the reduced Hamilton-Jacobi-Bellman equation yields a closed-form continuation proxy and explicit consumption, labor and portfolio rules. On the interior working branch, higher vitality volatility raises consumption and lowers labor at given wealth and vitality, with the largest consumption effect at low vitality. The separable wealth dependence yields the Merton share. The annuity payout and the feasibility of purchase vary with vitality, and the location of an optimal stopping boundary remains undetermined. Our illustrations impose a feasible annuitization threshold. A feasible strategy financed by labor income gives an independent lower bound on the wealth required for immediate annuitization to be optimal. From a societal perspective, the vitality-based framework provides a quantitative basis for studying retirement decisions under heterogeneous, personalized longevity risk, and for connecting health uncertainty to annuity demand, late-life labor supply, and the design of retirement systems in aging populations.",
+        "published": "2026-12-31T00:58:34Z",
+        "updated": "2026-12-31T00:58:34Z",
+        "authors": [
+          "Criscent Birungi",
+          "Cody Hyndman"
+        ],
+        "categories": [
+          "q-fin.MF",
+          "math.OC",
+          "q-fin.RM"
+        ],
+        "primary": "q-fin.MF",
+        "comment": "31 pages, 6 figures",
+        "url": "https://arxiv.org/abs/2612.49526",
+        "score": 13.43,
+        "group": "Econ"
+      },
+      {
+        "id": "2612.48738",
+        "title": "When Labels Are Scarce: Synthetic Supervision for Financial Text Analysis",
+        "summary": "We examine whether synthetic training data can help researchers construct economically informative measures from financial text when human-labelled data are scarce, costly to obtain, or proprietary. We develop a generate-tag-consensus procedure that uses generative language models to construct labelled financial text across six classification tasks. Despite differences in sentence-level classification accuracy, our sentiment classifier and the human-supervised benchmark produce highly correlated measures of executive tone across 27,295 earnings calls and yield similar positive coefficients in separate regressions of three-day abnormal returns. On human-labelled synthetic text, our classifiers outperform the available benchmarks for forward-looking statements and four-category ESG classification. Our findings suggest that synthetic supervision offers a practical approach to constructing reproducible measures from financial text through deterministic inference and highlight the importance of validating these measures in their intended empirical applications.",
+        "published": "2026-12-30T16:07:57Z",
+        "updated": "2026-12-30T16:07:57Z",
+        "authors": [
+          "Eghbal Rahimikia",
+          "Kai Zhang",
+          "Ser-Huang Poon"
+        ],
+        "categories": [
+          "q-fin.GN",
+          "cs.CL",
+          "q-fin.ST",
+          "stat.ML"
+        ],
+        "primary": "q-fin.GN",
+        "comment": "",
+        "url": "https://arxiv.org/abs/2612.48738",
+        "score": 17.19,
+        "group": "Econ"
+      },
+      {
+        "id": "2612.47398",
+        "title": "What the Trading Desk Knows: Knowledge and Practice Gaps in LLM Option Valuation",
+        "summary": "Adding a reference document to the prompt is a common way to fix a language model's errors on technical calculations. We ask what such a document must contain to help. We separate two causes of error: a knowledge gap, where the model does not know the method, and a practice gap, where several valid methods exist and the answer depends on which one a trading desk uses in practice, a choice the question never states. We test claude-opus-5 and gemini-3.1-flash-lite on 65 option-valuation questions covering volatility surfaces, lattice pricing and higher-order Greeks. Each question is asked twice, with and without one inserted document, and graded against a reference answer fixed before any model call. The two models need different things from the document. It closes Flash-Lite's knowledge gaps on the Greek questions, which Opus already answers correctly without it. It closes Opus's practice gaps on the surface and lattice questions, where Opus knows the method but not which convention to use; on the lattice questions Flash-Lite stays wrong either way. Opus's lattice failures are refusals: it finds the gap in the question and names the standard fix, but applies it only once the document states the convention. We also find that a model's own numerical self-check catches a missing formula but often misses a misread question. As models get stronger, what they need from a document shifts from methods to conventions.",
+        "published": "2026-12-29T21:52:23Z",
+        "updated": "2026-12-29T21:52:23Z",
+        "authors": [
+          "Abhinav Arora",
+          "Nandan Seth",
+          "Min Heo",
+          "Neisarg Dave"
+        ],
+        "categories": [
+          "q-fin.ST",
+          "cs.AI",
+          "cs.CL",
+          "q-fin.CP",
+          "q-fin.MF"
+        ],
+        "primary": "q-fin.ST",
+        "comment": "Accepted at the FinFM Workshop, AAAI 2027. 11 pages",
+        "url": "https://arxiv.org/abs/2612.47398",
+        "score": 14.17,
+        "group": "Econ"
+      },
+      {
+        "id": "2612.47177",
+        "title": "Stochastic control without dynamic programming: direct optimization over combinations of path features",
+        "summary": "Many control and reinforcement learning problems aim to steer a state $X$ along an optimal trajectory, and requiring $X$ to follow a Markovian stochastic differential equation is only one way to do so. Instead, we parameterize the state $X$ via a bounded linear operator acting on controls that weight exogenous, possibly non-Markovian features chosen offline. This formulation covers Volterra integral and signature features. When the nested operator ranges are dense in a prescribed closed subspace of $\\overline{\\mathcal{H}}_T^2(\\mathbb{R}^{d})$ - the space of $\\mathbb{R}^{d}$-valued square-integrable progressively measurable processes on $[0,T]$ (including the full space) - our formulation asymptotically achieves the minimal expected running and terminal cost for convex, coercive losses on that subspace. By contrast, for quadratic tracking starting away from an attainable constant target, a controlled diffusion in a family sharing a common drift-diffusion domination condition suffer a strict gap even when optimizing the drift and diffusion coefficients over the family. For smooth convex running and terminal costs, our formulation makes the state linear in the control and the objective convex; at fixed resolution, exact forward-backward splitting achieves $\\varepsilon>0$ objective accuracy in $\\mathcal{O}(\\varepsilon^{-1})$ iterations (and geometric convergence under a strongly convex penalty) without dynamic programming. We numerically evaluate our framework on a flat linear-quadratic problem which admits a closed-form solution, and on a signal-adaptive liquidation problem in mathematical finance, comparing against an approximate dynamic programming benchmark.",
+        "published": "2026-12-29T18:56:14Z",
+        "updated": "2026-12-29T18:56:14Z",
+        "authors": [
+          "Anastasis Kratsios",
+          "Chong Liu",
+          "Giulia Livieri",
+          "Philipp Schmocker"
+        ],
+        "categories": [
+          "math.OC",
+          "q-fin.MF"
+        ],
+        "primary": "math.OC",
+        "comment": "42 pages, 2 figures, 1 table",
+        "url": "https://arxiv.org/abs/2612.47177",
+        "score": 18.43,
+        "group": "Econ"
+      },
+      {
+        "id": "2612.45911",
+        "title": "Real Returns, Misleading Lessons: Experience Mirage in Financial LLM Agents",
+        "summary": "We identify experience mirage in financial large language model (LLM) agents: even real trading experiences can provide unreliable or harmful guidance. Combining statistical analyses with controlled interventions, our multi-year evaluations across six memory methods, three LLMs, and three market datasets show that this problem arises during both memory formation and memory reuse. During memory formation, trading returns reflect both market movements and trading actions. Agents may remember a profitable rebalance as a success even when it earned less than leaving holdings unchanged. During memory reuse, a lesson from a trade that outperformed its reference can lower the next decision's net return, even when the agent sees current market conditions and past reuse outcomes. Controlled experiments show that models can accurately select useful experiences when the rules for applying them are clear or can be learned from sufficient examples. In real markets, however, models still struggle to identify which experiences benefit current decisions, even when they state the conditions for reuse and check whether the current context matches. Stronger reasoning also does not consistently improve returns: it sometimes avoids harmful choices but can reduce returns by missing more profitable opportunities. Reliable financial memory requires correctly evaluating past actions and judging whether their lessons apply to current decisions. Our source code is available at https://github.com/AgenticFinLab/Experience-Mirage .",
+        "published": "2026-12-29T04:27:27Z",
+        "updated": "2026-12-31T05:02:31Z",
+        "authors": [
+          "Yuxuan Zhao",
+          "Sijia Chen"
+        ],
+        "categories": [
+          "cs.AI",
+          "q-fin.PM"
+        ],
+        "primary": "cs.AI",
+        "comment": "39 pages, 15 figures. Project page: https://agenticfinlab.github.io/Experience-Mirage/. Code and experimental results: https://github.com/AgenticFinLab/Experience-Mirage",
+        "url": "https://arxiv.org/abs/2612.45911",
+        "score": 20.22,
+        "group": "Econ"
+      },
+      {
+        "id": "2612.44938",
+        "title": "Émery generative adversarial networks",
+        "summary": "We develop a generative adversarial framework for approximating semimartingales in the Émery topology using parametrized families of generators and discriminators defined in terms of neural networks. To characterize the resulting optimization problem, we construct two families of metrics inducing the Émery topology, one of which is based solely on terminal values of stochastic integrals. We show that the supremum defining each metric may be taken over the same countable family of elementary predictable discriminators with coefficients represented by feedforward neural networks. For any driving semimartingale, we use such networks to construct a dense sequence of generators in the corresponding space of stochastic integrals. Under additional assumptions on the driving semimartingale, we identify a linear projection onto this space that is simultaneously optimal for all the metrics considered and characterize the irreducible approximation error via the total variation of the difference between a semimartingale and its projection. Furthermore, we derive disintegration formulas expressing distances and optimal approximation errors under initial enlargement of the filtration as averages of their conditional counterparts. Numerical experiments with a stochastic volatility model illustrate how the approximation error depends on the information available to the generators and on the underlying filtration.",
+        "published": "2026-12-28T14:42:01Z",
+        "updated": "2026-12-28T14:42:01Z",
+        "authors": [
+          "Aleksandar Arandjelović"
+        ],
+        "categories": [
+          "math.PR",
+          "q-fin.MF",
+          "stat.ML"
+        ],
+        "primary": "math.PR",
+        "comment": "",
+        "url": "https://arxiv.org/abs/2612.44938",
+        "score": 14.57,
+        "group": "Econ"
+      }
+    ]
+  },
+  "selected": [
+    {
+      "id": "2612.51198",
+      "title": "Spherical reduction of five-dimensional Chern-Simons gravity with torsion: black holes, cosmology, and semiclassical backreaction",
+      "summary": "We perform a spherical reduction of five-dimensional $SO(4,2)$ Chern-Simons gravity on the three-sphere, treating the vielbein and spin connection as independent fields. In the resulting two-dimensional dilaton theory, axial torsion on the symmetry spheres can remain nonzero when the two-dimensional contorsion vanishes. We classify vacuum solutions admitting a Killing vector and identify the branch containing BTZ-type black holes. We derive the null-shell junction conditions and apply them to BTZ collapse. An ordinary ingoing shell changes the mass parameter while preserving the squared axial torsion $θ^2$. A $δ'$ contribution to the stress tensor permits the infalling contorsion current to change $θ^2$. We classify the solutions with matter according to the components of the contorsion current and examine scalar, spinor, electromagnetic, and ideal-fluid sources. In the sourced branch with nonzero axial torsion and vanishing contorsion current, the trace of the matter stress tensor diverges at a Killing horizon. The BTZ solutions exhibit this stress singularity even though the two-dimensional metric extends smoothly across the horizon. A massive real scalar yields an expanding two-dimensional de Sitter metric, while the internal sphere undergoes successive collapses. Finally, we include Polyakov-Liouville backreaction from a conformal scalar in the Hartle-Hawking state. We solve the reduced semiclassical equations without expanding in Planck's constant and obtain two Killing horizons where the Riemannian scalar curvature and the quantum stress trace diverge. For suitable parameters, the metric, dilaton, and $θ^2$ can be matched continuously across both horizons. The torsion invariant has no common finite limit across either horizon.",
+      "published": "2026-12-31T18:59:54Z",
+      "updated": "2026-12-31T18:59:54Z",
+      "authors": [
+        "Stefan Đorđ ević",
+        "Dušan Đorđ ević"
+      ],
+      "categories": [
+        "hep-th",
+        "gr-qc"
+      ],
+      "primary": "hep-th",
+      "comment": "79 pages, 18 figures, 2 tables",
+      "url": "https://arxiv.org/abs/2612.51198",
+      "score": 19.43,
+      "group": "Physics"
+    },
+    {
+      "id": "2612.51186",
+      "title": "On the Weak Gravity Conjecture in AdS$_5$/CFT$_4$",
+      "summary": "We study the Weak Gravity Conjecture (WGC) in AdS$_5$/CFT$_4$, focusing on its implications for multi-charge systems. We analyze matter-coupled gauged supergravity theories that admit embeddings in string/M-theory, including $U(1)^3$-gauged supergravity. The extremality region of multi-charge black holes in charge-to-mass space is generally nonspherical and is given by the convex hull of its BPS and anti-BPS faces. Remarkably, this determines the extremality bound even for non-BPS black holes. Based on these results, we propose two universal constraints on four-dimensional $\\mathcal N=1$ holographic SCFTs that admit a large $N$ limit in which a weakly coupled Einstein gravity dual emerges. The first imposes an inequality among 't Hooft anomaly coefficients, while the second bounds the flavor-to-R-charge ratios of scalar chiral primaries in terms of these coefficients. We also discuss whether these constraints can be extended to finite $N$.",
+      "published": "2026-12-31T18:57:34Z",
+      "updated": "2026-12-31T18:57:34Z",
+      "authors": [
+        "Sunjin Choi",
+        "Byoungyoon Park"
+      ],
+      "categories": [
+        "hep-th"
+      ],
+      "primary": "hep-th",
+      "comment": "36 pages + appendices, 3 figures",
+      "url": "https://arxiv.org/abs/2612.51186",
+      "score": 20.93,
+      "group": "Physics"
+    },
+    {
+      "id": "2612.51148",
+      "title": "Supervised extrapolation of quantum many-body eigenstates with neural networks",
+      "summary": "Amongst quantum manybody methods exact diagonalization enjoys the unique advantage of producing the exact eigenstates of many-body Hamiltonians when not limited by the exponential growth of the many-body Hilbert space. Here, we investigate the extent to which neural quantum states, trained on exact diagonalization data at computationally affordable sizes of strongly correlated electronic systems, can generalize to larger system sizes that lie beyond the capacity of present-day computing hardware. We develop a class of convolutional neural network quantum states (NQSs) that map each configuration of an interacting fermion system to its signed amplitude in the many-body wavefunction. As a concrete implementation, we apply this method to the one dimensional $t-t'-U$ Hubbard model, and demonstrate the NQS's capacity for approximating the manybody ground-state wavefunction at larger system sizes to within a few percentage infidelity and energy/site errors. As a method for extrapolating the manybody wavefunction itself, we show that the trained NQS can reliably reproduce observables that were not part of its training, and discuss its relevance to learning the excited states of the Hamiltonian.",
+      "published": "2026-12-31T18:50:58Z",
+      "updated": "2026-12-31T18:50:58Z",
+      "authors": [
+        "Shouvik Sur",
+        "Sayan Mitra",
+        "Chandan Setty"
+      ],
+      "categories": [
+        "cond-mat.str-el",
+        "cs.LG",
+        "physics.comp-ph",
+        "quant-ph"
+      ],
+      "primary": "cond-mat.str-el",
+      "comment": "8 pages; 4 figures",
+      "url": "https://arxiv.org/abs/2612.51148",
+      "score": 19.42,
+      "group": "Physics"
+    },
+    {
+      "id": "2612.51146",
+      "title": "Proof of the Belinski-Khalatnikov-Lifshitz conjecture",
+      "summary": "We establish the Belinski-Khalatnikov-Lifshitz (BKL) conjecture for the vacuum Einstein equations. This conjecture describes the generic fate of observers approaching a cosmological singularity. On a spatial ball, we construct a probability measure on initial data with Gevrey regularity by projecting a Gaussian measure onto the set of solutions to the Hamiltonian and momentum constraints. We prove that these data admit a Gevrey-regular Cauchy development in which, with positive probability: a positive fraction (in spatial dimension at least 4) or a maximal-dimensional set (in spatial dimension 3) of future-directed timelike geodesic observers reach a curvature singularity in finite proper time. Along these worldlines the geometry exhibits the predicted BKL behavior and there exists a frame which diagonalizes the spatial metric and has a non-degenerate limit in spatial coordinates transported by the normal flow. In the causal past of each such worldline, the terms involving spatial derivatives become subleading and the geometry is described by successive approximate Kasner epochs and Bianchi II bounces, as predicted by physicists. The BKL map governs the transitions across gravitational bounces, which occur infinitely many times in spatial dimensions between 3 and 9 and only finitely many times in higher dimensions. Moreover, for dimensions 4 to 9, the fraction of observers tends to one when initial data is restricted to be deep in the rolling regime, which we define. We estimate the expected fraction of excluded observers by relying on sensitivity of billiard trajectories to their initial data. For all observers who avoid these non-generic phenomena, our method relies on Gevrey estimates for existence and stability, both at the linearized and nonlinear levels.",
+      "published": "2026-12-31T18:50:38Z",
+      "updated": "2026-12-31T18:50:38Z",
+      "authors": [
+        "Bruno Le Floch",
+        "Philippe G. LeFloch"
+      ],
+      "categories": [
+        "gr-qc",
+        "math.AP"
+      ],
+      "primary": "gr-qc",
+      "comment": "677 pages",
+      "url": "https://arxiv.org/abs/2612.51146",
+      "score": 19.42,
+      "group": "Physics"
+    },
+    {
+      "id": "2612.51138",
+      "title": "Topological Graviton Mass Generation and Chern-Simons Graviton Scattering Amplitudes",
+      "summary": "We study the mechanism of topological mass generation in 3d topologically massive gravity (TMG). We establish a Topological Graviton Equivalence Theorem (TGRET) to uncover this mechanism. We formulate TMG in Weyl-transformed variables by introducing a compensating (unphysical) dilaton field that decouples in unitary gauge. In the Weyl-transformed TMG (WTMG), the massive graviton has one physical degree of freedom, which will be transferred to the dilaton field in the massless limit. We present the BRST quantization of the WTMG and prove the TGRET to all loop orders for the first time. The TGRET connects each $N$-point graviton scattering amplitude to the dilaton amplitude in the high-energy limit. Using the TGRET, we prove in general that the $N$-point Chern-Simons graviton amplitudes ($N \\geqslant 4$) have striking high-energy cancellations that ensure good ultraviolet behavior. In particular, the four-point and five-point graviton amplitudes respectively exhibit substantial high-energy cancellations at tree level, $E^{12}\\to E^1$ and $E^{15}\\to E^0$, in TMG.",
+      "published": "2026-12-31T18:49:20Z",
+      "updated": "2026-12-31T18:49:20Z",
+      "authors": [
+        "Hong-Xu Liu",
+        "Zi-Xuan Yi",
+        "Hong-Jian He"
+      ],
+      "categories": [
+        "hep-th",
+        "cond-mat.str-el",
+        "gr-qc",
+        "hep-ph"
+      ],
+      "primary": "hep-th",
+      "comment": "PLB published version. This Letter is the companion paper of our long paper arXiv:2512.10870 in PRD",
+      "url": "https://arxiv.org/abs/2612.51138",
+      "score": 19.42,
+      "group": "Physics"
+    },
+    {
+      "id": "2612.51153",
+      "title": "KPZ fluctuations of periodic TASEP",
+      "summary": "We develop a new solution method for periodic TASEP, based on an extension of the explicit biorthogonalization method introduced in [MQR21] for TASEP on the line and generalized in [MR23; MR25] to several of its variants. It yields formulas for the fixed-time multipoint distributions of the model with general initial data. A key ingredient is the family of Grothendieck polynomials of Motegi and Sakai, for which we derive a Fredholm determinant representation suited to the study of their asymptotics. We then carry out the asymptotic analysis of our formulas in the relaxation regime corresponding to the ring size $L$ and time $t$ scaling as $t\\sim L^{3/2}$. This leads to an independent proof of the convergence of the multipoint distributions, together with an explicit formula for the limit, which gives the fixed-time finite-dimensional distributions of the periodic KPZ fixed point. In the one-point case with periodic narrow wedge initial condition, the limiting formula coincides with that of Baik and Liu [BL18], while in the multipoint case it takes a different form from those obtained recently in [BLL26]: it is given by a single contour integral of a product of two Fredholm determinants, with the points entering through an extended kernel as for the KPZ fixed point on the line. Based on our formula, we also provide a direct derivation of the convergence of the periodic KPZ fixed point to the KPZ fixed point on the line as the period tends to infinity.",
+      "published": "2026-12-31T18:51:19Z",
+      "updated": "2026-12-31T18:51:19Z",
+      "authors": [
+        "Konstantin Matetski",
+        "Daniel Remenik"
+      ],
+      "categories": [
+        "math.PR",
+        "math-ph"
+      ],
+      "primary": "math.PR",
+      "comment": "",
+      "url": "https://arxiv.org/abs/2612.51153",
+      "score": 16.42,
+      "group": "Math"
+    },
+    {
+      "id": "2612.51146",
+      "title": "Proof of the Belinski-Khalatnikov-Lifshitz conjecture",
+      "summary": "We establish the Belinski-Khalatnikov-Lifshitz (BKL) conjecture for the vacuum Einstein equations. This conjecture describes the generic fate of observers approaching a cosmological singularity. On a spatial ball, we construct a probability measure on initial data with Gevrey regularity by projecting a Gaussian measure onto the set of solutions to the Hamiltonian and momentum constraints. We prove that these data admit a Gevrey-regular Cauchy development in which, with positive probability: a positive fraction (in spatial dimension at least 4) or a maximal-dimensional set (in spatial dimension 3) of future-directed timelike geodesic observers reach a curvature singularity in finite proper time. Along these worldlines the geometry exhibits the predicted BKL behavior and there exists a frame which diagonalizes the spatial metric and has a non-degenerate limit in spatial coordinates transported by the normal flow. In the causal past of each such worldline, the terms involving spatial derivatives become subleading and the geometry is described by successive approximate Kasner epochs and Bianchi II bounces, as predicted by physicists. The BKL map governs the transitions across gravitational bounces, which occur infinitely many times in spatial dimensions between 3 and 9 and only finitely many times in higher dimensions. Moreover, for dimensions 4 to 9, the fraction of observers tends to one when initial data is restricted to be deep in the rolling regime, which we define. We estimate the expected fraction of excluded observers by relying on sensitivity of billiard trajectories to their initial data. For all observers who avoid these non-generic phenomena, our method relies on Gevrey estimates for existence and stability, both at the linearized and nonlinear levels.",
+      "published": "2026-12-31T18:50:38Z",
+      "updated": "2026-12-31T18:50:38Z",
+      "authors": [
+        "Bruno Le Floch",
+        "Philippe G. LeFloch"
+      ],
+      "categories": [
+        "gr-qc",
+        "math.AP"
+      ],
+      "primary": "gr-qc",
+      "comment": "677 pages",
+      "url": "https://arxiv.org/abs/2612.51146",
+      "score": 19.42,
+      "group": "Math"
+    },
+    {
+      "id": "2612.51126",
+      "title": "The Glauber dynamics mixes rapidly on $(Δ+2)$-colorings",
+      "summary": "We prove Jerrum's conjecture for the single-site heat-bath Glauber dynamics on proper vertex colorings. For every finite simple graph on $n$ vertices of maximum degree at most $Δ>0$ and every integer $q \\ge Δ+ 2$, the relaxation time is at most $CnΔ^C$ for an absolute constant $C > 0$, yielding polynomial mixing with an absolute exponent. Conversely, for all $q \\ge Δ+ 2$ and $n \\ge 8q^3/(q-Δ)^2$, there exist bipartite graphs on $n$ vertices of maximum degree at most $Δ$ whose relaxation and mixing times are at least $cnq/(q-Δ)$. In particular, for every sufficiently large $n$, we obtain examples with $q = Δ+ 2$ for which both times are $Ω(n^{4/3})$. To prove the upper bound, we first establish a spectral gap for an auxiliary chain, the \\emph{tree dynamics}. This allows a quick finish to the proof in the $Δ=O(1)$ regime. For larger $Δ$, we first prove a color-availability lower bound. We bound the energy that can come from low-availability vertices via local recolorings. Then, the contribution from the high-availability vertices can be controlled by comparison with the tree dynamics again. The lower bound is from a bipartite construction.",
+      "published": "2026-12-31T18:44:08Z",
+      "updated": "2026-12-31T18:44:08Z",
+      "authors": [
+        "Clayton Mizgerd"
+      ],
+      "categories": [
+        "cs.DS",
+        "math.CO",
+        "math.PR"
+      ],
+      "primary": "cs.DS",
+      "comment": "41 pages, 1 figure",
+      "url": "https://arxiv.org/abs/2612.51126",
+      "score": 17.91,
+      "group": "Math"
+    },
+    {
+      "id": "2612.51080",
+      "title": "$\\mathcal{R}(p,q)-$deformed Bose-Einstein and Fermi-Dirac statistics of two quantum gases of spin $\\left(\\frac{1}{2}\\right)$ type: hypergeometric representation, probability distributions and conditional entropies",
+      "summary": "In our previous study of the $\\mathcal{R}(p,q)-$deformed beta functions of the first and second kind, we established their closed forms and the probability laws that they define. In this article, we show that these two functions describe the statistical physics of two quantum gases with equidistant levels. The function of the first kind is the grand partition function of a Bose gas; that of the second kind is the discrete Mellin transform of the inverse of that of a Fermi gas. When the fugacity fluctuates according to the deformed beta laws, one deformed Pólya urn realizes both gases. The generating functions of the particle numbers are then ${}_{2}φ_{1}$ hypergeometric series with opposite first parameters: the normalization of the fermions is the Chu-Vandermonde summation, that of the bosons the Gauss summation, and conditioning on the fugacity gives Heine's transformation. We compute the laws of prediction and retrodiction, the conditional expectations and covariances, and the uncertainty that remains on the fugacity once all levels have been observed. The fugacity and the particle number form a pair of coupled modes whose partition function is the beta function. A level of the Fermi gas, empty or occupied, has only two states: it is of spin $\\left(\\frac{1}{2}\\right)$ type. Finally, we obtain the conditional and relative Shannon entropies of the two gases, and a deformed entropy that composes like the deformed numbers.",
+      "published": "2026-12-31T18:26:45Z",
+      "updated": "2026-12-31T18:26:45Z",
+      "authors": [
+        "Kawèyim Lankpetre",
+        "Isiaka Aremua",
+        "Joseph Désiré Bukweli Kyemba"
+      ],
+      "categories": [
+        "math-ph",
+        "math.PR",
+        "math.QA",
+        "quant-ph"
+      ],
+      "primary": "math-ph",
+      "comment": "",
+      "url": "https://arxiv.org/abs/2612.51080",
+      "score": 19.39,
+      "group": "Math"
+    },
+    {
+      "id": "2612.51065",
+      "title": "Sharp energy estimates for the elastic confinement problem",
+      "summary": "We construct smooth embedded disks of radius $r_0$ and thickness $2h$ confined in a ball of radius $ηr_0$, for every $0<η<1$ and all sufficiently small $h/r_0$, with stretching at most $C(η)h^2$ and bending at most $C(η)\\log(r_0/h)$. Hence the energy per unit thickness is at most of order $h^2\\log(r_0/h)$, which disproves our conjecture of 2008 that it is of order $h^{5/3}$ for small $η$. Together with the lower bound of Conti and Dondl this gives the optimal energy scaling in the two- and three-dimensional confinement problems. The construction rests on a solution of the von Kármán membrane equation with prescribed mean compression, periodic height and distributional Hessian in weak $L^2$. The interactions with large language models that led to this construction are described in the introduction.",
+      "published": "2026-12-31T18:18:50Z",
+      "updated": "2026-12-31T18:18:50Z",
+      "authors": [
+        "Sergio Conti",
+        "Francesco Maggi"
+      ],
+      "categories": [
+        "math.AP"
+      ],
+      "primary": "math.AP",
+      "comment": "",
+      "url": "https://arxiv.org/abs/2612.51065",
+      "score": 20.87,
+      "group": "Math"
+    },
+    {
+      "id": "2612.51027",
+      "title": "Nature Protecting Benchmarks",
+      "summary": "Building on the established framework of EU Climate Benchmarks, this report proposes minimum standards for three voluntary nature benchmarks: the Nature Impact Transition Benchmark (NITB), the Nature Protection Benchmark (NPB)and the Sustainable Nature Protection Benchmark (SNPB). The framework establishes measurable targets and progressive reduction pathways to eliminate portfolio exposure to economic activities with insufficiently mitigated negative impacts on biodiversity by 2050. The proposed benchmarks aim to facilitate capital mobilisation at scale, enhance transparency across nature-related investment strategies, manage biodiversity-related financial risks and incentivise companies to mitigate their adverse impacts on nature.",
+      "published": "2026-12-31T18:06:18Z",
+      "updated": "2026-12-31T18:06:18Z",
+      "authors": [
+        "Theodor F. Cojoianu",
+        "Andreas G. F. Hoepner",
+        "Fabiola I. Schneider",
+        "Gabija Zdanceviciute"
+      ],
+      "categories": [
+        "q-fin.RM",
+        "stat.AP"
+      ],
+      "primary": "q-fin.RM",
+      "comment": "33 pages, 2 equations, 3 tables, 5 graphs",
+      "url": "https://arxiv.org/abs/2612.51027",
+      "score": 13.36,
+      "group": "Econ"
+    },
+    {
+      "id": "2612.50578",
+      "title": "A coupled Brenier--Strassen Theorem for martingale transport with price impact",
+      "summary": "We construct optimal couplings and superhedging strategies for the one-period price-impact martingale optimal transport (PIMOT) problem introduced in Baytaktar et al. (2026). In this problem, the martingale constraint is replaced by a penalty on the deviation from martingality. For sufficiently small impact, we establish a Brenier--Strassen type theorem in the spirit of Gozlan and Juillet (2018), whereby every optimal coupling decomposes into a monotone transport to an intermediate law followed by a martingale coupling. Unlike in Gozlan and Juillet, the two optimization problems are coupled: the transport step determines the payoff of the martingale step, whose value in turn affects the choice of the intermediate law. Under additional regularity and dispersion assumptions and the martingale Spence--Mirrlees condition, we characterize the optimal coupling and an optimal superhedge by a coupled system of ordinary differential equations, extending the construction of Henry-Labordere and Touzi (2016). Our main tool is an exchange inequality, which can be interpreted as a monotonicity principle for an adjusted payoff.",
+      "published": "2026-12-31T14:26:46Z",
+      "updated": "2026-12-31T14:26:46Z",
+      "authors": [
+        "Erhan Bayraktar",
+        "Shuoqing Deng",
+        "Daxin Huang",
+        "Dominykas Norgilas"
+      ],
+      "categories": [
+        "math.PR",
+        "math.OC",
+        "q-fin.MF"
+      ],
+      "primary": "math.PR",
+      "comment": "",
+      "url": "https://arxiv.org/abs/2612.50578",
+      "score": 17.55,
+      "group": "Econ"
+    },
+    {
+      "id": "2612.50030",
+      "title": "ChainIT Agentic Complete Commerce: Runtime Provable Identity, Authority, Compliance, and Governed Execution for AI-Initiated Commerce",
+      "summary": "AI agents can now find products, compare terms and initiate payments for the businesses they serve, but a valid signature or API request does not establish that an agent acted within authority a verified person or organization gave it, against current compliance evidence and the exact terms approved. ChainIT Agentic Complete Commerce applies the ChainIT Transaction Truth Architecture to commerce initiated, proposed or coordinated by AI agents acting for verified principals. It separates what an agent is from what it may do, and permission to propose from authority to execute. An Agent Subject Profile identifies the registered workload and its key hierarchy; an Authority Resolution Pactvera (ARP) and an Agent Authority VDT bound the delegation by purpose, counterparties, transaction class, value and period; a Session Authorization Credential permits proposals but not payment; and only a short-lived, single-use Execution Authorization Credential, issued after a final Allow and an atomic reservation against shared limits, allows one exact transaction to be submitted through a qualified adapter. Proposals outside the agent's limits can be routed to independent human approvers without expanding the standing grant, material changes require a new decision, and uncertain submissions are reconciled before any retry. Lifecycle records are appended, never rewritten, and sealed by Valitorum at a defined terminal state. The paper extends these controls from payment to the wider commercial lifecycle, presents the ChainIT Agentic Authority Protocol (CAAP) and the proposed ChainIT Agentic Payment Protocol (CAPP), illustrates the control sequence with a worked procurement example, and separates published architecture, proposed additions, required adversarial tests and deployment governance from claims of operational availability.",
+      "published": "2026-12-31T08:07:43Z",
+      "updated": "2026-12-31T08:07:43Z",
+      "authors": [
+        "Jeremy Blackburn",
+        "Tim Hines",
+        "Matthew Koepp",
+        "Russell Lessard",
+        "Jason Patrick"
+      ],
+      "categories": [
+        "cs.CR",
+        "cs.AI",
+        "q-fin.GN"
+      ],
+      "primary": "cs.CR",
+      "comment": "ChainIT white paper CIT-AC-EWP-1.4. 46 pages, 1 figure, 8 tables. Companion papers: Provable Authority (arxiv:2610.22899), Provable Compliance (arxiv:2610.22913), Transaction Truth (arxiv:2611.24659), Distance from the Truth (arxiv:2611.34696). Project page: https://chainit.com/white-papers/",
+      "url": "https://arxiv.org/abs/2612.50030",
+      "score": 17.03,
+      "group": "Econ"
+    },
+    {
+      "id": "2612.49610",
+      "title": "Volatility Drag in Short-Maturity Options on Leveraged Exchange-Traded Funds",
+      "summary": "This paper studies short-maturity options on leveraged exchange-traded funds (LETFs). Although the effect of volatility drag on LETF returns is well understood, less is known about its impact on option prices. We first establish a new scaling rule that characterizes how leverage shapes the near-the-money implied volatility smile of LETF options as maturity tends to zero. This rule is universal in that it holds regardless of the specific model within a broad class of stochastic volatility models. We then isolate the effect of volatility drag on option prices by introducing a hypothetical benchmark that preserves the LETF's leveraged exposure and financing terms but incurs no drag. Using this benchmark, we quantify how much volatility drag reduces the prices of European, down-and-out barrier, and fixed-strike lookback calls. Our results show that volatility drag can have a substantial impact on option prices even at short maturities.",
+      "published": "2026-12-31T02:28:53Z",
+      "updated": "2026-12-31T02:28:53Z",
+      "authors": [
+        "Juhyep Lee",
+        "Hyungbin Park"
+      ],
+      "categories": [
+        "q-fin.PR",
+        "q-fin.MF"
+      ],
+      "primary": "q-fin.PR",
+      "comment": "",
+      "url": "https://arxiv.org/abs/2612.49610",
+      "score": 15.06,
+      "group": "Econ"
+    },
+    {
+      "id": "2612.49526",
+      "title": "Optimal Retirement and Annuitization via Stochastic Vitality",
+      "summary": "Traditional lifecycle models commonly rely on age-based mortality laws, which do not fully capture uncertainty in individual health dynamics. This paper develops a vitality-based mortality framework in which death occurs when a latent health reserve is depleted, so that mortality risk evolves stochastically over the life cycle. The agent optimally chooses consumption, labor supply, portfolio allocation, and the timing of irreversible annuitization under joint financial and mortality risk, with utility defined over habit-adjusted consumption and leisure. We formulate the joint control and stopping problem as a two-dimensional variational inequality. Freezing the flow term in the reduced Hamilton-Jacobi-Bellman equation yields a closed-form continuation proxy and explicit consumption, labor and portfolio rules. On the interior working branch, higher vitality volatility raises consumption and lowers labor at given wealth and vitality, with the largest consumption effect at low vitality. The separable wealth dependence yields the Merton share. The annuity payout and the feasibility of purchase vary with vitality, and the location of an optimal stopping boundary remains undetermined. Our illustrations impose a feasible annuitization threshold. A feasible strategy financed by labor income gives an independent lower bound on the wealth required for immediate annuitization to be optimal. From a societal perspective, the vitality-based framework provides a quantitative basis for studying retirement decisions under heterogeneous, personalized longevity risk, and for connecting health uncertainty to annuity demand, late-life labor supply, and the design of retirement systems in aging populations.",
+      "published": "2026-12-31T00:58:34Z",
+      "updated": "2026-12-31T00:58:34Z",
+      "authors": [
+        "Criscent Birungi",
+        "Cody Hyndman"
+      ],
+      "categories": [
+        "q-fin.MF",
+        "math.OC",
+        "q-fin.RM"
+      ],
+      "primary": "q-fin.MF",
+      "comment": "31 pages, 6 figures",
+      "url": "https://arxiv.org/abs/2612.49526",
+      "score": 13.43,
+      "group": "Econ"
+    },
+    {
+      "id": "2612.48738",
+      "title": "When Labels Are Scarce: Synthetic Supervision for Financial Text Analysis",
+      "summary": "We examine whether synthetic training data can help researchers construct economically informative measures from financial text when human-labelled data are scarce, costly to obtain, or proprietary. We develop a generate-tag-consensus procedure that uses generative language models to construct labelled financial text across six classification tasks. Despite differences in sentence-level classification accuracy, our sentiment classifier and the human-supervised benchmark produce highly correlated measures of executive tone across 27,295 earnings calls and yield similar positive coefficients in separate regressions of three-day abnormal returns. On human-labelled synthetic text, our classifiers outperform the available benchmarks for forward-looking statements and four-category ESG classification. Our findings suggest that synthetic supervision offers a practical approach to constructing reproducible measures from financial text through deterministic inference and highlight the importance of validating these measures in their intended empirical applications.",
+      "published": "2026-12-30T16:07:57Z",
+      "updated": "2026-12-30T16:07:57Z",
+      "authors": [
+        "Eghbal Rahimikia",
+        "Kai Zhang",
+        "Ser-Huang Poon"
+      ],
+      "categories": [
+        "q-fin.GN",
+        "cs.CL",
+        "q-fin.ST",
+        "stat.ML"
+      ],
+      "primary": "q-fin.GN",
+      "comment": "",
+      "url": "https://arxiv.org/abs/2612.48738",
+      "score": 17.19,
+      "group": "Econ"
+    },
+    {
+      "id": "2612.47398",
+      "title": "What the Trading Desk Knows: Knowledge and Practice Gaps in LLM Option Valuation",
+      "summary": "Adding a reference document to the prompt is a common way to fix a language model's errors on technical calculations. We ask what such a document must contain to help. We separate two causes of error: a knowledge gap, where the model does not know the method, and a practice gap, where several valid methods exist and the answer depends on which one a trading desk uses in practice, a choice the question never states. We test claude-opus-5 and gemini-3.1-flash-lite on 65 option-valuation questions covering volatility surfaces, lattice pricing and higher-order Greeks. Each question is asked twice, with and without one inserted document, and graded against a reference answer fixed before any model call. The two models need different things from the document. It closes Flash-Lite's knowledge gaps on the Greek questions, which Opus already answers correctly without it. It closes Opus's practice gaps on the surface and lattice questions, where Opus knows the method but not which convention to use; on the lattice questions Flash-Lite stays wrong either way. Opus's lattice failures are refusals: it finds the gap in the question and names the standard fix, but applies it only once the document states the convention. We also find that a model's own numerical self-check catches a missing formula but often misses a misread question. As models get stronger, what they need from a document shifts from methods to conventions.",
+      "published": "2026-12-29T21:52:23Z",
+      "updated": "2026-12-29T21:52:23Z",
+      "authors": [
+        "Abhinav Arora",
+        "Nandan Seth",
+        "Min Heo",
+        "Neisarg Dave"
+      ],
+      "categories": [
+        "q-fin.ST",
+        "cs.AI",
+        "cs.CL",
+        "q-fin.CP",
+        "q-fin.MF"
+      ],
+      "primary": "q-fin.ST",
+      "comment": "Accepted at the FinFM Workshop, AAAI 2027. 11 pages",
+      "url": "https://arxiv.org/abs/2612.47398",
+      "score": 14.17,
+      "group": "Econ"
+    },
+    {
+      "id": "2612.47177",
+      "title": "Stochastic control without dynamic programming: direct optimization over combinations of path features",
+      "summary": "Many control and reinforcement learning problems aim to steer a state $X$ along an optimal trajectory, and requiring $X$ to follow a Markovian stochastic differential equation is only one way to do so. Instead, we parameterize the state $X$ via a bounded linear operator acting on controls that weight exogenous, possibly non-Markovian features chosen offline. This formulation covers Volterra integral and signature features. When the nested operator ranges are dense in a prescribed closed subspace of $\\overline{\\mathcal{H}}_T^2(\\mathbb{R}^{d})$ - the space of $\\mathbb{R}^{d}$-valued square-integrable progressively measurable processes on $[0,T]$ (including the full space) - our formulation asymptotically achieves the minimal expected running and terminal cost for convex, coercive losses on that subspace. By contrast, for quadratic tracking starting away from an attainable constant target, a controlled diffusion in a family sharing a common drift-diffusion domination condition suffer a strict gap even when optimizing the drift and diffusion coefficients over the family. For smooth convex running and terminal costs, our formulation makes the state linear in the control and the objective convex; at fixed resolution, exact forward-backward splitting achieves $\\varepsilon>0$ objective accuracy in $\\mathcal{O}(\\varepsilon^{-1})$ iterations (and geometric convergence under a strongly convex penalty) without dynamic programming. We numerically evaluate our framework on a flat linear-quadratic problem which admits a closed-form solution, and on a signal-adaptive liquidation problem in mathematical finance, comparing against an approximate dynamic programming benchmark.",
+      "published": "2026-12-29T18:56:14Z",
+      "updated": "2026-12-29T18:56:14Z",
+      "authors": [
+        "Anastasis Kratsios",
+        "Chong Liu",
+        "Giulia Livieri",
+        "Philipp Schmocker"
+      ],
+      "categories": [
+        "math.OC",
+        "q-fin.MF"
+      ],
+      "primary": "math.OC",
+      "comment": "42 pages, 2 figures, 1 table",
+      "url": "https://arxiv.org/abs/2612.47177",
+      "score": 18.43,
+      "group": "Econ"
+    },
+    {
+      "id": "2612.45911",
+      "title": "Real Returns, Misleading Lessons: Experience Mirage in Financial LLM Agents",
+      "summary": "We identify experience mirage in financial large language model (LLM) agents: even real trading experiences can provide unreliable or harmful guidance. Combining statistical analyses with controlled interventions, our multi-year evaluations across six memory methods, three LLMs, and three market datasets show that this problem arises during both memory formation and memory reuse. During memory formation, trading returns reflect both market movements and trading actions. Agents may remember a profitable rebalance as a success even when it earned less than leaving holdings unchanged. During memory reuse, a lesson from a trade that outperformed its reference can lower the next decision's net return, even when the agent sees current market conditions and past reuse outcomes. Controlled experiments show that models can accurately select useful experiences when the rules for applying them are clear or can be learned from sufficient examples. In real markets, however, models still struggle to identify which experiences benefit current decisions, even when they state the conditions for reuse and check whether the current context matches. Stronger reasoning also does not consistently improve returns: it sometimes avoids harmful choices but can reduce returns by missing more profitable opportunities. Reliable financial memory requires correctly evaluating past actions and judging whether their lessons apply to current decisions. Our source code is available at https://github.com/AgenticFinLab/Experience-Mirage .",
+      "published": "2026-12-29T04:27:27Z",
+      "updated": "2026-12-31T05:02:31Z",
+      "authors": [
+        "Yuxuan Zhao",
+        "Sijia Chen"
+      ],
+      "categories": [
+        "cs.AI",
+        "q-fin.PM"
+      ],
+      "primary": "cs.AI",
+      "comment": "39 pages, 15 figures. Project page: https://agenticfinlab.github.io/Experience-Mirage/. Code and experimental results: https://github.com/AgenticFinLab/Experience-Mirage",
+      "url": "https://arxiv.org/abs/2612.45911",
+      "score": 20.22,
+      "group": "Econ"
+    },
+    {
+      "id": "2612.44938",
+      "title": "Émery generative adversarial networks",
+      "summary": "We develop a generative adversarial framework for approximating semimartingales in the Émery topology using parametrized families of generators and discriminators defined in terms of neural networks. To characterize the resulting optimization problem, we construct two families of metrics inducing the Émery topology, one of which is based solely on terminal values of stochastic integrals. We show that the supremum defining each metric may be taken over the same countable family of elementary predictable discriminators with coefficients represented by feedforward neural networks. For any driving semimartingale, we use such networks to construct a dense sequence of generators in the corresponding space of stochastic integrals. Under additional assumptions on the driving semimartingale, we identify a linear projection onto this space that is simultaneously optimal for all the metrics considered and characterize the irreducible approximation error via the total variation of the difference between a semimartingale and its projection. Furthermore, we derive disintegration formulas expressing distances and optimal approximation errors under initial enlargement of the filtration as averages of their conditional counterparts. Numerical experiments with a stochastic volatility model illustrate how the approximation error depends on the information available to the generators and on the underlying filtration.",
+      "published": "2026-12-28T14:42:01Z",
+      "updated": "2026-12-28T14:42:01Z",
+      "authors": [
+        "Aleksandar Arandjelović"
+      ],
+      "categories": [
+        "math.PR",
+        "q-fin.MF",
+        "stat.ML"
+      ],
+      "primary": "math.PR",
+      "comment": "",
+      "url": "https://arxiv.org/abs/2612.44938",
+      "score": 14.57,
+      "group": "Econ"
+    }
+  ]
+}
